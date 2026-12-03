@@ -19,3 +19,6 @@ Gemfile.lock
 
 .DS_Store
 .*.swp
+
+# Drop zone for `/ai-nexus-secretary file`; files there are filed elsewhere and never committed
+Inbox/
