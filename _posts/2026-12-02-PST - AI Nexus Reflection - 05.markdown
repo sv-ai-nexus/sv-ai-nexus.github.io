@@ -53,6 +53,13 @@ To access all the photos taken during the Chapter, please click [here](DRIVE-FOL
 
 > It was also **the first AI Nexus Chapter broadcast live**, opening AI Nexus to people far beyond the Bay Area &ndash; and from now on, (virtually) every Chapter will be.
 
+<div class="img-container-justified">
+&nbsp;
+	<img width="30%" src="/assets/images/ai-nexus-new-logo.png">
+	<img width="30%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/kic-silicon-valley-01.png">
+&nbsp;
+</div>
+
 # A Rainy Night and a Full Room
 
 Heavy rain fell across the Bay Area on the evening of the 5th Chapter,
