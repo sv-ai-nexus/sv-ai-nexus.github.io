@@ -225,7 +225,7 @@ to share this celebration!
 <div class="ye-give-grid">
 <div class="ye-give-panel">
 <p class="ye-k">Raised vs. paid out</p>
-<svg viewBox="0 0 220 120" role="img" aria-label="Bar chart: $600 raised from donations so far; $0.00 paid to volunteers">
+<svg viewBox="0 0 220 132" role="img" aria-label="Bar chart: $600 raised from donations so far; $0.00 paid to volunteers and board members">
   <line x1="20" y1="96" x2="200" y2="96" stroke="#d9cfb8" stroke-width="2"/>
   <rect x="35" y="26" width="50" height="70" rx="6" fill="#2FA36B"/>
   <text x="60" y="20" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" fill="#0E1E58">$600</text>
@@ -233,6 +233,7 @@ to share this celebration!
   <text x="160" y="86" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" fill="#E0464E">$0.00</text>
   <text x="60" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#595959">donations so far</text>
   <text x="160" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#595959">paid to volunteers</text>
+  <text x="160" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#595959">and board members</text>
 </svg>
 </div>
 <div class="ye-give-panel">
