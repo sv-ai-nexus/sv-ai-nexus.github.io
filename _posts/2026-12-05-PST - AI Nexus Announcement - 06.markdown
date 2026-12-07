@@ -1,6 +1,6 @@
 ---
 date: Sat Dec  5 22:34:51 PST 2026
-last_modified_at: Sun Dec  6 22:36:54 PST 2026
+last_modified_at: Sun Dec  6 23:54:03 PST 2026
 layout: single
 title: "[AI Nexus's 6th Chapter] AI Nexus x KOTRA SV 2026 Year End Celebration - Two Keynotes and a Toast to 2026 (16-Dec-2026)"
 permalink: /event-announcements/06
@@ -108,6 +108,7 @@ author_profile: true
 
 .page__content .ye-speaker{font-size:var(--body-font-size,16px);display:flex;gap:1em;align-items:center;background:#fffaf0;border:1px solid #ece6d6;border-radius:14px;padding:.9em 1em;margin:.6em 0 1em}
 .page__content .ye-speaker .ye-icon{font-size:2em;line-height:1;flex:0 0 auto}
+.page__content .ye-speaker .ye-photo{width:96px;height:96px;flex:0 0 auto;border-radius:50%;object-fit:cover;object-position:50% 18%;margin:0;border:3px solid #F5C451;box-shadow:0 2px 8px rgba(0,0,0,.15)}
 .page__content .ye-speaker .ye-name{font-family:'Montserrat',sans-serif;font-weight:700;font-size:1em;margin:0}
 .page__content .ye-speaker .ye-aff{font-size:.9em;color:#595959;margin:0}
 
@@ -175,7 +176,7 @@ to share this celebration!
 <div>
 <p class="ye-kicker ye-fade">Silicon Valley AI Nexus &middot; 6th Chapter &middot; with KOTRA Silicon Valley</p>
 <p class="ye-title ye-fade">A Toast to <span>2026</span></p>
-<p class="ye-sub ye-fade">Two keynotes, one community,<br>and one warm December evening together.</p>
+<p class="ye-sub ye-fade">Two keynotes, dinner, and the conversations<br>that make AI Nexus, on one warm December evening.</p>
 <ul class="ye-chips ye-fade">
 <li>📅 Wed, 16-Dec-2026</li>
 <li>🕔 5pm &ndash; 8pm PST</li>
@@ -292,6 +293,7 @@ to share this celebration!
 
 This year AI Nexus became a registered 501(c)(3) nonprofit, took a seat at the San Francisco AI Summit, started broadcasting its forums worldwide, and launched six member-led interest groups.
 We want to end the year the way we started it: in one room, with the whole community.
+The talks open the evening; the conversations afterward are what AI Nexus is known for.
 
 **What comes next for AI, for Korea, and for the bridge between Korea and Silicon Valley?**
 
@@ -365,7 +367,7 @@ We want to end the year the way we started it: in one room, with the whole commu
 <li><span class="ye-t">7:00pm &ndash; 8:00pm</span><span class="ye-a"><a href="#dinner-networking">Dinner &amp; Networking</a><br>generously sponsored by KOTRA Silicon Valley</span></li>
 </ul>
 
-**Come for the keynotes. Stay for dinner. Leave with a head start on 2027.**
+**Come for the keynotes. Stay for the people. Leave with a head start on 2027.**
 
 <!--
 - <font color="red"><strong>Please RSVP via <a href="[TO BE ADDED]">this link</a>!</strong></font>
@@ -378,7 +380,7 @@ We want to end the year the way we started it: in one room, with the whole commu
 ## Keynote 1 &ndash; Trends and Future of AI Semiconductors {#keynote-1}
 
 <div class="ye-speaker ye-reveal">
-<div class="ye-icon">🎙️</div>
+<img class="ye-photo" src="https://sungheeyun-photos-02.github.io/resource/ai%20nexus/events/2026%2012%20-%206th/Jongho%20Lee.jpg" alt="Jongho Lee">
 <div>
 <p class="ye-name">Jongho Lee</p>
 <p class="ye-aff">Professor, Dept. of ECE and ISRC (Inter-University Semiconductor Research Center), Seoul National University &middot; Former Minister of Science and ICT, Republic of Korea</p>
@@ -412,8 +414,9 @@ This talk will cover:
 **7pm - 8pm**
 <span style="color: blue; font-style:italic;">Dinner generously provided by KOTRA Silicon Valley.</span>
 
-After the keynotes, we continue the evening over dinner, where many of the best AI Nexus moments happen: the follow-up question, the introduction to someone working on the same problem, the founder meeting a domain expert.
-It is also our last chance in 2026 to thank each other in person.
+Quality networking is what sets AI Nexus apart, and dinner is where it happens.
+Researchers, founders, investors and policymakers from across the Korea&ndash;Silicon Valley community share one table: the follow-up question, the introduction to someone working on the same problem, the founder meeting a domain expert.
+And it is our last chance in 2026 to thank each other in person.
 
 # Why This Forum Matters
 
