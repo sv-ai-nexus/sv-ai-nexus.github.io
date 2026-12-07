@@ -57,7 +57,7 @@ This forum is generously sponsored by the **Consulate General of the Republic of
 
 <div class="img-container-justified">
 &nbsp;
-	<img width="23%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/ai-nexus-logo-01.png">
+	<img width="23%" src="/assets/images/ai-nexus-new-logo.png">
 	<img width="23%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/korean-consulate-general-san-francisco-logo.png">
 	<img width="23%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/kotra-silicon-valley-logo.jpeg">
 	<img width="23%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/kic-silicon-valley-01.png">

@@ -20,6 +20,83 @@ toc_sticky: true
 Our Next Chapter &ndash; Year End Celebration on 16-Dec-2026!
 </h1>
 
+<style>
+/* ---- homepage hero + donate card (scoped hp-; Sunghee, 7-Dec-2026) ---- */
+.page__content .hp-hero{position:relative;overflow:hidden;border-radius:18px;padding:2em 1.8em 1.7em;margin:.6em 0 1.4em;color:#D4E5FF;
+  background-color:#010000;background-image:radial-gradient(60% 70% at 100% 100%,rgba(245,196,81,.18),transparent 70%),radial-gradient(120% 100% at 0% 0%,#1D3799 0%,#0E1E58 45%,#010000 100%)}
+.page__content .hp-hero .hp-lights{position:absolute;left:0;right:0;top:0;height:28px;margin:0;padding:0 1em;list-style:none;display:flex;justify-content:space-between;pointer-events:none}
+.page__content .hp-hero .hp-lights li{position:relative;top:8px;width:8px;height:12px;margin:0;border-radius:50% 50% 45% 45%;animation:hp-tw 2.4s ease-in-out infinite}
+.page__content .hp-hero .hp-lights li:nth-child(3n+1){background:#F5C451;box-shadow:0 0 9px 2px rgba(245,196,81,.8)}
+.page__content .hp-hero .hp-lights li:nth-child(3n+2){background:#E0464E;box-shadow:0 0 9px 2px rgba(224,70,78,.8);animation-delay:.6s}
+.page__content .hp-hero .hp-lights li:nth-child(3n){background:#2FA36B;box-shadow:0 0 9px 2px rgba(47,163,107,.8);animation-delay:1.2s}
+.page__content .hp-hero .hp-grid{display:grid;grid-template-columns:1fr 170px;gap:1.2em;align-items:center}
+@media (max-width:640px){.page__content .hp-hero .hp-grid{grid-template-columns:1fr}.page__content .hp-hero .hp-art{display:none}}
+.page__content .hp-hero .hp-kicker{font-size:.72em;letter-spacing:.16em;text-transform:uppercase;color:#F5C451;margin:0 0 .5em}
+.page__content .hp-hero .hp-title{font-size:2.1em;line-height:1.1;font-weight:800;color:#fff;margin:0 0 .3em}
+.page__content .hp-hero .hp-title span{color:#F5C451}
+.page__content .hp-hero .hp-sub{font-size:.95em;margin:0 0 .9em;color:#D4E5FF}
+.page__content .hp-hero .hp-chips{display:flex;flex-wrap:wrap;gap:.4em;margin:0 0 1.1em;padding:0;list-style:none}
+.page__content .hp-hero .hp-chips li{font-size:.8em;margin:0;border:1px solid rgba(245,196,81,.45);border-radius:999px;background:rgba(1,0,0,.3)}
+.page__content .hp-hero .hp-chips li>span,.page__content .hp-hero .hp-chips li>a{display:block;padding:.3em .7em;color:#D4E5FF !important;text-decoration:none !important}
+.page__content .hp-hero .hp-chips li.hp-link:hover{border-color:#F5C451;background:rgba(245,196,81,.18)}
+.page__content .hp-hero .hp-keys{font-size:.85em;margin:0 0 1.1em;color:#D4E5FF}
+.page__content .hp-hero .hp-keys strong{color:#fff}
+.page__content .hp-hero .hp-cta{display:inline-block;font-weight:700;font-size:.92em;padding:.65em 1.2em;border-radius:999px;margin:0 .4em .4em 0;
+  background:#F5C451;color:#0E1E58 !important;text-decoration:none !important;border:2px solid #F5C451;transition:transform .2s}
+.page__content .hp-hero .hp-cta:hover{transform:translateY(-2px)}
+.page__content .hp-hero .hp-cta.hp-ghost{background:transparent;color:#D4E5FF !important;border-color:#D4E5FF}
+.page__content .hp-hero .hp-art svg{width:100%;height:auto;display:block}
+.page__content .hp-hero .hp-star{transform-origin:85px 22px;animation:hp-pulse 2.4s ease-in-out infinite}
+@keyframes hp-tw{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes hp-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+.page__content .hp-give{border-radius:14px;padding:1.1em 1.3em;margin:.6em 0 1em;color:#3a2a10;border:2px solid #F5C451;
+  background:linear-gradient(135deg,#FFF8E6 0%,#FFEFD0 60%,#FDE2E4 100%)}
+/* section banners + tinted event headings: News (blue), Upcoming (green), Past (warm) (Sunghee, 7-Dec-2026).
+   Pure CSS by h1 id; the HTML of the blocks is untouched. Later rules win for later sections. */
+.page__content h1#ai-nexus-news,.page__content h1#upcoming-events,.page__content h1#past-events{
+  color:#fff;border:0;border-radius:14px;padding:.55em .9em;margin-top:1.6em;font-size:1.5em;line-height:1.25;
+  box-shadow:0 6px 18px rgba(14,30,88,.18);scroll-margin-top:4.5em}
+.page__content h1#ai-nexus-news{background:linear-gradient(120deg,#0E1E58 0%,#1D3799 55%,#3B6BFF 100%)}
+.page__content h1#upcoming-events{background:linear-gradient(120deg,#0E3B2A 0%,#1E7A4E 55%,#2FA36B 100%)}
+.page__content h1#past-events{background:linear-gradient(120deg,#5A1E1E 0%,#B5452F 50%,#E0A33A 100%)}
+.page__content h1#ai-nexus-news::before{content:"📰 "}
+.page__content h1#upcoming-events::before{content:"🗓️ "}
+.page__content h1#past-events::before{content:"✨ "}
+.page__content h1#ai-nexus-news ~ h2,.page__content h1#upcoming-events ~ h2,.page__content h1#past-events ~ h2{
+  border:0;border-left:5px solid;border-radius:8px;padding:.45em .75em;margin-top:1.4em;line-height:1.35}
+.page__content h1#ai-nexus-news ~ h2{border-left-color:#3B6BFF;background:#EEF3FF;color:#0E1E58}
+.page__content h1#upcoming-events ~ h2{border-left-color:#2FA36B;background:#EDF8F1;color:#123D2A}
+.page__content h1#past-events ~ h2{border-left-color:#E0464E;background:#FFF3EA;color:#4A1E12}
+@media (prefers-reduced-motion:reduce){.page__content .hp-hero *{animation:none !important}}
+</style>
+<div class="hp-hero">
+<ul class="hp-lights" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ul>
+<div class="hp-grid">
+<div>
+<p class="hp-kicker">6th Chapter &middot; with KOTRA Silicon Valley</p>
+<p class="hp-title">A Toast to <span>2026</span></p>
+<p class="hp-sub">Two keynotes, dinner, and the conversations that make AI Nexus, on one warm December evening.</p>
+<ul class="hp-chips">
+<li><span>📅 Wed, 16-Dec-2026</span></li>
+<li><span>🕔 5pm &ndash; 8pm PST</span></li>
+<li class="hp-link"><a href="https://maps.app.goo.gl/rodukzZGtDmz2XZM9">📍 Alaska @ KOTRA / KIC Silicon Valley</a></li>
+<li class="hp-link"><a href="https://stanford.zoom.us/j/92009934116?pwd=M2cBQGeFuxfNWCd2AIjpnbTXyTMWqO.1">🌎 Also LIVE online</a></li>
+</ul>
+<p class="hp-keys">Keynotes: <strong>Jongho Lee</strong> (Former Minister of Science and ICT) &middot; <strong>Yumi Park</strong> (Korea Investment Corporation)</p>
+<a class="hp-cta" href="https://luma.com/xu6fhh6p">👉 RSVP on Luma</a><a class="hp-cta hp-ghost" href="/event-announcements/06">See the program</a>
+</div>
+<div class="hp-art" aria-hidden="true"><svg viewBox="0 0 170 190" role="img" aria-label="A Christmas tree with a gold star and lights">
+<rect x="77" y="150" width="16" height="22" rx="2" fill="#7A4A21"/>
+<polygon points="85,26 48,82 122,82" fill="#1E7A4E"/><polygon points="85,50 38,114 132,114" fill="#2FA36B"/><polygon points="85,80 28,152 142,152" fill="#1E7A4E"/>
+<path d="M56 78 Q85 94 114 74 M46 110 Q85 128 124 106 M36 146 Q85 164 134 140" fill="none" stroke="#F5C451" stroke-width="1.5" opacity=".8"/>
+<g><circle cx="66" cy="83" r="3.4" fill="#E0464E"/><circle cx="104" cy="81" r="3.4" fill="#D4E5FF"/><circle cx="58" cy="117" r="3.4" fill="#F5C451"/><circle cx="85" cy="122" r="3.4" fill="#E0464E"/><circle cx="112" cy="114" r="3.4" fill="#D4E5FF"/><circle cx="48" cy="151" r="3.4" fill="#D4E5FF"/><circle cx="76" cy="157" r="3.4" fill="#F5C451"/><circle cx="104" cy="156" r="3.4" fill="#E0464E"/><circle cx="128" cy="146" r="3.4" fill="#F5C451"/></g>
+<polygon class="hp-star" points="85,8 90,19 102,20 93,28 96,40 85,33 74,40 77,28 68,20 80,19" fill="#F5C451"/>
+<rect x="40" y="166" width="22" height="16" rx="2" fill="#E0464E"/><rect x="49" y="166" width="4" height="16" fill="#F5C451"/>
+<rect x="108" y="162" width="26" height="20" rx="2" fill="#D4E5FF"/><rect x="119" y="162" width="4" height="20" fill="#E0464E"/>
+</svg></div>
+</div>
+</div>
+
 <h2 id="year-end-celebration-2026">
 (16-Dec-2026) [AI Nexus's 6th Chapter] AI Nexus x KOTRA SV Joint 2026 Year End Celebration!
 </h2>
@@ -31,8 +108,8 @@ Closing out 2026 with two keynotes, congratulatory remarks, and dinner with the 
 <ul>
 <li>
 	<a href="/event-announcements/06">Announcement Page</a>
-	<!--&middot;
-	<a href="[TO BE ADDED]">Luma Page</a-->
+	&middot;
+	<a href="https://luma.com/xu6fhh6p">Luma Page</a>
 </li>
 <li>
 	date &amp; time: 16-Dec-2026 (wed) 5pm&ndash;8pm
@@ -49,6 +126,10 @@ Closing out 2026 with two keynotes, congratulatory remarks, and dinner with the 
 	</li>
 	<li>
 		Yumi Park, Head of Americas, Korea Investment Corporation (KIC)
+		<!--
+			title: The Changing Global Investment Landscape and the Role of Sovereign Wealth Funds
+			summary: AI investment and the growth of private markets drive demand for long-term, large-scale capital; sovereign wealth funds (about $15 trillion) are shifting from quiet LPs to structural capital leading AI and infrastructure deals. The post-midterm AI and semiconductor correction is a delay, not a derailment. Founders and VCs should check whose money it is (mandate, governance, home-country ties) before the size.
+		-->
 	</li>
 	</ul>
 </li>
@@ -69,24 +150,31 @@ Closing out 2026 with two keynotes, congratulatory remarks, and dinner with the 
 <li>
 	sponsor: KOTRA Silicon Valley
 </li>
-<!--li>
-	or join online: 🌎 <a href="[TO BE ADDED]">Zoom link</a> (<span class="emph">live broadcast</span>)
-</li-->
+<li>
+	or join online: 🌎 <a href="https://stanford.zoom.us/j/92009934116?pwd=M2cBQGeFuxfNWCd2AIjpnbTXyTMWqO.1">Zoom link</a> (<span class="emph">live broadcast</span>, 5:30pm &ndash; 7pm PST)
+</li>
 </ul>
+
+<div class="img-container-justified">
+&nbsp;
+	<img width="22%" src="/assets/images/ai-nexus-new-logo.png">
+	<img width="22%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/kotra-silicon-valley-logo.jpeg">
+&nbsp;
+</div>
 
 <div class="notice--warning">
 <strong>🌎 Every Chapter is broadcast LIVE!</strong><br>
 Since Legal Frontiers on 18-Nov-2026, AI Nexus broadcasts <strong>every Chapter live online</strong>,
 so you can join us from Seoul, New York, Boston, or anywhere else. Attending online counts toward
 <a href="#join-us-at-kakaotalk">AI Nexus membership</a>, too.<br>
-<!--strong>👉 <a href="[TO BE ADDED]">Or join online via Zoom</a></strong-->
+<strong>👉 <a href="https://stanford.zoom.us/j/92009934116?pwd=M2cBQGeFuxfNWCd2AIjpnbTXyTMWqO.1">Or join online via Zoom</a></strong> (online session 5:30pm &ndash; 7pm PST)
 </div>
 
 <h1 id="donate">
 🎉 AI Nexus Now Accepts Donations!
 </h1>
 
-<div class="notice--success">
+<div class="hp-give">
 <strong>Congratulations to us all: Silicon Valley AI Nexus (a California 501(c)(3) nonprofit) finally has a bank account!</strong><br>
 You can now support AI Nexus directly via <strong>Zelle</strong>, as much as you like.
 (Please don't send more than $30,000 at once. 😉)
@@ -517,6 +605,8 @@ ask who answers when AI does work that once required a lawyer&rsquo;s or a judge
 		-->
 	</li>
 	</ul>
+</li>
+</ul>
 
 <!-- ================= Oct-2026 ================= -->
 
@@ -591,7 +681,7 @@ two angles <span class="emph">rarely</span> discussed in the same room.
 
 <div class="img-container-justified">
 &nbsp;
-	<img width="23%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/ai-nexus-logo-01.png">
+	<img width="23%" src="/assets/images/ai-nexus-new-logo.png">
 	<img width="23%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/korean-consulate-general-san-francisco-logo.png">
 	<img width="23%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/kotra-silicon-valley-logo.jpeg">
 	<img width="23%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/kic-silicon-valley-01.png">
@@ -648,7 +738,7 @@ co-hosted by KIC Silicon Valley, LIKELION US, and AI Nexus.
 
 <div class="img-container-justified">
 &nbsp;
-	<img width="25%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/ai-nexus-logo-01.png">
+	<img width="25%" src="/assets/images/ai-nexus-new-logo.png">
 	<img width="25%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/kic-silicon-valley-01.png">
 	<img width="25%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/likelion-logo-01.png">
 &nbsp;
@@ -734,9 +824,9 @@ professionals in Silicon Valley.
 
 <div class="img-container-justified">
 &nbsp;
-	<img style="width: 15.68%;" src="https://sungheeyun-photos-02.github.io/resource/org-logos/ai-nexus-logo-01.png">
+	<img style="width: 15.68%;" src="/assets/images/ai-nexus-new-logo.png">
 	<img style="width: 58.64%;" src="https://sungheeyun-photos-02.github.io/resource/org-logos/sv-reboot-logo-01.png">
-	<img style="width: 15.68%;" src="https://sungheeyun-photos-02.github.io/resource/org-logos/ai-nexus-logo-01.png">
+	<img style="width: 15.68%;" src="/assets/images/ai-nexus-new-logo.png">
 &nbsp;
 </div>
 
@@ -809,7 +899,7 @@ Students spoke first, practitioners responded &mdash; reverse mentoring in actio
 
 <div class="img-container-justified">
 &nbsp;
-	<img width="25%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/ai-nexus-logo-01.png">
+	<img width="25%" src="/assets/images/ai-nexus-new-logo.png">
 	<img width="25%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/kasc-logo-01.png">
 	<img width="25%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/korean-consulate-general-san-francisco-logo.png">
 &nbsp;
@@ -887,7 +977,7 @@ KIC Silicon Valley and KITECH, together with K-BIOX and KOLIS.
 
 <div class="img-container-justified">
 &nbsp;
-	<img width="25%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/ai-nexus-logo-01.png">
+	<img width="25%" src="/assets/images/ai-nexus-new-logo.png">
 	<img width="25%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/kic-silicon-valley-01.png">
 &nbsp;
 </div>
@@ -932,7 +1022,7 @@ KIC Silicon Valley and KITECH, together with K-BIOX and KOLIS.
 
 <div class="img-container-justified">
 &nbsp;
-<img style="max-width: 22%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/ai-nexus-logo-01.png">
+<img style="max-width: 22%" src="/assets/images/ai-nexus-new-logo.png">
 <img style="max-width: 22%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/kic-silicon-valley-01.png">
 &nbsp;
 </div>

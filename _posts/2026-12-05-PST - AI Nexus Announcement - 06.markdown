@@ -54,9 +54,16 @@ author_profile: true
 .page__content .ye-sub{font-size:clamp(1.05em,2.2vw,1.3em);line-height:1.35;margin:0 0 1.1em;color:#D4E5FF}
 .page__content .ye-chips{display:flex;flex-wrap:wrap;gap:.45em;margin:0 0 1.3em;padding:0;list-style:none}
 .page__content .ye-chips li{font-size:.85em;padding:.32em .7em;border:1px solid rgba(245,196,81,.45);border-radius:999px;background:rgba(1,0,0,.3)}
+.page__content .ye-chips li.ye-chip-link{padding:0;transition:border-color .2s,background .2s}
+.page__content .ye-chips li.ye-chip-link a{display:block;padding:.32em .7em;color:inherit !important;text-decoration:none !important}
+.page__content .ye-chips li.ye-chip-link:hover{border-color:#F5C451;background:rgba(245,196,81,.18)}
 .page__content .ye-cta{display:inline-block;font-weight:700;font-size:.95em;padding:.7em 1.25em;border-radius:999px;text-decoration:none !important;
   background:#F5C451;color:#010000 !important;border:2px solid #F5C451;transition:transform .18s ease,background .18s ease;margin:0 .5em .5em 0}
 .page__content .ye-cta:hover{transform:translateY(-2px);background:#ffd877}
+.page__content .ye-rsvp{font-size:var(--body-font-size,16px);text-align:center;background:#FFF8E6;border:2px solid #F5C451;border-radius:16px;padding:1.1em 1em 1em;margin:1.4em 0}
+.page__content .ye-rsvp .ye-rsvp-btn{display:inline-block;font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.15em;padding:.75em 1.6em;border-radius:999px;background:#E0464E;color:#fff !important;text-decoration:none !important;box-shadow:0 6px 16px rgba(224,70,78,.35);transition:transform .2s,box-shadow .2s}
+.page__content .ye-rsvp .ye-rsvp-btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,70,78,.45)}
+.page__content .ye-rsvp .ye-rsvp-sub{display:block;margin-top:.6em;font-size:.85em;color:#595959}
 .page__content .ye-cta.ye-ghost{background:transparent;color:#D4E5FF !important;border-color:#D4E5FF}
 .page__content .ye-cta.ye-ghost:hover{background:rgba(212,229,255,.12)}
 .page__content .ye-tree{width:100%;max-width:250px;margin:0 auto;display:block}
@@ -79,6 +86,9 @@ author_profile: true
   box-shadow:0 1px 2px rgba(14,30,88,.06);transition:transform .2s ease,box-shadow .2s ease}
 .page__content .ye-card.ye-red{border-top-color:#E0464E}
 .page__content .ye-card.ye-pine{border-top-color:#2FA36B}
+.page__content .ye-card .ye-cardlink{position:absolute;inset:0;z-index:2;border-radius:14px}
+.page__content .ye-card .ye-cardlink:focus-visible{outline:3px solid #1D3799;outline-offset:2px}
+.page__content .ye-card:has(.ye-cardlink){cursor:pointer}
 .page__content .ye-card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(14,30,88,.12)}
 .page__content .ye-card .ye-icon{font-size:1.9em;line-height:1;margin-bottom:.5em}
 .page__content .ye-card .ye-role{font-family:'Montserrat',sans-serif;font-size:.72em;letter-spacing:.18em;text-transform:uppercase;color:#B5452F;margin-bottom:.35em}
@@ -180,14 +190,12 @@ to share this celebration!
 <ul class="ye-chips ye-fade">
 <li>📅 Wed, 16-Dec-2026</li>
 <li>🕔 5pm &ndash; 8pm PST</li>
-<li>📍 Alaska @ KOTRA / KIC Silicon Valley</li>
+<li class="ye-chip-link"><a href="https://maps.app.goo.gl/rodukzZGtDmz2XZM9" aria-label="Alaska @ KOTRA / KIC Silicon Valley on Google Maps">📍 Alaska @ KOTRA / KIC Silicon Valley</a></li>
 <li>🍽 Dinner by KOTRA Silicon Valley</li>
-<li>🌎 Also LIVE online</li>
+<li class="ye-chip-link"><a href="https://stanford.zoom.us/j/92009934116?pwd=M2cBQGeFuxfNWCd2AIjpnbTXyTMWqO.1" aria-label="Join online via Zoom">🌎 Also LIVE online</a></li>
 </ul>
 <p class="ye-fade" style="margin:0">
-<!--
-<a class="ye-cta" href="[TO BE ADDED]">Register on Luma &rarr;</a>
--->
+<a class="ye-cta" href="https://luma.com/xu6fhh6p">Register on Luma &rarr;</a>
 <a class="ye-cta ye-ghost" href="#event-schedule">See the program</a>
 </p>
 </div>
@@ -228,10 +236,10 @@ to share this celebration!
 <div class="ye-give-grid">
 <div class="ye-give-panel">
 <p class="ye-k">Raised vs. paid out</p>
-<svg viewBox="0 0 220 132" role="img" aria-label="Bar chart: $600 raised from donations so far; $0.00 paid to volunteers and board members">
+<svg viewBox="0 0 220 132" role="img" aria-label="Bar chart: $1,600 raised from donations so far; $0.00 paid to volunteers and board members">
   <line x1="20" y1="96" x2="200" y2="96" stroke="#d9cfb8" stroke-width="2"/>
   <rect x="35" y="26" width="50" height="70" rx="6" fill="#2FA36B"/>
-  <text x="60" y="20" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" fill="#0E1E58">$600</text>
+  <text x="60" y="20" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" fill="#0E1E58">$1,600</text>
   <rect x="135" y="94" width="50" height="2" rx="1" fill="#E0464E"/>
   <text x="160" y="86" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" fill="#E0464E">$0.00</text>
   <text x="60" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#595959">donations so far</text>
@@ -240,19 +248,22 @@ to share this celebration!
 </svg>
 </div>
 <div class="ye-give-panel">
-<p class="ye-k">Our first two donors</p>
-<svg viewBox="0 0 220 120" role="img" aria-label="Donut chart: two gifts of $300 each, one from a partner organization and one from a member">
+<p class="ye-k">Our first three donors</p>
+<svg viewBox="0 0 220 120" role="img" aria-label="Donut chart: three gifts, $1,600 in all: $1,000 from a member, $300 from a partner organization and $300 from a member">
   <g transform="translate(60,60)">
-    <circle r="38" fill="none" stroke="#F5C451" stroke-width="18" stroke-dasharray="119.4 238.8" transform="rotate(-90)"/>
-    <circle r="38" fill="none" stroke="#E0464E" stroke-width="18" stroke-dasharray="119.4 238.8" stroke-dashoffset="-119.4" transform="rotate(-90)"/>
-    <text y="5" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" fill="#0E1E58">2</text>
+    <circle r="38" fill="none" stroke="#2FA36B" stroke-width="18" stroke-dasharray="149.2 238.8" transform="rotate(-90)"/>
+    <circle r="38" fill="none" stroke="#F5C451" stroke-width="18" stroke-dasharray="44.8 238.8" stroke-dashoffset="-149.2" transform="rotate(-90)"/>
+    <circle r="38" fill="none" stroke="#E0464E" stroke-width="18" stroke-dasharray="44.8 238.8" stroke-dashoffset="-194.0" transform="rotate(-90)"/>
+    <text y="5" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" fill="#0E1E58">3</text>
   </g>
-  <rect x="118" y="38" width="10" height="10" rx="2" fill="#F5C451"/>
-  <text x="133" y="47" font-family="Arial, sans-serif" font-size="10.5" fill="#3a2a10">$300 &middot; partner org</text>
-  <rect x="118" y="66" width="10" height="10" rx="2" fill="#E0464E"/>
-  <text x="133" y="75" font-family="Arial, sans-serif" font-size="10.5" fill="#3a2a10">$300 &middot; member</text>
+  <rect x="118" y="30" width="10" height="10" rx="2" fill="#2FA36B"/>
+  <text x="133" y="39" font-family="Arial, sans-serif" font-size="10.5" fill="#3a2a10">$1,000 &middot; member</text>
+  <rect x="118" y="55" width="10" height="10" rx="2" fill="#F5C451"/>
+  <text x="133" y="64" font-family="Arial, sans-serif" font-size="10.5" fill="#3a2a10">$300 &middot; partner org</text>
+  <rect x="118" y="80" width="10" height="10" rx="2" fill="#E0464E"/>
+  <text x="133" y="89" font-family="Arial, sans-serif" font-size="10.5" fill="#3a2a10">$300 &middot; member</text>
 </svg>
-<p class="ye-cap">Thank you to a partner organization that worked with us all year, and a member who has been with us from day one.</p>
+<p class="ye-cap">Thank you to a member who gave the day our bank account opened, a partner organization that worked with us all year, and a member who has been with us from day one.</p>
 </div>
 <div class="ye-give-panel">
 <p class="ye-k">What your gift keeps going</p>
@@ -282,18 +293,21 @@ to share this celebration!
 <p class="ye-fine">Silicon Valley AI Nexus Inc. is a California 501(c)(3) nonprofit. Please consult your tax advisor about your own situation.</p>
 </div>
 
-<!--
 <div class="notice--warning">
 <strong>🌎 Broadcasting LIVE via Zoom</strong><br>
-<strong>👉 <a href="[TO BE ADDED]">[TO BE ADDED]</a></strong>
+<strong>👉 <a href="https://stanford.zoom.us/j/92009934116?pwd=M2cBQGeFuxfNWCd2AIjpnbTXyTMWqO.1">Join online via Zoom</a></strong><br>
+The online session runs from 5:30pm to 7pm (PST), covering both keynotes.
 </div>
--->
 
 # Invitation
 
 This year AI Nexus became a registered 501(c)(3) nonprofit, took a seat at the San Francisco AI Summit, started broadcasting its forums worldwide, and launched six member-led interest groups.
 We want to end the year the way we started it: in one room, with the whole community.
 The talks open the evening; the conversations afterward are what AI Nexus is known for.
+
+🌎 **And once again, we are going LIVE to the WORLD!**
+Since Legal Frontiers on 18-Nov-2026, every AI Nexus Chapter is broadcast live online, and we will keep doing so for every Chapter from here on.
+Wherever you are, Seoul, New York, Boston or anywhere else, <a href="https://stanford.zoom.us/j/92009934116?pwd=M2cBQGeFuxfNWCd2AIjpnbTXyTMWqO.1">join us via Zoom</a> for both keynotes (5:30pm -- 7pm PST).
 
 **What comes next for AI, for Korea, and for the bridge between Korea and Silicon Valley?**
 
@@ -307,6 +321,7 @@ The talks open the evening; the conversations afterward are what AI Nexus is kno
 - **Date**: 16-Dec-2026 (wed)
 - **Time**: 5pm -- 8pm (Pacific Standard Time)
 - **Venue**: [Alaska @ KOTRA / KIC Silicon Valley](https://maps.app.goo.gl/rodukzZGtDmz2XZM9)
+- **Online**: 🌎 LIVE broadcast via [Zoom](https://stanford.zoom.us/j/92009934116?pwd=M2cBQGeFuxfNWCd2AIjpnbTXyTMWqO.1) (5:30pm -- 7pm PST)
 - **Keynote Speakers**
   - **Jongho Lee** - Former Minister of Science and ICT, Republic of Korea
   - **Yumi Park** - Head of Americas, Korea Investment Corporation (KIC)
@@ -315,12 +330,9 @@ The talks open the evening; the conversations afterward are what AI Nexus is kno
   - The Head of KOTRA Silicon Valley
 - <span class="ye-hl"><strong>Sponsor</strong>: KOTRA Silicon Valley</span>
 
-<!--
-- <font color="red"><strong>Please RSVP via <a href="[TO BE ADDED]">this link</a>!</strong></font>
--->
-
 <div class="ye-cards ye-reveal">
 <div class="ye-card ye-red">
+<a class="ye-cardlink" href="#keynote-1" aria-label="Keynote 1 details: Jongho Lee"></a>
 <div class="ye-icon">🎙️</div>
 <div class="ye-role">Keynote 1</div>
 <p class="ye-name">Jongho Lee</p>
@@ -329,11 +341,12 @@ The talks open the evening; the conversations afterward are what AI Nexus is kno
 <span class="ye-when">5:30pm &middot; Keynote + Q&amp;A</span>
 </div>
 <div class="ye-card ye-red">
+<a class="ye-cardlink" href="#keynote-2" aria-label="Keynote 2 details: Yumi Park"></a>
 <div class="ye-icon">🌉</div>
 <div class="ye-role">Keynote 2</div>
 <p class="ye-name">Yumi Park</p>
 <p class="ye-aff">Head of Americas, Korea Investment Corporation (KIC)</p>
-<p class="ye-talk">[TBD: keynote title]</p>
+<p class="ye-talk">The Changing Global Investment Landscape and the Role of Sovereign Wealth Funds</p>
 <span class="ye-when">6:30pm &middot; Keynote + Q&amp;A</span>
 </div>
 <div class="ye-card ye-pine">
@@ -345,16 +358,221 @@ The talks open the evening; the conversations afterward are what AI Nexus is kno
 </div>
 </div>
 
-<div class="ye-year ye-reveal">
-<p class="ye-year-h">✨ Our 2026, month by month</p>
-<ul class="ye-months">
-<li><b>June</b>Our 1st Chapter, The Silicon Stethoscope &mdash; 104 attendees</li>
-<li><b>July</b>Registered as a 501(c)(3) nonprofit, a seat at the <a href="https://lnkd.in/p/gYiV7rWv">SF AI Summit</a>, and our 2nd Chapter with KASC at Stanford</li>
-<li><b>August</b>Our 3rd Chapter, Builders Only, and the K-Scaleup Forum in Daegu</li>
-<li><b>October</b>Our 4th Chapter, AI, Power, and Security &mdash; 121 registrants</li>
-<li><b>November</b>Our 5th Chapter, Legal Frontiers, at Stanford &mdash; 123 registrants and our first live broadcast</li>
-<li class="ye-now"><b>December</b>Our 6th Chapter: we raise a glass to all of it, together 🥂</li>
-</ul>
+<style>
+/* ---- Year in review (year_timeline.py; scoped with yr-) ---- */
+.page__content .yr{font-size:var(--body-font-size,16px);background:#0E1E58;color:#D4E5FF;border-radius:16px;padding:1.4em 1.5em 1.2em;margin:1.4em 0}
+.page__content .yr .yr-h{font-weight:700;font-family:'Montserrat',sans-serif;color:#F5C451;margin:0 0 .2em;font-size:1.25em;border:0}
+.page__content .yr .yr-sub{margin:0 0 1em;font-size:.9em;color:#D4E5FF;opacity:.85}
+.page__content .yr .yr-m{display:flex;align-items:center;gap:.6em;font-family:'Montserrat',sans-serif;font-weight:700;color:#F5C451;font-size:.78em;letter-spacing:.16em;text-transform:uppercase;margin:1.1em 0 .6em}
+.page__content .yr .yr-m::after{content:"";flex:1;height:1px;background:rgba(212,229,255,.22)}
+.page__content .yr .yr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.8em}
+.page__content .yr .yr-cell{display:flex;flex-direction:column}
+.page__content .yr .yr-cell .yr-c{flex:1}
+.page__content .yr .yr-run .yr-m{margin-top:.2em}
+.page__content .yr .yr-c{position:relative;display:flex;flex-direction:column;background:rgba(212,229,255,.07);border:1px solid rgba(212,229,255,.18);border-radius:12px;overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s}
+.page__content .yr .yr-c:hover{transform:translateY(-3px);border-color:rgba(245,196,81,.7);box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.page__content .yr .yr-c img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 60%;margin:0;border-radius:0}
+.page__content .yr .yr-c img.yr-contain{object-fit:contain;object-position:50% 50%;background:#0B1640}
+.page__content .yr .yr-tree{display:block;width:100%;aspect-ratio:16/10;background:radial-gradient(120% 100% at 50% 0%,#1D3799 0%,#0E1E58 55%,#010000 100%);border-bottom:1px solid rgba(245,196,81,.35)}
+.page__content .yr .yr-tree .yr-lights circle{animation:yr-tw 1.8s ease-in-out infinite}
+.page__content .yr .yr-tree .yr-lights circle:nth-child(3n+2){animation-delay:.6s}
+.page__content .yr .yr-tree .yr-lights circle:nth-child(3n){animation-delay:1.2s}
+.page__content .yr .yr-tree .yr-star{transform-origin:160px 40px;animation:yr-pulse 2.4s ease-in-out infinite}
+.page__content .yr .yr-tree .yr-snow circle{animation:yr-fall 6s linear infinite}
+.page__content .yr .yr-tree .yr-snow circle:nth-child(odd){animation-duration:8s;animation-delay:-3s}
+@keyframes yr-tw{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes yr-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+@keyframes yr-fall{0%{transform:translateY(-20px)}100%{transform:translateY(210px)}}
+@media (prefers-reduced-motion:reduce){.page__content .yr .yr-tree *{animation:none !important}}
+.page__content .yr .yr-ph{aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;font-size:2.4em;background:radial-gradient(120% 100% at 0% 0%,#1D3799 0%,#0E1E58 60%,#010000 100%);border-bottom:1px solid rgba(212,229,255,.12)}
+.page__content .yr .yr-b{padding:.7em .85em .8em}
+.page__content .yr .yr-d{display:block;font-family:'Montserrat',sans-serif;font-size:.7em;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#F5C451;margin-bottom:.25em}
+.page__content .yr .yr-t{display:block;font-weight:700;font-size:.92em;line-height:1.3;color:#fff;margin-bottom:.25em}
+.page__content .yr .yr-l{display:block;font-size:.84em;line-height:1.4;color:#D4E5FF}
+.page__content .yr .yr-k{display:inline-block;font-family:'Montserrat',sans-serif;font-size:.62em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:.15em .6em;margin-left:.4em;vertical-align:.15em}
+.page__content .yr .yr-k.chapter{background:#E0464E;color:#fff}
+.page__content .yr .yr-k.cohost{background:#2FA36B;color:#fff}
+.page__content .yr .yr-k.mou{background:#D4E5FF;color:#0E1E58}
+.page__content .yr .yr-k.news{background:#F5C451;color:#0E1E58}
+.page__content .yr .yr-c.now{border-color:#F5C451;background:rgba(245,196,81,.12)}
+.page__content .yr .yr-a{position:absolute;inset:0;z-index:2}
+.page__content .yr .yr-a:focus-visible{outline:3px solid #F5C451;outline-offset:-3px;border-radius:12px}
+</style>
+<div class="yr ye-reveal" id="year-in-review">
+<p class="yr-h">✨ Our 2026, month by month</p>
+<p class="yr-sub">6 Chapters, 4 co-hosted programs, 3 MOUs, a 501(c)(3), and a seat at the SF AI Summit. Click any card for the full story.</p>
+<div class="yr-m">June</div>
+<div class="yr-grid">
+<div class="yr-c">
+<a class="yr-a" href="/#mou-snu-2026" aria-label="MOU with SNU College of Engineering"></a>
+<img src="https://sungheeyun-photos-02.github.io/resource/ai%20nexus/year%20in%20review/2026/06-11%20-%20MOU%20with%20SNU%20College%20of%20Engineering.jpg" alt="MOU with SNU College of Engineering" loading="lazy">
+<div class="yr-b">
+<span class="yr-d">11-Jun<span class="yr-k mou">MOU</span></span>
+<span class="yr-t">MOU with SNU College of Engineering</span>
+<span class="yr-l">A three-year partnership for AI research, education and talent</span>
+</div>
+</div>
+<div class="yr-c">
+<a class="yr-a" href="/#silicon-stethoscope" aria-label="1st Chapter: The Silicon Stethoscope"></a>
+<img src="https://sungheeyun-photos-02.github.io/resource/ai%20nexus/year%20in%20review/2026/06-25%20-%201st%20Chapter%20-%20The%20Silicon%20Stethoscope.jpg" alt="1st Chapter: The Silicon Stethoscope" loading="lazy">
+<div class="yr-b">
+<span class="yr-d">25-Jun<span class="yr-k chapter">Chapter</span></span>
+<span class="yr-t">1st Chapter: The Silicon Stethoscope</span>
+<span class="yr-l">Korea&#x27;s medical reality meets Silicon Valley&#x27;s AI vision — 104 attendees</span>
+</div>
+</div>
+</div>
+<div class="yr-m">July</div>
+<div class="yr-grid">
+<div class="yr-c">
+<a class="yr-a" href="/#bio-physical-ai-networking-night" aria-label="BIO &amp; Physical AI Networking Night"></a>
+<img class="yr-contain" src="https://sungheeyun-photos-02.github.io/resource/ai%20nexus/year%20in%20review/2026/07-09%20-%20BIO%20and%20Physical%20AI%20Networking%20Night.jpg" alt="BIO &amp; Physical AI Networking Night" loading="lazy">
+<div class="yr-b">
+<span class="yr-d">9-Jul<span class="yr-k cohost">Co-hosted</span></span>
+<span class="yr-t">BIO &amp; Physical AI Networking Night</span>
+<span class="yr-l">Physical AI in bio, healthcare and robotics, with KIC Silicon Valley and KITECH</span>
+</div>
+</div>
+<div class="yr-c">
+<a class="yr-a" href="/#snu-eng-ent-program" aria-label="SNU Engineering Entrepreneurship Program"></a>
+<img src="https://sungheeyun-photos-02.github.io/resource/ai%20nexus/year%20in%20review/2026/07-10%20-%20SNU%20Engineering%20Entrepreneurship%20Program.jpg" alt="SNU Engineering Entrepreneurship Program" loading="lazy">
+<div class="yr-b">
+<span class="yr-d">10–20-Jul<span class="yr-k cohost">Co-hosted</span></span>
+<span class="yr-t">SNU Engineering Entrepreneurship Program</span>
+<span class="yr-l">11 days in Silicon Valley: 13 student teams and 6 mentors</span>
+</div>
+</div>
+<div class="yr-c">
+<a class="yr-a" href="/#nonprofit-registration-2026" aria-label="A registered 501(c)(3) nonprofit"></a>
+<div class="yr-ph" aria-hidden="true">🏛️</div>
+<div class="yr-b">
+<span class="yr-d">15-Jul<span class="yr-k news">Milestone</span></span>
+<span class="yr-t">A registered 501(c)(3) nonprofit</span>
+<span class="yr-l">From a community forum to an enduring institution</span>
+</div>
+</div>
+<div class="yr-c">
+<a class="yr-a" href="/#sf-ai-summit-2026" aria-label="San Francisco AI Summit"></a>
+<img src="https://sungheeyun-photos-02.github.io/resource/ai%20nexus/year%20in%20review/2026/07-24%20-%20SF%20AI%20Summit.jpg" alt="San Francisco AI Summit" loading="lazy">
+<div class="yr-b">
+<span class="yr-d">24-Jul<span class="yr-k news">Milestone</span></span>
+<span class="yr-t">San Francisco AI Summit</span>
+<span class="yr-l">A key role at the historic summit with President Lee Jae-myung and the leaders of AI</span>
+</div>
+</div>
+<div class="yr-c">
+<a class="yr-a" href="/#ai-kasc-joint-colloquium" aria-label="2nd Chapter: Bridge Builders, with KASC"></a>
+<img src="https://sungheeyun-photos-02.github.io/resource/ai%20nexus/year%20in%20review/2026/07-29%20-%202nd%20Chapter%20-%20Bridge%20Builders.jpg" alt="2nd Chapter: Bridge Builders, with KASC" loading="lazy">
+<div class="yr-b">
+<span class="yr-d">29-Jul<span class="yr-k chapter">Chapter</span></span>
+<span class="yr-t">2nd Chapter: Bridge Builders, with KASC</span>
+<span class="yr-l">Students spoke first, practitioners responded — reverse mentoring at Stanford</span>
+</div>
+</div>
+</div>
+<div class="yr-m">August</div>
+<div class="yr-grid">
+<div class="yr-c">
+<a class="yr-a" href="/#builders-only" aria-label="3rd Chapter: Builders Only"></a>
+<img class="yr-contain" src="https://sungheeyun-photos-02.github.io/resource/ai%20nexus/year%20in%20review/2026/08-11%20-%203rd%20Chapter%20-%20Builders%20Only.jpg" alt="3rd Chapter: Builders Only" loading="lazy">
+<div class="yr-b">
+<span class="yr-d">11-Aug<span class="yr-k chapter">Chapter</span></span>
+<span class="yr-t">3rd Chapter: Builders Only</span>
+<span class="yr-l">A 30-seat working room on agentic coding, and the debut of Sunbay</span>
+</div>
+</div>
+<div class="yr-c">
+<a class="yr-a" href="/#mou-ktme-2026" aria-label="MOU with the Korean Society for Technology Management &amp; Economics"></a>
+<img src="https://sungheeyun-photos-02.github.io/resource/ai%20nexus/year%20in%20review/2026/08-23%20-%20MOU%20with%20KSTME.jpg" alt="MOU with the Korean Society for Technology Management &amp; Economics" loading="lazy">
+<div class="yr-b">
+<span class="yr-d">23-Aug<span class="yr-k mou">MOU</span></span>
+<span class="yr-t">MOU with the Korean Society for Technology Management &amp; Economics</span>
+<span class="yr-l">Signed in Seoul, for joint research and co-hosted forums</span>
+</div>
+</div>
+<div class="yr-c">
+<a class="yr-a" href="/#mou-kswan-sag-2026" aria-label="MOU with KSWAN Ventures &amp; SAG Korea"></a>
+<img src="https://sungheeyun-photos-02.github.io/resource/ai%20nexus/year%20in%20review/2026/08-24%20-%20MOU%20with%20KSWAN%20Ventures%20and%20SAG%20Korea.jpg" alt="MOU with KSWAN Ventures &amp; SAG Korea" loading="lazy">
+<div class="yr-b">
+<span class="yr-d">24-Aug<span class="yr-k mou">MOU</span></span>
+<span class="yr-t">MOU with KSWAN Ventures &amp; SAG Korea</span>
+<span class="yr-l">Signed at the K-Scaleup Forum, for the global startup ecosystem</span>
+</div>
+</div>
+<div class="yr-c">
+<a class="yr-a" href="/#k-scaleup-forum" aria-label="K-Scaleup Forum, Daegu"></a>
+<img src="https://sungheeyun-photos-02.github.io/resource/ai%20nexus/year%20in%20review/2026/08-24%20-%20K-Scaleup%20Forum%20Daegu.jpg" alt="K-Scaleup Forum, Daegu" loading="lazy">
+<div class="yr-b">
+<span class="yr-d">24-Aug<span class="yr-k cohost">Co-hosted</span></span>
+<span class="yr-t">K-Scaleup Forum, Daegu</span>
+<span class="yr-l">AI Nexus crossed the Pacific: a Silicon Valley view for Korean founders</span>
+</div>
+</div>
+</div>
+<div class="yr-grid yr-run">
+<div class="yr-cell">
+<div class="yr-m">September</div>
+<div class="yr-c">
+<a class="yr-a" href="/#k-ai-trend-talk" aria-label="K-AI Trend Talk"></a>
+<img class="yr-contain" src="https://sungheeyun-photos-02.github.io/resource/ai%20nexus/year%20in%20review/2026/09-12%20-%20K-AI%20Trend%20Talk.jpg" alt="K-AI Trend Talk" loading="lazy">
+<div class="yr-b">
+<span class="yr-d">12-Sep<span class="yr-k cohost">Co-hosted</span></span>
+<span class="yr-t">K-AI Trend Talk</span>
+<span class="yr-l">Korea–US AI cooperation with KIC Silicon Valley and LIKELION US — all three main speakers were AI Nexus members</span>
+</div>
+</div>
+</div>
+<div class="yr-cell">
+<div class="yr-m">October</div>
+<div class="yr-c">
+<a class="yr-a" href="/#ai-power-security" aria-label="4th Chapter: AI, Power, and Security"></a>
+<img src="https://sungheeyun-photos-02.github.io/resource/ai%20nexus/year%20in%20review/2026/10-07%20-%204th%20Chapter%20-%20AI%20Power%20and%20Security.jpg" alt="4th Chapter: AI, Power, and Security" loading="lazy">
+<div class="yr-b">
+<span class="yr-d">7-Oct<span class="yr-k chapter">Chapter</span></span>
+<span class="yr-t">4th Chapter: AI, Power, and Security</span>
+<span class="yr-l">AI security and geopolitics — 121 registrants packed the room</span>
+</div>
+</div>
+</div>
+<div class="yr-cell">
+<div class="yr-m">November</div>
+<div class="yr-c">
+<a class="yr-a" href="/#legal-issues-ai-featured" aria-label="5th Chapter: Legal Frontiers"></a>
+<img src="https://sungheeyun-photos-02.github.io/resource/ai%20nexus/year%20in%20review/2026/11-18%20-%205th%20Chapter%20-%20Legal%20Frontiers.jpg" alt="5th Chapter: Legal Frontiers" loading="lazy">
+<div class="yr-b">
+<span class="yr-d">18-Nov<span class="yr-k chapter">Chapter</span></span>
+<span class="yr-t">5th Chapter: Legal Frontiers</span>
+<span class="yr-l">Who signs off when AI does legal work? — 123 registrants, broadcast live worldwide</span>
+</div>
+</div>
+</div>
+<div class="yr-cell">
+<div class="yr-m">December</div>
+<div class="yr-c now">
+<svg class="yr-tree" viewBox="0 0 320 200" role="img" aria-label="A glowing Christmas tree with a gold star, twinkling lights, falling snow and confetti">
+<defs><radialGradient id="yrGlow" cx="50%" cy="55%" r="55%"><stop offset="0" stop-color="#F5C451" stop-opacity=".35"/><stop offset="1" stop-color="#F5C451" stop-opacity="0"/></radialGradient></defs>
+<rect width="320" height="200" fill="url(#yrGlow)"/>
+<g class="yr-snow" fill="#fff"><circle cx="30" cy="20" r="2"/><circle cx="70" cy="60" r="1.6"/><circle cx="110" cy="15" r="1.4"/><circle cx="250" cy="30" r="2"/><circle cx="285" cy="75" r="1.5"/><circle cx="215" cy="10" r="1.3"/><circle cx="50" cy="120" r="1.5"/><circle cx="270" cy="140" r="1.7"/><circle cx="20" cy="170" r="1.3"/><circle cx="300" cy="185" r="1.4"/></g>
+<g class="yr-confetti"><rect x="40" y="40" width="6" height="3" fill="#E0464E" transform="rotate(25 43 41)"/><rect x="265" y="55" width="6" height="3" fill="#F5C451" transform="rotate(-30 268 56)"/><rect x="85" y="95" width="5" height="3" fill="#2FA36B" transform="rotate(40 87 96)"/><rect x="235" y="105" width="6" height="3" fill="#D4E5FF" transform="rotate(-15 238 106)"/><rect x="60" y="160" width="5" height="3" fill="#F5C451" transform="rotate(60 62 161)"/><rect x="255" y="170" width="6" height="3" fill="#E0464E" transform="rotate(-50 258 171)"/><circle cx="100" cy="45" r="2.5" fill="#F5C451"/><circle cx="225" cy="80" r="2.5" fill="#E0464E"/></g>
+<rect x="151" y="162" width="18" height="22" rx="2" fill="#7A4A21"/>
+<polygon points="160,40 118,98 202,98" fill="#1E7A4E"/>
+<polygon points="160,62 108,130 212,130" fill="#2FA36B"/>
+<polygon points="160,92 96,166 224,166" fill="#1E7A4E"/>
+<path d="M126 92 Q160 108 194 88 M116 124 Q160 142 204 120 M104 158 Q160 176 216 152" fill="none" stroke="#F5C451" stroke-width="1.5" opacity=".8"/>
+<g class="yr-lights"><circle cx="138" cy="97" r="3.6" fill="#E0464E"/><circle cx="160" cy="101" r="3.6" fill="#F5C451"/><circle cx="182" cy="95" r="3.6" fill="#D4E5FF"/><circle cx="128" cy="130" r="3.6" fill="#F5C451"/><circle cx="150" cy="136" r="3.6" fill="#D4E5FF"/><circle cx="172" cy="135" r="3.6" fill="#E0464E"/><circle cx="194" cy="127" r="3.6" fill="#F5C451"/><circle cx="116" cy="163" r="3.6" fill="#D4E5FF"/><circle cx="140" cy="169" r="3.6" fill="#E0464E"/><circle cx="164" cy="170" r="3.6" fill="#F5C451"/><circle cx="188" cy="166" r="3.6" fill="#D4E5FF"/><circle cx="208" cy="158" r="3.6" fill="#E0464E"/></g>
+<polygon class="yr-star" points="160,22 165,34 178,35 168,43 171,56 160,49 149,56 152,43 142,35 155,34" fill="#F5C451"/>
+<rect x="104" y="176" width="22" height="16" rx="2" fill="#E0464E"/><rect x="113" y="176" width="4" height="16" fill="#F5C451"/>
+<rect x="194" y="172" width="26" height="20" rx="2" fill="#D4E5FF"/><rect x="205" y="172" width="4" height="20" fill="#E0464E"/>
+<rect x="128" y="182" width="18" height="10" rx="2" fill="#2FA36B"/><rect x="135" y="182" width="4" height="10" fill="#F5C451"/>
+</svg>
+<div class="yr-b">
+<span class="yr-d">16-Dec</span>
+<span class="yr-t">6th Chapter: A Toast to 2026</span>
+<span class="yr-l">We raise a glass to all of it, together 🥂</span>
+</div>
+</div>
+</div>
+</div>
 </div>
 
 # Event Schedule
@@ -363,15 +581,16 @@ The talks open the evening; the conversations afterward are what AI Nexus is kno
 <li class="ye-soft"><span class="ye-t">5:00pm &ndash; 5:25pm</span><span class="ye-a">Registration &amp; Light Networking</span></li>
 <li class="ye-pine"><span class="ye-t">5:25pm &ndash; 5:30pm</span><span class="ye-a">Congratulatory Remarks<br>Consul General of the Republic of Korea in San Francisco &middot; Head of KOTRA Silicon Valley</span></li>
 <li class="ye-red"><span class="ye-t">5:30pm &ndash; 6:30pm</span><span class="ye-a"><a href="#keynote-1">Keynote 1 &ndash; Trends and Future of AI Semiconductors</a><br>Jongho Lee &middot; keynote + Q&amp;A</span></li>
-<li class="ye-red"><span class="ye-t">6:30pm &ndash; 7:00pm</span><span class="ye-a"><a href="#keynote-2">Keynote 2 &ndash; [TBD: title]</a><br>Yumi Park &middot; keynote + Q&amp;A</span></li>
+<li class="ye-red"><span class="ye-t">6:30pm &ndash; 7:00pm</span><span class="ye-a"><a href="#keynote-2">Keynote 2 &ndash; The Changing Global Investment Landscape and the Role of Sovereign Wealth Funds</a><br>Yumi Park &middot; keynote + Q&amp;A</span></li>
 <li><span class="ye-t">7:00pm &ndash; 8:00pm</span><span class="ye-a"><a href="#dinner-networking">Dinner &amp; Networking</a><br>generously sponsored by KOTRA Silicon Valley</span></li>
 </ul>
 
 **Come for the keynotes. Stay for the people. Leave with a head start on 2027.**
 
-<!--
-- <font color="red"><strong>Please RSVP via <a href="[TO BE ADDED]">this link</a>!</strong></font>
--->
+<div class="ye-rsvp">
+<a class="ye-rsvp-btn" href="https://luma.com/xu6fhh6p">👉 RSVP on Luma</a>
+<span class="ye-rsvp-sub">Wed, 16-Dec-2026 &middot; 5pm &ndash; 8pm PST &middot; KOTRA Silicon Valley &middot; or join online</span>
+</div>
 - Please visit [AI Nexus Membership](/membership) to learn about our AI Nexus membership for qualification and all exclusive perks you can enjoy!
 - Join us at AI Nexus Members Kakaotalk Chatroom using [this info](/#join-us-at-kakaotalk) (if you're qualified)!
 
@@ -397,17 +616,24 @@ This talk will cover:
 - In-sensor computing and its uses in IoT and robotics
 - AI semiconductor applications and the future of semiconductors for space and defense
 
-## Keynote 2 &ndash; [TBD: title] {#keynote-2}
+## Keynote 2 &ndash; The Changing Global Investment Landscape and the Role of Sovereign Wealth Funds {#keynote-2}
 
 <div class="ye-speaker ye-reveal">
-<div class="ye-icon">🌉</div>
+<img class="ye-photo" src="https://sungheeyun-photos-02.github.io/resource/ai%20nexus/events/2026%2012%20-%206th/Yumi%20Park.jpg" alt="Yumi Park">
 <div>
 <p class="ye-name">Yumi Park</p>
 <p class="ye-aff">Head of Americas, Korea Investment Corporation (KIC)</p>
 </div>
 </div>
 
-[TBD: 2&ndash;3 line summary]
+<span class="emph">Sovereign wealth funds are moving from quiet LPs to the capital behind AI and infrastructure deals, and founders and VCs should know whose money they are taking.</span>
+
+This talk will cover:
+
+- How AI investment and the growth of private markets are driving demand for long-term, large-scale capital
+- Sovereign wealth funds, a pool of about $15 trillion, shifting from quiet LPs to &ldquo;structural capital&rdquo; that leads AI and infrastructure deals
+- Why the AI and semiconductor correction after the November midterm elections is a &ldquo;delay,&rdquo; not a &ldquo;derailment,&rdquo; and why sovereign wealth funds matter more as patient capital in a correction
+- What founders and VCs should check before the size of the check: the fund&rsquo;s mandate, its governance and its ties to its home country &ndash; in short, whose money it is
 
 ## Dinner & Networking {#dinner-networking}
 
@@ -448,9 +674,7 @@ A heartfelt thank-you to KOTRA Silicon Valley for hosting and sponsoring this ce
 <p class="ye-greet">🎄 Merry Christmas &amp; Happy New Year 🎄</p>
 <p class="ye-big">Wednesday, 16-Dec-2026 &middot; KOTRA Silicon Valley</p>
 <p>One last Chapter for 2026. One room. Come raise a glass with us. 🎄</p>
-<!--
-<a class="ye-cta" href="[TO BE ADDED]">Register on Luma &rarr;</a>
--->
+<a class="ye-cta" href="https://luma.com/xu6fhh6p">Register on Luma &rarr;</a>
 <svg class="ye-pines" viewBox="0 0 800 56" preserveAspectRatio="none" aria-hidden="true"><polygon points="20,18 10,56 30,56" fill="#2FA36B" opacity=".9"/><polygon points="75,6 61,56 89,56" fill="#1E7A4E" opacity=".9"/><polygon points="120,26 112,56 128,56" fill="#2FA36B" opacity=".9"/><polygon points="180,10 167,56 193,56" fill="#1E7A4E" opacity=".9"/><polygon points="230,20 220,56 240,56" fill="#2FA36B" opacity=".9"/><polygon points="290,2 275,56 305,56" fill="#1E7A4E" opacity=".9"/><polygon points="345,24 336,56 354,56" fill="#2FA36B" opacity=".9"/><polygon points="400,12 388,56 412,56" fill="#1E7A4E" opacity=".9"/><polygon points="455,4 441,56 469,56" fill="#2FA36B" opacity=".9"/><polygon points="510,22 501,56 519,56" fill="#1E7A4E" opacity=".9"/><polygon points="560,8 547,56 573,56" fill="#2FA36B" opacity=".9"/><polygon points="620,26 612,56 628,56" fill="#1E7A4E" opacity=".9"/><polygon points="675,10 662,56 688,56" fill="#2FA36B" opacity=".9"/><polygon points="730,18 720,56 740,56" fill="#1E7A4E" opacity=".9"/><polygon points="780,6 766,56 794,56" fill="#2FA36B" opacity=".9"/><circle class="ye-orn" cx="20" cy="39" r="2.6" fill="#E0464E"/><circle class="ye-orn" cx="120" cy="42" r="2.6" fill="#D4E5FF"/><circle class="ye-orn" cx="230" cy="40" r="2.6" fill="#F5C451"/><circle class="ye-orn" cx="345" cy="42" r="2.6" fill="#E0464E"/><circle class="ye-orn" cx="455" cy="33" r="2.6" fill="#D4E5FF"/><circle class="ye-orn" cx="560" cy="34" r="2.6" fill="#F5C451"/><circle class="ye-orn" cx="675" cy="35" r="2.6" fill="#E0464E"/><circle class="ye-orn" cx="780" cy="34" r="2.6" fill="#D4E5FF"/></svg>
 </div>
 
@@ -459,9 +683,6 @@ We will see you all there!
 Best regards,<br>
 [AI Nexus Committee](/committee)
 
-<!--
-- <font color="red"><strong>Please RSVP via <a href="[TO BE ADDED]">this link</a>!</strong></font>
--->
 
 <script>
 (function () {

@@ -56,10 +56,10 @@ A year of agentic coding tutoring proved builders can ship. What turns a shipped
 
 <div class="img-container-justified" id="ai-nexus-logo">
 &nbsp;
-	<img style="width: 15.68%;" src="https://sungheeyun-photos-02.github.io/resource/org-logos/ai-nexus-logo-01.png">
+	<img style="width: 15.68%;" src="/assets/images/ai-nexus-new-logo.png">
 	<!--img style="width: 15.68%;" src="https://sungheeyun-photos-02.github.io/resource/org-logos/x-cross-smaller.svg"-->
 	<img style="width: 58.64%;" src="https://sungheeyun-photos-02.github.io/resource/org-logos/sv-reboot-logo-01.png">
-	<img style="width: 15.68%;" src="https://sungheeyun-photos-02.github.io/resource/org-logos/ai-nexus-logo-01.png">
+	<img style="width: 15.68%;" src="/assets/images/ai-nexus-new-logo.png">
 &nbsp;
 </div>
 

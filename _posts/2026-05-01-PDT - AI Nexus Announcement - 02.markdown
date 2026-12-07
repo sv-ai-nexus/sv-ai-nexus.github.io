@@ -68,7 +68,7 @@ This summer, Korea-America Student Conference (KASC) brings 25 exceptional stude
 
 <div class="img-container-justified">
 &nbsp;
-	<img width="25%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/ai-nexus-logo-01.png">
+	<img width="25%" src="/assets/images/ai-nexus-new-logo.png">
 	<img width="25%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/kasc-logo-01.png">
 	<!--img width="25%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/stanford-logo-01.jpg"-->
 	<img width="25%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/korean-consulate-general-san-francisco-logo.png">

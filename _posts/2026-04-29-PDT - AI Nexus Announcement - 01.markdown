@@ -48,7 +48,7 @@ to share this forum!
 Join us for AI Nexus's **<span style="color: red;">1ST Forum</span>** — an evening of talks, panel discussion, dinner, and networking connecting Korea's clinical frontline with Silicon Valley's AI-driven healthcare vision. Generously sponsored by KIC Silicon Valley.
 
 <div class="img-container-justified">
-<img style="max-width: 19.10%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/ai-nexus-logo-01.png">
+<img style="max-width: 19.10%" src="/assets/images/ai-nexus-new-logo.png">
 <img style="max-width: 19.10%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/kic-silicon-valley-01.png">
 <img style="max-width: 51.80%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/likelion-logo-01.png">
 </div>
