@@ -122,6 +122,11 @@ footer:
       url: "https://maps.app.goo.gl/Nvw5wpLvaYWokezs5"
 
 defaults:
+  # dashboard/ hidden until announced (sunghee-homepages): out of the sitemap
+  - scope:
+      path: "dashboard"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""

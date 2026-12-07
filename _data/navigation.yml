@@ -1,6 +1,6 @@
 main:
-  - title: "Dashboard"
-    url: /dashboard/
+#  - title: "Dashboard"
+#    url: /dashboard/
 #  - title: "SNU Eng Ent Program"
 #    url: /snu-eng-ent-program
   - title: "AI Insight Hub"
