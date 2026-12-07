@@ -1,6 +1,6 @@
 ---
 date: Wed Oct 14 21:30:00 PDT 2026
-last_modified_at: Wed Oct 14 21:30:00 PDT 2026
+last_modified_at: Sun Dec 06 22:18:52 PST 2026
 layout: single
 title: "[Reflection on AI Nexus's 4th Chapter] AI, Power, and Security - Who Attacks, Who Defends, and Where Korea Stands (07-Oct-2026)"
 permalink: /event-reflections/04
@@ -303,8 +303,8 @@ and put a **delay gate with human review** in front of irreversible actions such
 
 <p class="lf-thesis">AI is no longer one industry story &ndash; it is becoming a new structure of power.</p>
 
-Consul Cho, an electrical engineer by training who has worked on ICT policy, cybersecurity, and AI industry development
-at Korea's Ministry of Science and ICT and the Presidential Office,
+Consul Cho, a government official at Korea's Ministry of Science and ICT (MSIT) who has worked on ICT policy, cybersecurity, and AI industry development
+at MSIT and the Presidential Office,
 stressed that his views were his own and not the official position of the Korean government.
 He began with how Korea's AI governance grew,
 from the AlphaGo shock of 2016 and the first national AI strategy
