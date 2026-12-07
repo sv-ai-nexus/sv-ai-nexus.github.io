@@ -1,6 +1,6 @@
 ---
 date: Sat Dec  5 22:34:51 PST 2026
-last_modified_at: Sun Dec  6 02:47:39 PST 2026
+last_modified_at: Sun Dec  6 22:36:54 PST 2026
 layout: single
 title: "[AI Nexus's 6th Chapter] AI Nexus x KOTRA SV 2026 Year End Celebration - Two Keynotes and a Toast to 2026 (16-Dec-2026)"
 permalink: /event-announcements/06
@@ -154,6 +154,8 @@ author_profile: true
   .ye-js .page__content .ye-reveal{opacity:1;transform:none;transition:none}
   .page__content .ye-card, .page__content .ye-cta{transition:none}
 }
+/* gold highlighter for the sponsor line in the fact list */
+.page__content .ye-hl{background:linear-gradient(transparent 50%,rgba(245,196,81,.6) 50%);padding:0 .2em;border-radius:2px;font-weight:600}
 </style>
 
 posted: {{ page.date | date: "%d-%b-%Y" }}
@@ -295,7 +297,7 @@ We want to end the year the way we started it: in one room, with the whole commu
 
 <div class="img-container-justified">
 &nbsp;
-	<img width="22%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/ai-nexus-logo-01.png">
+	<img width="22%" src="/assets/images/ai-nexus-new-logo.png">
 	<img width="22%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/kotra-silicon-valley-logo.jpeg">
 &nbsp;
 </div>
@@ -309,7 +311,7 @@ We want to end the year the way we started it: in one room, with the whole commu
 - **Congratulatory Remarks**
   - The Consul General of the Republic of Korea in San Francisco
   - The Head of KOTRA Silicon Valley
-- **Sponsor**: KOTRA Silicon Valley
+- <span class="ye-hl"><strong>Sponsor</strong>: KOTRA Silicon Valley</span>
 
 <!--
 - <font color="red"><strong>Please RSVP via <a href="[TO BE ADDED]">this link</a>!</strong></font>
@@ -321,7 +323,7 @@ We want to end the year the way we started it: in one room, with the whole commu
 <div class="ye-role">Keynote 1</div>
 <p class="ye-name">Jongho Lee</p>
 <p class="ye-aff">Former Minister of Science and ICT, Republic of Korea</p>
-<p class="ye-talk">[TBD: keynote title]</p>
+<p class="ye-talk">Trends and Future of AI Semiconductors</p>
 <span class="ye-when">5:30pm &middot; Keynote + Q&amp;A</span>
 </div>
 <div class="ye-card ye-red">
@@ -358,7 +360,7 @@ We want to end the year the way we started it: in one room, with the whole commu
 <ul class="ye-timeline">
 <li class="ye-soft"><span class="ye-t">5:00pm &ndash; 5:25pm</span><span class="ye-a">Registration &amp; Light Networking</span></li>
 <li class="ye-pine"><span class="ye-t">5:25pm &ndash; 5:30pm</span><span class="ye-a">Congratulatory Remarks<br>Consul General of the Republic of Korea in San Francisco &middot; Head of KOTRA Silicon Valley</span></li>
-<li class="ye-red"><span class="ye-t">5:30pm &ndash; 6:30pm</span><span class="ye-a"><a href="#keynote-1">Keynote 1 &ndash; [TBD: title]</a><br>Jongho Lee &middot; keynote + Q&amp;A</span></li>
+<li class="ye-red"><span class="ye-t">5:30pm &ndash; 6:30pm</span><span class="ye-a"><a href="#keynote-1">Keynote 1 &ndash; Trends and Future of AI Semiconductors</a><br>Jongho Lee &middot; keynote + Q&amp;A</span></li>
 <li class="ye-red"><span class="ye-t">6:30pm &ndash; 7:00pm</span><span class="ye-a"><a href="#keynote-2">Keynote 2 &ndash; [TBD: title]</a><br>Yumi Park &middot; keynote + Q&amp;A</span></li>
 <li><span class="ye-t">7:00pm &ndash; 8:00pm</span><span class="ye-a"><a href="#dinner-networking">Dinner &amp; Networking</a><br>generously sponsored by KOTRA Silicon Valley</span></li>
 </ul>
@@ -373,17 +375,25 @@ We want to end the year the way we started it: in one room, with the whole commu
 
 # Keynote Details
 
-## Keynote 1 &ndash; [TBD: title] {#keynote-1}
+## Keynote 1 &ndash; Trends and Future of AI Semiconductors {#keynote-1}
 
 <div class="ye-speaker ye-reveal">
 <div class="ye-icon">🎙️</div>
 <div>
 <p class="ye-name">Jongho Lee</p>
-<p class="ye-aff">Former Minister of Science and ICT, Republic of Korea</p>
+<p class="ye-aff">Professor, Dept. of ECE and ISRC (Inter-University Semiconductor Research Center), Seoul National University &middot; Former Minister of Science and ICT, Republic of Korea</p>
 </div>
 </div>
 
-[TBD: 2&ndash;3 line summary]
+<span class="emph">Where AI semiconductors are heading, from the technology roadmap to space and defense.</span>
+Professor Lee is the inventor of the bulk FinFET, the logic device in mass production today, and the conceptual originator of the Saddle FinFET, a DRAM cell device. He served as Korea's Minister of Science and ICT from May 2022 to August 2024, and has since returned to Seoul National University, where he leads work on low-power AI semiconductors.
+
+This talk will cover:
+
+- Trends and insights on the AI semiconductor technology roadmap
+- Memory-based, low-power semiconductors
+- In-sensor computing and its uses in IoT and robotics
+- AI semiconductor applications and the future of semiconductors for space and defense
 
 ## Keynote 2 &ndash; [TBD: title] {#keynote-2}
 
