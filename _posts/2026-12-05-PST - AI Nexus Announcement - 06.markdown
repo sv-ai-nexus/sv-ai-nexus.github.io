@@ -579,7 +579,7 @@ Wherever you are, Seoul, New York, Boston or anywhere else, <a href="https://sta
 # Event Schedule
 
 <ul class="ye-timeline">
-<li class="ye-soft"><span class="ye-t">5:00pm &ndash; 5:20pm</span><span class="ye-a">Registration &amp; Light Networking</span></li>
+<li class="ye-soft"><span class="ye-t">5:00pm &ndash; 5:20pm</span><span class="ye-a"><a href="https://sungheeyun-seminars-02.github.io/resource/talks/2026/12/2026_1216%20PST%20-%20AI%20Nexus%206th%20Chapter%20-%202026%20Year%20in%20Review%20%26%202027%20Outlook/AI%20Nexus%206th%20Chapter%20-%202026%20Year%20in%20Review%20%26%202027%20Outlook%20-%20Sunghee%20Yun.pdf">Registration &amp; Light Networking</a></span></li>
 <li class="ye-pine"><span class="ye-t">5:20pm &ndash; 5:25pm</span><span class="ye-a">AI Nexus 2026 Year in Review &amp; 2027 Outlook<br><a href="https://sungheeyun.github.io/">Sunghee Yun</a> &middot; Co-Founder &amp; Chair of the Board</span></li>
 <li class="ye-pine"><span class="ye-t">5:25pm &ndash; 5:30pm</span><span class="ye-a">Congratulatory Remarks<br>Consul General of the Republic of Korea in San Francisco &middot; Head of KOTRA Silicon Valley</span></li>
 <li class="ye-red"><span class="ye-t">5:30pm &ndash; 6:30pm</span><span class="ye-a"><a href="#keynote-1">Keynote 1 &ndash; Trends and Future of AI Semiconductors</a><br>Jongho Lee &middot; keynote + Q&amp;A</span></li>
