@@ -339,7 +339,7 @@ Wherever you are, Seoul, New York, Boston or anywhere else, <a href="https://sta
 <p class="ye-name">Jongho Lee</p>
 <p class="ye-aff">Former Minister of Science and ICT, Republic of Korea</p>
 <p class="ye-talk">Trends and Future of AI Semiconductors</p>
-<span class="ye-when">5:30pm &middot; Keynote + Q&amp;A</span>
+<span class="ye-when">5:35pm &middot; Keynote + Q&amp;A</span>
 </div>
 <div class="ye-card ye-red">
 <a class="ye-cardlink" href="#keynote-2" aria-label="Keynote 2 details: Yumi Park"></a>
@@ -355,7 +355,7 @@ Wherever you are, Seoul, New York, Boston or anywhere else, <a href="https://sta
 <div class="ye-role">Congratulatory Remarks</div>
 <p class="ye-name">Consul General of the Republic of Korea in San Francisco</p>
 <p class="ye-name">Head of KOTRA Silicon Valley</p>
-<span class="ye-when">5:25pm &middot; Opening</span>
+<span class="ye-when">5:30pm &middot; Opening</span>
 </div>
 </div>
 
@@ -580,9 +580,9 @@ Wherever you are, Seoul, New York, Boston or anywhere else, <a href="https://sta
 
 <ul class="ye-timeline">
 <li class="ye-soft"><span class="ye-t">5:00pm &ndash; 5:20pm</span><span class="ye-a">Registration &amp; Light Networking</span></li>
-<li class="ye-pine"><span class="ye-t">5:20pm &ndash; 5:25pm</span><span class="ye-a"><a href="https://sungheeyun-seminars-02.github.io/resource/talks/2026/12/2026_1216%20PST%20-%20AI%20Nexus%206th%20Chapter%20-%202026%20Year%20in%20Review%20%26%202027%20Outlook/AI%20Nexus%206th%20Chapter%20-%202026%20Year%20in%20Review%20%26%202027%20Outlook%20-%20Sunghee%20Yun.pdf">AI Nexus 2026 Year in Review &amp; 2027 Outlook</a><br><a href="https://sungheeyun.github.io/">Sunghee Yun</a> &middot; Co-Founder &amp; Chair of the Board</span></li>
-<li class="ye-pine"><span class="ye-t">5:25pm &ndash; 5:30pm</span><span class="ye-a">Congratulatory Remarks<br>Consul General of the Republic of Korea in San Francisco &middot; Head of KOTRA Silicon Valley</span></li>
-<li class="ye-red"><span class="ye-t">5:30pm &ndash; 6:30pm</span><span class="ye-a"><a href="#keynote-1">Keynote 1 &ndash; Trends and Future of AI Semiconductors</a><br>Jongho Lee &middot; keynote + Q&amp;A</span></li>
+<li class="ye-pine"><span class="ye-t">5:20pm &ndash; 5:30pm</span><span class="ye-a"><a href="https://sungheeyun-seminars-02.github.io/resource/talks/2026/12/2026_1216%20PST%20-%20AI%20Nexus%206th%20Chapter%20-%202026%20Year%20in%20Review%20%26%202027%20Outlook/AI%20Nexus%206th%20Chapter%20-%202026%20Year%20in%20Review%20%26%202027%20Outlook%20-%20Sunghee%20Yun.pdf">AI Nexus 2026 Year in Review &amp; 2027 Outlook</a><br><a href="https://sungheeyun.github.io/">Sunghee Yun</a> &middot; Co-Founder &amp; Chair of the Board</span></li>
+<li class="ye-pine"><span class="ye-t">5:30pm &ndash; 5:35pm</span><span class="ye-a">Congratulatory Remarks<br>Consul General of the Republic of Korea in San Francisco &middot; Head of KOTRA Silicon Valley</span></li>
+<li class="ye-red"><span class="ye-t">5:35pm &ndash; 6:30pm</span><span class="ye-a"><a href="#keynote-1">Keynote 1 &ndash; Trends and Future of AI Semiconductors</a><br>Jongho Lee &middot; keynote + Q&amp;A</span></li>
 <li class="ye-red"><span class="ye-t">6:30pm &ndash; 7:00pm</span><span class="ye-a"><a href="#keynote-2">Keynote 2 &ndash; The Changing Global Investment Landscape and the Role of Sovereign Wealth Funds</a><br>Yumi Park &middot; keynote + Q&amp;A</span></li>
 <li><span class="ye-t">7:00pm &ndash; 8:00pm</span><span class="ye-a"><a href="#dinner-networking">Dinner &amp; Networking</a><br>generously sponsored by KOTRA Silicon Valley</span></li>
 </ul>
