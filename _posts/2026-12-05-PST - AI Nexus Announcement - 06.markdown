@@ -236,9 +236,13 @@ to share this celebration!
 <div class="ye-give-grid">
 <div class="ye-give-panel">
 <p class="ye-k">Raised vs. paid out</p>
-<svg viewBox="0 0 220 132" role="img" aria-label="Bar chart: $1,600 raised from donations so far; $0.00 paid to volunteers and board members">
+<svg viewBox="0 0 220 132" role="img" aria-label="Bar chart: $1,600 raised from donations so far ($1,300 from members, $300 from partners); $0.00 paid to volunteers and board members">
   <line x1="20" y1="96" x2="200" y2="96" stroke="#d9cfb8" stroke-width="2"/>
-  <rect x="35" y="26" width="50" height="70" rx="6" fill="#2FA36B"/>
+  <rect x="35" y="26" width="50" height="20" rx="6" fill="#F5C451"/>
+  <rect x="35" y="39.1" width="50" height="56.9" rx="6" fill="#2FA36B"/>
+  <rect x="35" y="39.1" width="50" height="8" fill="#2FA36B"/>
+  <text x="60" y="36.5" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="8.5" fill="#3a2a10">$300</text>
+  <text x="60" y="71" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="10" fill="#ffffff">$1,300</text>
   <text x="60" y="20" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" fill="#0E1E58">$1,600</text>
   <rect x="135" y="94" width="50" height="2" rx="1" fill="#E0464E"/>
   <text x="160" y="86" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" fill="#E0464E">$0.00</text>
@@ -249,21 +253,18 @@ to share this celebration!
 </div>
 <div class="ye-give-panel">
 <p class="ye-k">Our first three donors</p>
-<svg viewBox="0 0 220 120" role="img" aria-label="Donut chart: three gifts, $1,600 in all: $1,000 from a member, $300 from a partner organization and $300 from a member">
+<svg viewBox="0 0 220 120" role="img" aria-label="Donut chart: three gifts, $1,600 in all: $1,300 from members and $300 from partners">
   <g transform="translate(60,60)">
-    <circle r="38" fill="none" stroke="#2FA36B" stroke-width="18" stroke-dasharray="149.2 238.8" transform="rotate(-90)"/>
-    <circle r="38" fill="none" stroke="#F5C451" stroke-width="18" stroke-dasharray="44.8 238.8" stroke-dashoffset="-149.2" transform="rotate(-90)"/>
-    <circle r="38" fill="none" stroke="#E0464E" stroke-width="18" stroke-dasharray="44.8 238.8" stroke-dashoffset="-194.0" transform="rotate(-90)"/>
+    <circle r="38" fill="none" stroke="#2FA36B" stroke-width="18" stroke-dasharray="194.0 238.8" transform="rotate(-90)"/>
+    <circle r="38" fill="none" stroke="#F5C451" stroke-width="18" stroke-dasharray="44.8 238.8" stroke-dashoffset="-194.0" transform="rotate(-90)"/>
     <text y="5" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" fill="#0E1E58">3</text>
   </g>
-  <rect x="118" y="30" width="10" height="10" rx="2" fill="#2FA36B"/>
-  <text x="133" y="39" font-family="Arial, sans-serif" font-size="10.5" fill="#3a2a10">$1,000 &middot; member</text>
-  <rect x="118" y="55" width="10" height="10" rx="2" fill="#F5C451"/>
-  <text x="133" y="64" font-family="Arial, sans-serif" font-size="10.5" fill="#3a2a10">$300 &middot; partner org</text>
-  <rect x="118" y="80" width="10" height="10" rx="2" fill="#E0464E"/>
-  <text x="133" y="89" font-family="Arial, sans-serif" font-size="10.5" fill="#3a2a10">$300 &middot; member</text>
+  <rect x="118" y="42" width="10" height="10" rx="2" fill="#2FA36B"/>
+  <text x="133" y="51" font-family="Arial, sans-serif" font-size="10.5" fill="#3a2a10">$1,300 &middot; members</text>
+  <rect x="118" y="67" width="10" height="10" rx="2" fill="#F5C451"/>
+  <text x="133" y="76" font-family="Arial, sans-serif" font-size="10.5" fill="#3a2a10">$300 &middot; partners</text>
 </svg>
-<p class="ye-cap">Thank you to a member who gave the day our bank account opened, a partner organization that worked with us all year, and a member who has been with us from day one.</p>
+<p class="ye-cap">Thank you to our members and partners who gave first: every dollar keeps the Chapters going.</p>
 </div>
 <div class="ye-give-panel">
 <p class="ye-k">What your gift keeps going</p>
@@ -296,7 +297,7 @@ to share this celebration!
 <div class="notice--warning">
 <strong>🌎 Broadcasting LIVE via Zoom</strong><br>
 <strong>👉 <a href="https://stanford.zoom.us/j/92009934116?pwd=M2cBQGeFuxfNWCd2AIjpnbTXyTMWqO.1">Join online via Zoom</a></strong><br>
-The online session runs from 5:30pm to 7pm (PST), covering both keynotes.
+The online session runs from 5:20pm to 7pm (PST), covering the 2026 year in review and both keynotes.
 </div>
 
 # Invitation
@@ -307,7 +308,7 @@ The talks open the evening; the conversations afterward are what AI Nexus is kno
 
 🌎 **And once again, we are going LIVE to the WORLD!**
 Since Legal Frontiers on 18-Nov-2026, every AI Nexus Chapter is broadcast live online, and we will keep doing so for every Chapter from here on.
-Wherever you are, Seoul, New York, Boston or anywhere else, <a href="https://stanford.zoom.us/j/92009934116?pwd=M2cBQGeFuxfNWCd2AIjpnbTXyTMWqO.1">join us via Zoom</a> for both keynotes (5:30pm -- 7pm PST).
+Wherever you are, Seoul, New York, Boston or anywhere else, <a href="https://stanford.zoom.us/j/92009934116?pwd=M2cBQGeFuxfNWCd2AIjpnbTXyTMWqO.1">join us via Zoom</a> for the 2026 year in review and both keynotes (5:20pm -- 7pm PST).
 
 **What comes next for AI, for Korea, and for the bridge between Korea and Silicon Valley?**
 
@@ -321,7 +322,7 @@ Wherever you are, Seoul, New York, Boston or anywhere else, <a href="https://sta
 - **Date**: 16-Dec-2026 (wed)
 - **Time**: 5pm -- 8pm (Pacific Standard Time)
 - **Venue**: [Alaska @ KOTRA / KIC Silicon Valley](https://maps.app.goo.gl/rodukzZGtDmz2XZM9)
-- **Online**: 🌎 LIVE broadcast via [Zoom](https://stanford.zoom.us/j/92009934116?pwd=M2cBQGeFuxfNWCd2AIjpnbTXyTMWqO.1) (5:30pm -- 7pm PST)
+- **Online**: 🌎 LIVE broadcast via [Zoom](https://stanford.zoom.us/j/92009934116?pwd=M2cBQGeFuxfNWCd2AIjpnbTXyTMWqO.1) (5:20pm -- 7pm PST)
 - **Keynote Speakers**
   - **Jongho Lee** - Former Minister of Science and ICT, Republic of Korea
   - **Yumi Park** - Head of Americas, Korea Investment Corporation (KIC)
@@ -578,7 +579,8 @@ Wherever you are, Seoul, New York, Boston or anywhere else, <a href="https://sta
 # Event Schedule
 
 <ul class="ye-timeline">
-<li class="ye-soft"><span class="ye-t">5:00pm &ndash; 5:25pm</span><span class="ye-a">Registration &amp; Light Networking</span></li>
+<li class="ye-soft"><span class="ye-t">5:00pm &ndash; 5:20pm</span><span class="ye-a">Registration &amp; Light Networking</span></li>
+<li class="ye-pine"><span class="ye-t">5:20pm &ndash; 5:25pm</span><span class="ye-a">AI Nexus 2026 Year in Review &amp; 2027 Outlook<br><a href="https://sungheeyun.github.io/">Sunghee Yun</a> &middot; Co-Founder &amp; Chair of the Board</span></li>
 <li class="ye-pine"><span class="ye-t">5:25pm &ndash; 5:30pm</span><span class="ye-a">Congratulatory Remarks<br>Consul General of the Republic of Korea in San Francisco &middot; Head of KOTRA Silicon Valley</span></li>
 <li class="ye-red"><span class="ye-t">5:30pm &ndash; 6:30pm</span><span class="ye-a"><a href="#keynote-1">Keynote 1 &ndash; Trends and Future of AI Semiconductors</a><br>Jongho Lee &middot; keynote + Q&amp;A</span></li>
 <li class="ye-red"><span class="ye-t">6:30pm &ndash; 7:00pm</span><span class="ye-a"><a href="#keynote-2">Keynote 2 &ndash; The Changing Global Investment Landscape and the Role of Sovereign Wealth Funds</a><br>Yumi Park &middot; keynote + Q&amp;A</span></li>
