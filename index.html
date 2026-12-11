@@ -67,6 +67,30 @@ Our Next Chapter &ndash; Year End Celebration on 16-Dec-2026!
 .page__content h1#ai-nexus-news ~ h2{border-left-color:#3B6BFF;background:#EEF3FF;color:#0E1E58}
 .page__content h1#upcoming-events ~ h2{border-left-color:#2FA36B;background:#EDF8F1;color:#123D2A}
 .page__content h1#past-events ~ h2{border-left-color:#E0464E;background:#FFF3EA;color:#4A1E12}
+/* the other section banners get their own colours too (Sunghee, 10-Dec-2026) */
+.page__content h1#the-event-of-the-month,.page__content h1#donate,.page__content h1#hello-world\!,.page__content h1#join-us-at-kakaotalk,
+.page__content h1#we-are-co-hosting,.page__content h1#blog,.page__content h1#contact-us{
+  color:#fff;border:0;border-radius:14px;padding:.55em .9em;margin-top:1.6em;font-size:1.5em;line-height:1.25;
+  box-shadow:0 6px 18px rgba(14,30,88,.18);scroll-margin-top:4.5em}
+.page__content h1#the-event-of-the-month{background:linear-gradient(120deg,#3B0A45 0%,#8E1B5A 55%,#E0464E 100%)}
+.page__content h1#donate{background:linear-gradient(120deg,#6B3A00 0%,#B7791F 55%,#E8B23A 100%)}
+.page__content h1#hello-world\!{background:linear-gradient(120deg,#0E1E58 0%,#0B6E8E 55%,#1FB5C9 100%)}
+.page__content h1#join-us-at-kakaotalk{background:linear-gradient(120deg,#3D2C00 0%,#8A6A00 55%,#D9A900 100%)}
+.page__content h1#we-are-co-hosting{background:linear-gradient(120deg,#2A1458 0%,#5B34B0 55%,#8C6BE8 100%)}
+.page__content h1#blog{background:linear-gradient(120deg,#0B3B5C 0%,#1D6FA3 55%,#4FA3D9 100%)}
+.page__content h1#contact-us{background:linear-gradient(120deg,#1F2933 0%,#3E4C59 55%,#7B8794 100%)}
+.page__content h1#the-event-of-the-month::before{content:"🎉 "}
+.page__content h1#donate::before{content:"💛 "}
+.page__content h1#hello-world\!::before{content:"👋 "}
+.page__content h1#join-us-at-kakaotalk::before{content:"💬 "}
+.page__content h1#we-are-co-hosting::before{content:"🤝 "}
+.page__content h1#blog::before{content:"📝 "}
+.page__content h1#contact-us::before{content:"✉️ "}
+/* collapsible sections: click the banner to open or close (Sunghee, 10-Dec-2026; script at the end of the page) */
+.page__content h1.hp-fold{cursor:pointer;user-select:none}
+.page__content h1.hp-fold::after{content:"▾";float:right;font-size:.8em;opacity:.85;transition:transform .2s}
+.page__content h1.hp-fold.hp-closed::after{transform:rotate(-90deg)}
+.page__content h1.hp-fold:focus-visible{outline:3px solid #FFD43B;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){.page__content .hp-hero *{animation:none !important}}
 </style>
 <div class="hp-hero">
@@ -350,6 +374,7 @@ and AI-industry-regulatory policy discussions.
 <img style="max-height: none;" width="80%" src="https://sungheeyun-photos-02.github.io/resource/ai nexus/MOU/MOU - AI Nexus - SNU Eng School.png">
 </div>
 
+{% comment %} Vision & Mission hidden from the homepage (Sunghee, 10-Dec-2026); text kept for later
 <h1 id="vision-statement">Our Vision</h1>
 
 <p>
@@ -361,6 +386,7 @@ A world where Artificial Intelligence (AI) and Human Agency move in counterpoint
 <p>
 <a href="/">Silicon Valley AI Nexus</a> convenes Silicon Valley's practitioners, scholars, founders, investors, policymakers, and legal professionals to explore AI's full landscape&mdash;technology, markets, policy, ethics, philosophy, and humanity itself&mdash;and to translate that exploration into real-world impact: thought leadership that guides decision-makers, education that transforms careers, startups that embody our values, and an enduring bridge between Silicon Valley and Korea's AI ecosystems&mdash;ultimately, to all Humanity!
 </p>
+{% endcomment %}
 
 <h1 id="join-us-at-kakaotalk">Become an AI Nexus Member!</h1>
 
@@ -1059,3 +1085,30 @@ KIC Silicon Valley and KITECH, together with K-BIOX and KOLIS.
 <footer class="bg-blue-600 text-white p-4 mt-8">
 	<p class="text-center">&copy; 2026 AI Nexus. All rights reserved.</p>
 </footer>
+
+<script>
+/* Collapsible homepage sections (Sunghee, 10-Dec-2026): the banner toggles everything up to the next <h1>.
+   Co-hosting and Recent posts start closed, Upcoming events open. A link to anything inside opens its section. */
+(function(){
+  var FOLD={"we-are-co-hosting":false,"blog":false,"upcoming-events":true};
+  function parts(h){var out=[],n=h.nextElementSibling;while(n&&n.tagName!=="H1"){out.push(n);n=n.nextElementSibling;}return out;}
+  function set(h,open){h.classList.toggle("hp-closed",!open);h.setAttribute("aria-expanded",open?"true":"false");
+    parts(h).forEach(function(e){e.hidden=!open;});}
+  Object.keys(FOLD).forEach(function(id){
+    var h=document.getElementById(id); if(!h) return;
+    h.classList.add("hp-fold"); h.setAttribute("role","button"); h.setAttribute("tabindex","0");
+    h.title="Click to open or close"; set(h,FOLD[id]);
+    h.addEventListener("click",function(){set(h,h.classList.contains("hp-closed"));});
+    h.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();set(h,h.classList.contains("hp-closed"));}});
+  });
+  function openFor(){
+    var id=decodeURIComponent(location.hash.slice(1)); if(!id) return;
+    var t=document.getElementById(id), h=document.getElementById("upcoming-events"); if(!t||!h) return;
+    var box=h.parentElement, n=t;                       /* climb to the element that sits beside the h1s */
+    while(n&&n.parentElement!==box) n=n.parentElement;
+    while(n&&n.tagName!=="H1") n=n.previousElementSibling; /* then back to its section's h1 */
+    if(n&&n.classList.contains("hp-fold")&&n.classList.contains("hp-closed")){set(n,true);t.scrollIntoView();}
+  }
+  window.addEventListener("hashchange",openFor); openFor();
+})();
+</script>
