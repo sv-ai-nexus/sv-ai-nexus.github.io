@@ -602,7 +602,7 @@ with keynotes by Jongho Lee, former Minister of Science and ICT of the Republic 
 and Yumi Park, Head of Americas at Korea Investment Corporation.
 
 In 2027, AI Nexus moves to a themed program of eleven Chapters,
-starting with **AI &amp; the Future of Work** on 17-Feb-2027 (tentative),
+starting with **[The Agentic Enterprise](/#future-of-work-2027)** on 17-Feb-2027 (tentative),
 and (virtually) every one of them will be broadcast live,
 so that wherever you are, you can learn and connect with us.
 The strong interest in law and regulation that this Chapter revealed will shape that program,
