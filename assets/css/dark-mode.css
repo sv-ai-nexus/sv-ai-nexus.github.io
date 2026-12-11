@@ -1,0 +1,113 @@
+/* Site-wide dark mode: every page follows the system light / dark setting (Sunghee, 10-Dec-2026).
+   Loaded on every page from _includes/head/custom.html; light mode is untouched. */
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; }
+  html, body { background: #15171c !important; color: #d6dbe3; }
+  .masthead, .masthead__inner-wrap, .greedy-nav, .greedy-nav .hidden-links { background: #1b1e24 !important; border-color: #2a2f38 !important; }
+  .masthead { border-bottom: 1px solid #2a2f38; }
+  .greedy-nav a, .site-title, .greedy-nav button { color: #e6e9ef !important; }
+  .greedy-nav .visible-links a:before { background: #8ab4f8; }
+  .navicon, .navicon:before, .navicon:after { background: #e6e9ef !important; }
+  h1, h2, h3, h4, h5, h6, .page__title, .archive__item-title, .archive__subtitle { color: #e6e9ef; }
+  a { color: #8ab4f8; }
+  a:visited { color: #b39ddb; }
+  .page__meta, .page__taxonomy, .page__date, .archive__item-excerpt, .page__lead, figcaption { color: #9aa3b2 !important; }
+  .author__name, .author__bio, .author__urls a, .author__urls-wrapper button { color: #c9ced8 !important; }
+  .author__urls { background: #1b1e24 !important; border-color: #2a2f38 !important; }
+  .toc { background: #1b1e24 !important; border-color: #2a2f38 !important; box-shadow: none; }
+  .toc .nav__title { background: #263042 !important; color: #fff !important; }
+  .toc__menu a, .toc__menu li ul > li a { color: #c9ced8 !important; border-color: #2a2f38 !important; }
+  .toc__menu a:hover, .toc .active a { background: #263042 !important; color: #fff !important; }
+  .page__footer, .page__footer footer { background: #111318 !important; color: #9aa3b2 !important; border-color: #2a2f38 !important; }
+  .page__footer a, .page__footer-follow a { color: #c9ced8 !important; }
+  table, th, td { border-color: #2a2f38 !important; }
+  th, thead { background: #1f232b !important; color: #e6e9ef; }
+  code, pre, .highlight, kbd { background: #1f232b !important; color: #e6e9ef !important; }
+  blockquote { border-color: #3e4c59 !important; color: #c9ced8; }
+  hr { border-color: #2a2f38 !important; background: #2a2f38; }
+  .notice, .notice--primary, .notice--info, .notice--warning, .notice--success, .notice--danger {
+    background: #1f2530 !important; color: #d6dbe3 !important; box-shadow: inset 0 0 0 1px #2f3747; }
+  .notice a, .notice--info a, .notice--warning a, .notice--success a, .notice--danger a { color: #8ab4f8 !important; }
+  .search-content, .search-content .search-input, input, textarea, select { background: #1b1e24 !important; color: #e6e9ef !important; border-color: #2a2f38 !important; }
+  .emph { color: #ffb4a2; }
+  /* inline dark text colours on pages (e.g. Committee roles) */
+  [style*="color: #0000bb"], [style*="color:#0000bb"] { color: #a9c1ff !important; }
+  [style*="color: #3333ff"], [style*="color:#3333ff"] { color: #8ab4f8 !important; }
+  [style*="color: #222"], [style*="color:#222"], [style*="color: black"], [style*="color:black"] { color: #d6dbe3 !important; }
+
+  /* homepage pieces (index.html) */
+  .page__content .hp-card { background: #1d2129 !important; border-color: #2c323d !important; color: #e3e7ee !important; box-shadow: none; }
+  .page__content .hp-card .hp-sb { color: #a8b1bf !important; }
+  .page__content .hp-b { background: #1d2129 !important; color: #a9c1ff !important; border-color: #5b7be0 !important; }
+  .page__content .hp-b:hover { background: #3b6bff !important; color: #fff !important; }
+  .page__content .hp-b.hp-b1 { color: #fff !important; }
+  .page__content .hp-give { background: #2a2416 !important; color: #f3e3c0 !important; border-color: #8a6a1f !important; }
+  .page__content h1#ai-nexus-news ~ h2, .page__content h1#ai-nexus-news + .hp-fold-body h2 { background: #1a2238 !important; color: #c9d6ff !important; }
+  .page__content h1#upcoming-events ~ h2, .page__content h1#upcoming-events + .hp-fold-body h2 { background: #15291f !important; color: #bfe8cf !important; }
+  .page__content h1#past-events ~ h2, .page__content h1#past-events + .hp-fold-body h2 { background: #2b1d17 !important; color: #f3cfc0 !important; }
+
+  /* announcement post cards (wf-) */
+  .wf-lead { background: #1d2129 !important; }
+  .wf-q > div { background: #1d2129 !important; border-color: #2c323d !important; box-shadow: none !important; }
+  .wf-q strong { color: #c9d6ff !important; }
+  .wf-q p { color: #a8b1bf !important; }
+  .wf-who li { background: #1d2129 !important; border-color: #2c323d !important; color: #d6dbe3 !important; }
+  .wf-thanks { background: #2a2416 !important; }
+
+  /* Groups page cards (gp-) */
+  .page__content .gp-card { background: #1d2129 !important; border-color: #2c323d !important; color: #e3e7ee !important; box-shadow: none; }
+  .page__content .gp-card { border-top-color: var(--gpc) !important; }
+  .page__content .gp-c1 { --gpc: #3bc9db !important; } .page__content .gp-c2 { --gpc: #f783ac !important; } .page__content .gp-c3 { --gpc: #8ab4f8 !important; }
+  .page__content .gp-c4 { --gpc: #b197fc !important; } .page__content .gp-c5 { --gpc: #69db7c !important; } .page__content .gp-c6 { --gpc: #ffd43b !important; }
+  .page__content .gp-no { color: #15171c !important; }
+  .page__content .gp-meta { color: #a8b1bf !important; }
+  .page__content a.gp-chip, .page__content .gp-chip { background: #1d2129 !important; }
+  .page__content a.gp-chip:hover { background: var(--gpc) !important; color: #15171c !important; }
+  .page__content .gp-chips .gp-chip.gp-nolink { color: #a8b1bf !important; border-color: #4a5260 !important; }
+  .page__content h1[id="2026"] ~ h2, .page__content h1[id="2026"] + .gp-fold-body h2 { background: #15291f !important; color: #bfe8cf !important; }
+  .page__content h1[id="2026"] ~ h3, .page__content h1[id="2026"] + .gp-fold-body h3 { color: #99e9f2 !important; border-left-color: #3bc9db !important; }
+  .page__content .img-container img { box-shadow: none; }
+
+  /* Membership page cards (mb-) */
+  .page__content ol.mb-steps > li, .page__content .mb-ben { background: #1d2129 !important; border-color: #2c323d !important; color: #e3e7ee !important; box-shadow: none; }
+  .page__content ol.mb-steps > li { border-top-color: var(--mbc, #1E7A4E) !important; }
+  .page__content .mb-ben { border-top-color: var(--mbc) !important; }
+  .page__content .mb-ben { --mbc: #ffd43b !important; }
+  .page__content ol.mb-steps > li { --mbc: #69db7c !important; }
+  .page__content ol.mb-steps > li::before { color: #15171c !important; }
+  .page__content ul.mb-partners > li { background: #13292e !important; color: #99e9f2 !important; border-color: #3bc9db !important; }
+
+  /* Committee page cards (cm-) */
+  .page__content .cm-card:not(.cm-chair) { background: #1d2129 !important; border-color: #2c323d !important; color: #e3e7ee !important; box-shadow: none; }
+  .page__content .cm-card:not(.cm-chair) { border-top-color: var(--cmc) !important; }
+  .page__content .cm-s1 { --cma: #8ab4f8 !important; --cmb: #a9c1ff !important; } .page__content .cm-s2 { --cma: #b197fc !important; --cmb: #3bc9db !important; } .page__content .cm-s3 { --cma: #69db7c !important; --cmb: #ffd43b !important; }
+  .page__content .cm-card:not(.cm-chair) .cm-av { color: #15171c !important; }
+  .page__content .cm-card:not(.cm-chair) .cm-kor { color: #e3e7ee !important; }
+  .page__content .cm-card:not(.cm-chair) .cm-eng { color: #a8b1bf !important; }
+  .page__content .cm-card.cm-chair { background: linear-gradient(135deg, rgba(0,0,0,.45), rgba(0,0,0,.15)), var(--cma) !important; }
+}
+
+/* Posts page cards (pc-; Sunghee, 10-Dec-2026) */
+@media (prefers-color-scheme: dark) {
+  html body .pc-card { background: #1d2129 !important; border-color: #2c323d !important; border-top-color: var(--pc) !important; color: #e3e7ee !important; box-shadow: none; }
+  html body .pc-date { color: #a8b1bf !important; }
+  html body .pc-title { color: #e6e9ef !important; }
+  html body .pc-ann { --pc: #8ab4f8; } html body .pc-ref { --pc: #69db7c; } html body .pc-faq { --pc: #b197fc; } html body .pc-post { --pc: #a8b1bf; }
+  html body .pc-tag { color: #15171c !important; }
+  html body .pc-years a { border-color: #5b7be0 !important; color: #a9c1ff !important; }
+  html body .pc-years a:hover { background: #3b6bff !important; color: #fff !important; }
+}
+
+/* sidebar profile links (Sunghee, 10-Dec-2026) */
+@media (prefers-color-scheme: dark) {
+  html body .author__urls { background: #1b1e24 !important; border: 1px solid #2c323d !important; border-radius: 12px !important; padding: .4em .2em !important; box-shadow: none !important; }
+  html body .author__urls li { border-radius: 8px; transition: background .15s; }
+  html body .author__urls li:hover { background: #242a34; }
+  html body .author__urls a, html body .author__urls li { color: #d6dbe3 !important; }
+  html body .author__urls i, html body .author__urls svg { color: #a9c1ff !important; fill: currentColor; width: 1.25em; text-align: center; }
+  html body .author__urls .fa-github { color: #e6e9ef !important; }
+  html body .author__urls .fa-instagram { color: #f783ac !important; }
+  html body .author__urls .fa-linkedin, html body .author__urls .fa-linkedin-in { color: #4fa3d9 !important; }
+  html body .author__urls .fa-envelope, html body .author__urls .fa-envelope-square { color: #ffd43b !important; }
+  html body .author__urls .fa-map-marker, html body .author__urls .fa-map-marker-alt, html body .author__urls .fa-location-dot { color: #69db7c !important; }
+}

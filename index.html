@@ -46,6 +46,10 @@ Our Next Chapter &ndash; Year End Celebration on 16-Dec-2026!
 .page__content .hp-hero .hp-cta:hover{transform:translateY(-2px)}
 .page__content .hp-hero .hp-cta.hp-ghost{background:transparent;color:#D4E5FF !important;border-color:#D4E5FF}
 .page__content .hp-hero .hp-art svg{width:100%;height:auto;display:block}
+.page__content .hp-hero .hp-side{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;align-self:stretch;gap:1.1em}
+.page__content .hp-hero .hp-partners{align-self:stretch;display:flex;justify-content:space-between;gap:10px;margin-top:.6em}
+.page__content .hp-hero .hp-partners img{flex:1 1 0;min-width:0;height:64px;object-fit:contain;margin:0 !important;background:#fff;border-radius:10px;padding:6px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.page__content .hp-hero 
 .page__content .hp-hero .hp-star{transform-origin:85px 22px;animation:hp-pulse 2.4s ease-in-out infinite}
 @keyframes hp-tw{0%,100%{opacity:1}50%{opacity:.35}}
 @keyframes hp-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
@@ -91,7 +95,43 @@ Our Next Chapter &ndash; Year End Celebration on 16-Dec-2026!
 .page__content h1.hp-fold::after{content:"▾";float:right;font-size:.8em;opacity:.85;transition:transform .2s}
 .page__content h1.hp-fold.hp-closed::after{transform:rotate(-90deg)}
 .page__content h1.hp-fold:focus-visible{outline:3px solid #FFD43B;outline-offset:3px}
+.page__content .hp-fold-body[hidden]{display:none !important}
+/* event headings inside a folded section keep their tints (the wrapper breaks the h1 ~ h2 sibling rules) */
+.page__content h1#ai-nexus-news + .hp-fold-body h2,.page__content h1#upcoming-events + .hp-fold-body h2,.page__content h1#past-events + .hp-fold-body h2{
+  border:0;border-left:5px solid;border-radius:8px;padding:.45em .75em;margin-top:1.4em;line-height:1.35}
+.page__content h1#ai-nexus-news + .hp-fold-body h2{border-left-color:#3B6BFF;background:#EEF3FF;color:#0E1E58}
+.page__content h1#upcoming-events + .hp-fold-body h2{border-left-color:#2FA36B;background:#EDF8F1;color:#123D2A}
+.page__content h1#past-events + .hp-fold-body h2{border-left-color:#E0464E;background:#FFF3EA;color:#4A1E12}
+/* Chapter card set + Contact card (Sunghee, 10-Dec-2026) */
+.page__content .hp-ch + ul{display:none}
+.page__content .hp-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.7em;margin:.8em 0 .9em}
+.page__content .hp-card{display:flex;flex-direction:column;gap:.15em;padding:.8em .9em;border-radius:12px;background:#fff;border:1px solid #E3E7EF;
+  border-top:5px solid var(--hpc,#1D3799);color:#1F2933 !important;text-decoration:none !important;box-shadow:0 2px 8px rgba(14,30,88,.07);transition:transform .15s,box-shadow .15s}
+a.hp-card:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(14,30,88,.16)}
+.page__content .hp-card .hp-ic{font-size:1.4em;line-height:1}
+.page__content .hp-card .hp-lb{font-size:.68em;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--hpc,#1D3799)}
+.page__content .hp-card strong{font-size:.92em;line-height:1.3}
+.page__content .hp-card strong.hp-and{margin-top:.2em}
+.page__content .hp-card .hp-sb{font-size:.76em;color:#52606D;line-height:1.35}
+.page__content .hp-card a{color:inherit}
+.page__content .hp-when{--hpc:#1E7A4E}.page__content .hp-open{--hpc:#1D3799}.page__content .hp-k1{--hpc:#C2255C}.page__content .hp-k2{--hpc:#7048E8}
+.page__content .hp-cg{--hpc:#B7791F}.page__content .hp-din{--hpc:#E8590C}.page__content .hp-ven{--hpc:#0B7285}.page__content .hp-zoom{--hpc:#3B6BFF}
+.page__content .hp-btns{display:flex;flex-wrap:wrap;gap:.45em;margin:.2em 0 1em}
+.page__content .hp-b{display:inline-block;padding:.42em .95em;border-radius:999px;font-size:.82em;font-weight:600;border:1.5px solid #1D3799;
+  color:#1D3799 !important;text-decoration:none !important;background:#fff;transition:background .15s,color .15s}
+.page__content .hp-b:hover{background:#1D3799;color:#fff !important}
+.page__content .hp-b.hp-b1{background:linear-gradient(120deg,#0E1E58,#1D3799 60%,#3B6BFF);color:#fff !important;border-color:transparent}
+.page__content .hp-contact{border-radius:16px;padding:1.3em 1.4em;margin:.6em 0 1.4em;color:#E8ECF2;
+  background:radial-gradient(circle at 90% 10%,rgba(123,135,148,.35),transparent 45%),linear-gradient(135deg,#1F2933 0%,#3E4C59 100%)}
+.page__content .hp-contact .hp-ct-lead{margin:0 0 .6em;font-size:1.02em}
+.page__content .hp-ct-mail{display:inline-flex;align-items:center;gap:.5em;padding:.55em 1.1em;margin:0 0 .9em;border-radius:12px;background:#fff;
+  color:#1F2933 !important;text-decoration:none !important;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.page__content .hp-ct-mail span{font-size:1.2em}
+.page__content .hp-contact .hp-b{background:transparent;border-color:rgba(255,255,255,.7);color:#fff !important}
+.page__content .hp-contact .hp-b:hover{background:#fff;color:#1F2933 !important}
 @media (prefers-reduced-motion:reduce){.page__content .hp-hero *{animation:none !important}}
+.page__content .hp-hero .hp-art{margin-top:0}
+@media (max-width:640px){.page__content .hp-hero .hp-side{align-items:flex-start}.page__content .hp-hero .hp-partners{align-self:flex-start;width:170px}}
 </style>
 <div class="hp-hero">
 <ul class="hp-lights" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ul>
@@ -107,8 +147,10 @@ Our Next Chapter &ndash; Year End Celebration on 16-Dec-2026!
 <li class="hp-link"><a href="https://stanford.zoom.us/j/92009934116?pwd=M2cBQGeFuxfNWCd2AIjpnbTXyTMWqO.1">🌎 Also LIVE online</a></li>
 </ul>
 <p class="hp-keys">Keynotes: <strong>Jongho Lee</strong> (Former Minister of Science and ICT) &middot; <strong>Yumi Park</strong> (Korea Investment Corporation)</p>
-<a class="hp-cta" href="https://luma.com/xu6fhh6p">👉 RSVP on Luma</a><a class="hp-cta hp-ghost" href="/event-announcements/06">See the program</a>
+<a class="hp-cta" href="https://luma.com/xu6fhh6p">RSVP on Luma</a><a class="hp-cta hp-ghost" href="/event-announcements/06">See the program</a>
 </div>
+<div class="hp-side">
+<div class="hp-partners"><img src="/assets/images/ai-nexus-new-logo.png" alt="Silicon Valley AI Nexus"><img src="https://sungheeyun-photos-02.github.io/resource/org-logos/kotra-silicon-valley-logo.jpeg" alt="KOTRA Silicon Valley"></div>
 <div class="hp-art" aria-hidden="true"><svg viewBox="0 0 170 190" role="img" aria-label="A Christmas tree with a gold star and lights">
 <rect x="77" y="150" width="16" height="22" rx="2" fill="#7A4A21"/>
 <polygon points="85,26 48,82 122,82" fill="#1E7A4E"/><polygon points="85,50 38,114 132,114" fill="#2FA36B"/><polygon points="85,80 28,152 142,152" fill="#1E7A4E"/>
@@ -120,6 +162,7 @@ Our Next Chapter &ndash; Year End Celebration on 16-Dec-2026!
 </svg></div>
 </div>
 </div>
+</div>
 
 <h2 id="year-end-celebration-2026">
 (16-Dec-2026) [AI Nexus's 6th Chapter] AI Nexus x KOTRA SV Joint 2026 Year End Celebration!
@@ -129,6 +172,18 @@ Our Next Chapter &ndash; Year End Celebration on 16-Dec-2026!
 Closing out 2026 with two keynotes, congratulatory remarks, and dinner with the whole community.
 </p>
 
+<!-- Chapter card set (Sunghee, 10-Dec-2026): the list below stays in the source for dashboard.py and is hidden on screen -->
+<div class="hp-ch">
+<div class="hp-cards">
+<a class="hp-card hp-when" href="/event-announcements/06#event-schedule"><span class="hp-ic">🗓️</span><span class="hp-lb">When</span><strong>Wed, 16-Dec-2026</strong><span class="hp-sb">5pm &ndash; 8pm PST &middot; see the schedule</span></a>
+<a class="hp-card hp-k1" href="/event-announcements/06#keynote-1"><span class="hp-ic">🎤</span><span class="hp-lb">Keynote 1</span><strong>Trends and Future of AI Semiconductors</strong><span class="hp-sb">Jongho Lee &middot; Former Minister of Science and ICT, Republic of Korea</span></a>
+<a class="hp-card hp-k2" href="/event-announcements/06#keynote-2"><span class="hp-ic">🎤</span><span class="hp-lb">Keynote 2</span><strong>The Changing Global Investment Landscape and the Role of Sovereign Wealth Funds</strong><span class="hp-sb">Yumi Park &middot; Head of Americas, Korea Investment Corporation (KIC)</span></a>
+<a class="hp-card hp-cg" href="/event-announcements/06#event-schedule"><span class="hp-ic">🎉</span><span class="hp-lb">Congratulatory Remarks</span><strong>Consul General of the Republic of Korea in San Francisco</strong><strong class="hp-and">&amp; Head of KOTRA Silicon Valley</strong></a>
+<a class="hp-card hp-din" href="/event-announcements/06#dinner-networking"><span class="hp-ic">🍽️</span><span class="hp-lb">Dinner &amp; Networking</span><strong>Dinner with the whole community</strong><span class="hp-sb">generously sponsored by KOTRA Silicon Valley</span></a>
+<a class="hp-card hp-ven" href="https://maps.app.goo.gl/rodukzZGtDmz2XZM9"><span class="hp-ic">📍</span><span class="hp-lb">Venue</span><strong>Alaska @ KOTRA / KIC Silicon Valley</strong><span class="hp-sb">open the map</span></a>
+</div>
+<div class="hp-btns"><a class="hp-b hp-b1" href="https://luma.com/xu6fhh6p">RSVP on Luma</a><a class="hp-b" href="https://stanford.zoom.us/j/92009934116?pwd=M2cBQGeFuxfNWCd2AIjpnbTXyTMWqO.1">🌎 LIVE on Zoom &middot; 5:20pm &ndash; 7pm PST</a><a class="hp-b" href="/event-announcements/06">Announcement Page</a><a class="hp-b" href="/event-announcements/06#year-in-review">✨ Our 2026, Month by Month</a><a class="hp-b" href="/event-announcements/06#why-this-forum-matters">Why This Forum Matters</a><a class="hp-b" href="/event-announcements/06#who-should-come">Who Should Come</a></div>
+</div>
 <ul>
 <li>
 	<a href="/event-announcements/06">Announcement Page</a>
@@ -181,12 +236,6 @@ Closing out 2026 with two keynotes, congratulatory remarks, and dinner with the 
 </li>
 </ul>
 
-<div class="img-container-justified">
-&nbsp;
-	<img width="22%" src="/assets/images/ai-nexus-new-logo.png">
-	<img width="22%" src="https://sungheeyun-photos-02.github.io/resource/org-logos/kotra-silicon-valley-logo.jpeg">
-&nbsp;
-</div>
 
 <div class="notice--warning">
 <strong>🌎 Every Chapter is broadcast LIVE!</strong><br>
@@ -1077,10 +1126,13 @@ KIC Silicon Valley and KITECH, together with K-BIOX and KOLIS.
 
 <h1 id="contact-us">Contact Us</h1>
 
-<p>
-	Interested in joining or learning more? Contact us at
-	<a href="mailto:sunghee.yun@gmail.com">sunghee.yun@gmail.com</a>
-</p>
+<div class="hp-contact">
+<p class="hp-ct-lead">Interested in joining or learning more? We'd love to hear from you!</p>
+<a class="hp-ct-mail" href="mailto:sunghee.yun@gmail.com"><span>✉️</span>sunghee.yun@gmail.com</a>
+<div class="hp-btns">
+<a class="hp-b" href="#join-us-at-kakaotalk">💬 Become a Member</a><a class="hp-b" href="#upcoming-events">🗓️ Upcoming Events</a><a class="hp-b" href="#donate">💛 Support AI Nexus</a>
+</div>
+</div>
 
 <footer class="bg-blue-600 text-white p-4 mt-8">
 	<p class="text-center">&copy; 2026 AI Nexus. All rights reserved.</p>
@@ -1088,12 +1140,21 @@ KIC Silicon Valley and KITECH, together with K-BIOX and KOLIS.
 
 <script>
 /* Collapsible homepage sections (Sunghee, 10-Dec-2026): the banner toggles everything up to the next <h1>.
-   Co-hosting and Recent posts start closed, Upcoming events open. A link to anything inside opens its section. */
+   We are Silicon Valley AI Nexus!, News, Co-hosting, Recent posts and Past events start closed, Upcoming events open (Sunghee, 10-Dec-2026). A link to anything inside opens its section. */
 (function(){
-  var FOLD={"we-are-co-hosting":false,"blog":false,"upcoming-events":true};
-  function parts(h){var out=[],n=h.nextElementSibling;while(n&&n.tagName!=="H1"){out.push(n);n=n.nextElementSibling;}return out;}
+  var FOLD={"hello-world!":false,"ai-nexus-news":false,"we-are-co-hosting":false,"blog":false,"upcoming-events":true,"past-events":false};
+  /* wrap everything up to the next <h1> (text too, not only elements) in one box, so closing hides all of it */
+  function body(h){
+    if(h._hpBody) return h._hpBody;
+    var box=document.createElement("div"); box.className="hp-fold-body";
+    var n=h.nextSibling;
+    while(n&&!(n.nodeType===1&&n.tagName==="H1")){var nx=n.nextSibling; box.appendChild(n); n=nx;}
+    h.parentNode.insertBefore(box,h.nextSibling); h._hpBody=box; return box;}
+  /* the ToC follows: a closed section's sub-entries fold away in the ToC too (Sunghee, 10-Dec-2026) */
+  function tocSub(h){var a=document.querySelector('.toc__menu a[href="#'+CSS.escape(h.id)+'"]');
+    return a&&a.parentElement?a.parentElement.querySelector(":scope > ul"):null;}
   function set(h,open){h.classList.toggle("hp-closed",!open);h.setAttribute("aria-expanded",open?"true":"false");
-    parts(h).forEach(function(e){e.hidden=!open;});}
+    body(h).hidden=!open; var u=tocSub(h); if(u) u.hidden=!open;}
   Object.keys(FOLD).forEach(function(id){
     var h=document.getElementById(id); if(!h) return;
     h.classList.add("hp-fold"); h.setAttribute("role","button"); h.setAttribute("tabindex","0");

@@ -1,10 +1,11 @@
 main:
-#  - title: "Dashboard"
-#    url: /dashboard/
+  - title: "Dashboard"
+    url: /dashboard/
 #  - title: "SNU Eng Ent Program"
 #    url: /snu-eng-ent-program
-  - title: "AI Insight Hub"
-    url: /ai-insight-hub
+# AI Insight Hub tab hidden (Sunghee, 10-Dec-2026); the page stays, to be reconnected later
+#  - title: "AI Insight Hub"
+#    url: /ai-insight-hub
 #  - title: "About"
 #    url: /about
 #  - title: "Activities"

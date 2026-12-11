@@ -646,29 +646,52 @@ Quality networking is what sets AI Nexus apart, and dinner is where it happens.
 Researchers, founders, investors and policymakers from across the Korea&ndash;Silicon Valley community share one table: the follow-up question, the introduction to someone working on the same problem, the founder meeting a domain expert.
 And it is our last chance in 2026 to thank each other in person.
 
+<style>
+/* Why This Forum Matters / Who Should Come: reserved cards (Sunghee, 10-Dec-2026) */
+.wf-lead{border-left:4px solid #1D3799;background:#F4F6FA;border-radius:0 12px 12px 0;padding:.9em 1.1em;margin:.6em 0 1.1em;line-height:1.6}
+.wf-q{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.8em;margin:.7em 0 1.2em}
+.wf-q>div{background:#fff;border:1px solid #E3E7EF;border-radius:12px;padding:.9em 1em;box-shadow:0 2px 8px rgba(14,30,88,.06)}
+.wf-q .wf-n{display:inline-flex;align-items:center;justify-content:center;width:1.9em;height:1.9em;border-radius:50%;
+  background:#1D3799;color:#fff;font-weight:700;font-size:.85em;margin-bottom:.5em}
+.wf-q>div:nth-child(2) .wf-n{background:#8A6A1F}.wf-q>div:nth-child(3) .wf-n{background:#3E4C59}
+.wf-q strong{display:block;color:#0E1E58;line-height:1.35;margin-bottom:.35em}
+.wf-q p{margin:0;font-size:.9em;color:#3E4C59;line-height:1.5}
+.wf-who{display:flex;flex-wrap:wrap;gap:.5em;margin:.7em 0 1.1em;padding:0;list-style:none}
+.wf-who li{margin:0;padding:.42em .85em;border-radius:999px;background:#F4F6FA;border:1px solid #D9DEE8;color:#1F2933;font-size:.88em}
+.wf-thanks{border-left:4px solid #B7791F;background:#FBF7EE;border-radius:0 12px 12px 0;padding:.8em 1.1em;margin:.6em 0 1.2em}
+</style>
+
 # Why This Forum Matters
 
+<div class="wf-lead">
 AI is now shaped as much by policy and capital as by code. Governments set the rules and the research agendas, investors decide which bets get to scale, and builders in Silicon Valley turn both into products. The people making those calls are rarely in the same room as the engineers and founders living with the results. On 16-Dec, at the close of our first full year, they will be.
+</div>
 
 Three questions to carry into the evening:
 
-1. **Where should Korea's AI strategy go next?** Choices made in Seoul shape what Korean researchers and companies can build in Silicon Valley, and what they bring back.
-2. **Where will AI capital flow in 2027?** Large institutional investors are deciding which AI bets to back, and that decides which startups get the chance to scale.
-3. **What should the Korea&ndash;Silicon Valley bridge carry next?** After a year of Chapters, a nonprofit charter, and our first live broadcast, we want to hear what this community needs in 2027.
+<div class="wf-q">
+<div><span class="wf-n">1</span><strong>Where should Korea&rsquo;s AI strategy go next?</strong><p>Choices made in Seoul shape what Korean researchers and companies can build in Silicon Valley, and what they bring back.</p></div>
+<div><span class="wf-n">2</span><strong>Where will AI capital flow in 2027?</strong><p>Large institutional investors are deciding which AI bets to back, and that decides which startups get the chance to scale.</p></div>
+<div><span class="wf-n">3</span><strong>What should the Korea&ndash;Silicon Valley bridge carry next?</strong><p>After a year of Chapters, a nonprofit charter, and our first live broadcast, we want to hear what this community needs in 2027.</p></div>
+</div>
 
 # Who Should Come
 
 **Everyone who is or wants to be part of the [AI Nexus](/) community!**
 
-- Current [AI Nexus](/) members and past forum attendees
-- AI researchers and engineers
-- Founders and startup teams
-- Investors and corporate innovation leaders
-- Policymakers and public-sector leaders working on technology
-- Students and early-career professionals interested in AI
-- Anyone navigating the Korea-Silicon Valley innovation corridor
+<ul class="wf-who">
+<li>👥 Current <a href="/">AI Nexus</a> members and past forum attendees</li>
+<li>🔬 AI researchers and engineers</li>
+<li>🚀 Founders and startup teams</li>
+<li>💼 Investors and corporate innovation leaders</li>
+<li>🏛️ Policymakers and public-sector leaders working on technology</li>
+<li>🎓 Students and early-career professionals interested in AI</li>
+<li>🌉 Anyone navigating the Korea-Silicon Valley innovation corridor</li>
+</ul>
 
+<div class="wf-thanks">
 A heartfelt thank-you to KOTRA Silicon Valley for hosting and sponsoring this celebration, and for standing with AI Nexus all year.
+</div>
 
 <div class="ye-close ye-xmas ye-reveal">
 <div class="ye-snow" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>

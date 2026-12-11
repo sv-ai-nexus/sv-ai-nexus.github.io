@@ -4,27 +4,52 @@ layout: archive
 
 {{ content }}
 
-<ul class="taxonomy__index">
-  {% assign postsInYear = site.posts | where_exp: "item", "item.hidden != true" | group_by_exp: 'post', 'post.date | date: "%Y"' %}
-  {% for year in postsInYear %}
-    <li>
-      <a href="#{{ year.name }}">
-        <strong>{{ year.name }}</strong> <span class="taxonomy__count">{{ year.items | size }}</span>
-      </a>
-    </li>
-  {% endfor %}
+<style>
+/* Posts page as cards, still built by Jekyll from every post (Sunghee, 10-Dec-2026) */
+.pc-years{display:flex;flex-wrap:wrap;gap:.45em;margin:.4em 0 1em;padding:0;list-style:none}
+.pc-years li{margin:0}
+.pc-years a{display:inline-block;padding:.35em .9em;border-radius:999px;border:1.5px solid #1D3799;color:#1D3799;font-weight:700;font-size:.85em;text-decoration:none}
+.pc-years a:hover{background:#1D3799;color:#fff}
+.pc-year{color:#fff;border:0;border-radius:14px;padding:.45em .9em;margin:1.4em 0 .8em;font-size:1.35em;
+  background:linear-gradient(120deg,#0E1E58 0%,#1D3799 55%,#3B6BFF 100%);box-shadow:0 6px 18px rgba(14,30,88,.18);scroll-margin-top:4.5em}
+.pc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.8em;margin:0 0 1em}
+.pc-card{display:flex;flex-direction:column;gap:.3em;padding:.9em 1em;border-radius:12px;background:#fff;border:1px solid #E3E7EF;
+  border-top:5px solid var(--pc,#5B7083);color:#1F2933 !important;text-decoration:none !important;box-shadow:0 2px 8px rgba(14,30,88,.07);transition:transform .15s,box-shadow .15s}
+.pc-card:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(14,30,88,.16)}
+.pc-top{display:flex;justify-content:space-between;align-items:center;gap:.5em}
+.pc-tag{font-size:.66em;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--pc,#5B7083);border-radius:999px;padding:.2em .65em}
+.pc-date{font-size:.75em;color:#52606D}
+.pc-kick{font-size:.72em;font-weight:700;color:var(--pc,#5B7083)}
+.pc-title{font-size:.98em;font-weight:700;line-height:1.35}
+.pc-ann{--pc:#1D3799}.pc-ref{--pc:#1E7A4E}.pc-faq{--pc:#7048E8}.pc-post{--pc:#5B7083}
+.pc-back{font-size:.8em}
+</style>
+
+{% assign postsByYear = site.posts | where_exp: "item", "item.hidden != true" | group_by_exp: 'post', 'post.date | date: "%Y"' %}
+<ul class="pc-years">
+  {% for year in postsByYear %}<li><a href="#{{ year.name }}">{{ year.name }} &middot; {{ year.items | size }}</a></li>{% endfor %}
 </ul>
 
-{% assign entries_layout = page.entries_layout | default: 'list' %}
-{% assign postsByYear = site.posts | where_exp: "item", "item.hidden != true" | group_by_exp: 'post', 'post.date | date: "%Y"' %}
 {% for year in postsByYear %}
   <section id="{{ year.name }}" class="taxonomy__section">
-    <h2 class="archive__subtitle">{{ year.name }}</h2>
-    <div class="entries-{{ entries_layout }}">
+    <h2 class="pc-year">{{ year.name }}</h2>
+    <div class="pc-grid">
       {% for post in year.items %}
-        {% include archive-single.html type=entries_layout %}
+        {% if post.url contains '/event-announcements/' %}{% assign k = 'ann' %}{% assign tag = 'Announcement' %}
+        {% elsif post.url contains '/event-reflections/' %}{% assign k = 'ref' %}{% assign tag = 'Reflection' %}
+        {% elsif post.url contains '/pr-faq/' %}{% assign k = 'faq' %}{% assign tag = 'PR/FAQ' %}
+        {% else %}{% assign k = 'post' %}{% assign tag = 'Post' %}{% endif %}
+        {% if post.title contains ']' %}
+          {% assign kick = post.title | split: ']' | first | remove: '[' | remove: 'Reflection on ' | remove: "AI Nexus's " %}
+          {% assign ttl = post.title | split: '] ' | last %}
+        {% else %}{% assign kick = '' %}{% assign ttl = post.title %}{% endif %}
+        <a class="pc-card pc-{{ k }}" href="{{ post.url | relative_url }}">
+          <span class="pc-top"><span class="pc-tag">{{ tag }}</span><span class="pc-date">{{ post.date | date: "%d-%b-%Y" }}</span></span>
+          {% if kick != '' %}<span class="pc-kick">{{ kick }}</span>{% endif %}
+          <span class="pc-title">{{ ttl }}</span>
+        </a>
       {% endfor %}
     </div>
-    <a href="#page-title" class="back-to-top">{{ site.data.ui-text[site.locale].back_to_top | default: 'Back to Top' }} &uarr;</a>
+    <a href="#page-title" class="pc-back">{{ site.data.ui-text[site.locale].back_to_top | default: 'Back to Top' }} &uarr;</a>
   </section>
 {% endfor %}
