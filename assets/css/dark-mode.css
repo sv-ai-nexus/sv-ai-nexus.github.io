@@ -41,6 +41,12 @@
   .page__content .hp-b { background: #1d2129 !important; color: #a9c1ff !important; border-color: #5b7be0 !important; }
   .page__content .hp-b:hover { background: #3b6bff !important; color: #fff !important; }
   .page__content .hp-b.hp-b1 { color: #fff !important; }
+  /* the homepage's own <style> loads later and uses !important: win with html body (Sunghee, 11-Dec-2026) */
+  html body .page__content .hp-card, html body .page__content .hp-card strong { color: #e6e9ef !important; }
+  html body .page__content .hp-card .hp-sb { color: #a8b1bf !important; }
+  html body .page__content .hp-card .hp-lb { filter: brightness(1.6) saturate(1.1); }
+  html body .page__content .hp-b:not(.hp-b1) { background: #1d2129 !important; color: #a9c1ff !important; border-color: #5b7be0 !important; }
+  html body .page__content .hp-b:not(.hp-b1):hover { background: #3b6bff !important; color: #fff !important; }
   .page__content .hp-give { background: #2a2416 !important; color: #f3e3c0 !important; border-color: #8a6a1f !important; }
   .page__content h1#ai-nexus-news ~ h2, .page__content h1#ai-nexus-news + .hp-fold-body h2 { background: #1a2238 !important; color: #c9d6ff !important; }
   .page__content h1#upcoming-events ~ h2, .page__content h1#upcoming-events + .hp-fold-body h2 { background: #15291f !important; color: #bfe8cf !important; }
