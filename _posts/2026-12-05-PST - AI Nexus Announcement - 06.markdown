@@ -1,6 +1,6 @@
 ---
 date: Sat Dec  5 22:34:51 PST 2026
-last_modified_at: Sun Dec  6 23:54:03 PST 2026
+last_modified_at: Sat Dec 12 01:27:08 PST 2026
 layout: single
 title: "[AI Nexus's 6th Chapter] AI Nexus x KOTRA SV 2026 Year End Celebration - Two Keynotes and a Toast to 2026 (16-Dec-2026)"
 permalink: /event-announcements/06
@@ -25,7 +25,7 @@ author_profile: true
 <style>
 /* ---- Year End Celebration page styles (scoped with ye-) ----
    Brand night gradient + festive accents: gold #F5C451, holly red #E0464E, pine #2FA36B */
-.page__content .ye-hero{font-size:var(--body-font-size,16px);position:relative;overflow:hidden;border-radius:18px;padding:2.6em 2.2em 2.2em;margin:.4em 0 1.6em;color:#D4E5FF;
+.page__content .ye-hero{container-type:inline-size;font-size:var(--body-font-size,16px);position:relative;overflow:hidden;border-radius:18px;padding:2.6em 2.2em 2.2em;margin:.4em 0 1.6em;color:#D4E5FF;
   background-color:#010000;
   background-image:radial-gradient(60% 60% at 100% 100%,rgba(245,196,81,.16),transparent 70%),radial-gradient(120% 100% at 0% 0%,#1D3799 0%,#0E1E58 45%,#010000 100%);
   font-family:'Montserrat',sans-serif}
@@ -47,11 +47,13 @@ author_profile: true
 .page__content .ye-snow i:nth-child(7){left:76%;animation-duration:12s;animation-delay:-2s;width:4px;height:4px}
 .page__content .ye-snow i:nth-child(8){left:88%;animation-duration:14s;animation-delay:-7s}
 .page__content .ye-snow i:nth-child(9){left:95%;animation-duration:17s;animation-delay:-5s;width:3px;height:3px}
-.page__content .ye-hero-grid{position:relative;display:grid;grid-template-columns:1.35fr .9fr;gap:1.6em;align-items:center}
+.page__content .ye-hero-grid{position:relative;display:grid;grid-template-columns:1.35fr minmax(0,.9fr);column-gap:1.6em;align-items:center}
+.page__content .ye-copy,.page__content .ye-art{display:contents}
+.page__content .ye-copy > *{grid-column:1}
 .page__content .ye-kicker{font-size:.72em;letter-spacing:.22em;text-transform:uppercase;color:#F5C451;margin:.6em 0 .7em}
-.page__content .ye-title{font-size:clamp(2.2em,5vw,3.4em);font-weight:700;line-height:1.02;margin:0 0 .5em;color:#fff;letter-spacing:-.01em}
+.page__content .ye-title{font-size:clamp(2.2em,5vw,3.4em);font-weight:700;line-height:1.02;margin:0;color:#fff;letter-spacing:-.01em}
 .page__content .ye-title span{color:#F5C451}
-.page__content .ye-sub{font-size:clamp(1.05em,2.2vw,1.3em);line-height:1.35;margin:0 0 1.1em;color:#D4E5FF}
+.page__content .ye-sub{font-size:clamp(1.05em,2.2vw,1.3em);line-height:1.35;margin:1.1em 0;color:#D4E5FF}
 .page__content .ye-chips{display:flex;flex-wrap:wrap;gap:.45em;margin:0 0 1.3em;padding:0;list-style:none}
 .page__content .ye-chips li{font-size:.85em;padding:.32em .7em;border:1px solid rgba(245,196,81,.45);border-radius:999px;background:rgba(1,0,0,.3)}
 .page__content .ye-chips li.ye-chip-link{padding:0;transition:border-color .2s,background .2s}
@@ -70,7 +72,15 @@ author_profile: true
 .page__content .ye-ctas .ye-cta{margin:0;white-space:nowrap}
 @media (max-width:520px){.page__content .ye-ctas .ye-cta{font-size:clamp(.66em,3.3vw,.85em);padding:.7em .85em}}
 @media (max-width:430px){.page__content .ye-ctas{gap:.3em}.page__content .ye-ctas .ye-cta{font-size:clamp(.6em,3.05vw,.8em);padding:.75em .6em}}
-.page__content .ye-tree{width:100%;max-width:250px;margin:0 auto;display:block}
+/* The badge and the title share a row, even when the title wraps. */
+.page__content .ye-countdown:not([hidden]){grid-area:2/2;justify-self:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.32em;
+  font-size:clamp(14px,2.8cqi,18px);width:6.9em;aspect-ratio:1;border-radius:50%;border:1px solid rgba(245,196,81,.8);
+  background:linear-gradient(145deg,rgba(245,196,81,.12),rgba(14,30,88,.24));box-shadow:0 0 24px rgba(245,196,81,.08);line-height:1}
+.page__content .ye-countdown strong{font-size:3.25em;line-height:.95;color:#F5C451;font-weight:700;font-variant-numeric:tabular-nums}
+.page__content .ye-countdown span{color:#fff;font-size:.69em;font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.page__content .ye-countdown.is-today strong{font-size:1.55em}
+.page__content .ye-countdown span:empty{display:none}
+.page__content .ye-tree{grid-area:3/2/6/3;width:100%;max-width:250px;margin:0 auto;display:block}
 .page__content .ye-tree .ye-orn{animation:ye-twinkle 2.8s ease-in-out infinite}
 .page__content .ye-tree .ye-orn:nth-of-type(2n){animation-delay:.9s}
 .page__content .ye-tree .ye-orn:nth-of-type(3n){animation-delay:1.7s}
@@ -160,8 +170,15 @@ author_profile: true
 
 @media (max-width:48em){
   .page__content .ye-hero{padding:2.2em 1.3em 1.6em}
-  .page__content .ye-hero-grid{grid-template-columns:1fr}
-  .page__content .ye-tree{max-width:160px;margin-top:.4em}
+}
+@container (max-width: 32em){
+  .page__content .ye-hero-grid{grid-template-columns:minmax(0,1fr) auto;gap:0 .8em}
+  .page__content .ye-copy > :not(.ye-title){grid-column:1/-1}
+  .page__content .ye-title{font-size:min(2.2em,11cqi)}
+  .page__content .ye-countdown:not([hidden]){font-size:clamp(12px,3.2cqi,15px)}
+  .page__content .ye-kicker{letter-spacing:.14em}
+  .page__content .ye-tree{grid-area:auto/1/auto/-1;max-width:160px;margin-top:.4em}
+  .page__content .ye-ctas .ye-cta{font-size:clamp(.6em,3.85cqi,.95em);padding:.75em .7em}
 }
 @media (prefers-reduced-motion:reduce){
   .page__content .ye-lights li, .page__content .ye-snow i, .page__content .ye-close .ye-pines .ye-orn, .page__content .ye-tree .ye-orn, .page__content .ye-tree .ye-star, .page__content .ye-hero .ye-fade{animation:none !important}
@@ -183,16 +200,16 @@ Use this link
 &ndash; <a href="{{ page.url }}">{{ site.url }}{{ site.baseurl }}{{ page.url }}</a> &ndash;
 to share this celebration!
 
-<div class="ye-hero">
+<div class="ye-hero" id="event-banner">
 <div class="ye-snow" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <ul class="ye-lights" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ul>
 <div class="ye-hero-grid">
-<div>
+<div class="ye-copy">
 <p class="ye-kicker ye-fade">Silicon Valley AI Nexus &middot; 6th Chapter &middot; with KOTRA Silicon Valley</p>
 <p class="ye-title ye-fade">A Toast to <span>2026</span></p>
 <p class="ye-sub ye-fade">Two keynotes, dinner, and the conversations<br>that make AI Nexus, on one warm December evening.</p>
 <ul class="ye-chips ye-fade">
-<li>📅 Wed, 16-Dec-2026</li>
+<li>📅 <time data-event-date datetime="2026-12-16">Wed, 16-Dec-2026</time></li>
 <li>🕔 5pm &ndash; 8pm PST</li>
 <li class="ye-chip-link"><a href="https://maps.app.goo.gl/rodukzZGtDmz2XZM9" aria-label="Alaska @ KOTRA / KIC Silicon Valley on Google Maps">📍 Alaska @ KOTRA / KIC Silicon Valley</a></li>
 <li>🍽 Dinner by KOTRA Silicon Valley</li>
@@ -203,7 +220,8 @@ to share this celebration!
 <a class="ye-cta ye-ghost" href="#event-schedule">See the program</a>
 </p>
 </div>
-<div>
+<div class="ye-art">
+<div class="ye-countdown" data-event-countdown hidden role="status" aria-atomic="true" title="Calendar days until the event in Pacific Time"><strong></strong> <span></span></div>
 <svg class="ye-tree" viewBox="0 0 240 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A Christmas tree drawn as a network of connected nodes, with a star on top">
   <g stroke="#D4E5FF" stroke-width="2" stroke-opacity=".55" fill="none" stroke-linecap="round">
     <polyline points="120,42 84,98 156,98 120,42"/>
@@ -713,6 +731,7 @@ Best regards,<br>
 [AI Nexus Committee](/committee)
 
 
+<script defer src="{{ '/assets/js/event-countdown.js' | relative_url }}"></script>
 <script>
 (function () {
   var root = document.documentElement;
