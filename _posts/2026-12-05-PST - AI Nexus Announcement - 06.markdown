@@ -66,6 +66,10 @@ author_profile: true
 .page__content .ye-rsvp .ye-rsvp-sub{display:block;margin-top:.6em;font-size:.85em;color:#595959}
 .page__content .ye-cta.ye-ghost{background:transparent;color:#D4E5FF !important;border-color:#D4E5FF}
 .page__content .ye-cta.ye-ghost:hover{background:rgba(212,229,255,.12)}
+.page__content .ye-ctas{display:flex;flex-wrap:nowrap;align-items:center;gap:.5em}
+.page__content .ye-ctas .ye-cta{margin:0;white-space:nowrap}
+@media (max-width:520px){.page__content .ye-ctas .ye-cta{font-size:clamp(.66em,3.3vw,.85em);padding:.7em .85em}}
+@media (max-width:430px){.page__content .ye-ctas{gap:.3em}.page__content .ye-ctas .ye-cta{font-size:clamp(.6em,3.05vw,.8em);padding:.75em .6em}}
 .page__content .ye-tree{width:100%;max-width:250px;margin:0 auto;display:block}
 .page__content .ye-tree .ye-orn{animation:ye-twinkle 2.8s ease-in-out infinite}
 .page__content .ye-tree .ye-orn:nth-of-type(2n){animation-delay:.9s}
@@ -194,7 +198,7 @@ to share this celebration!
 <li>🍽 Dinner by KOTRA Silicon Valley</li>
 <li class="ye-chip-link"><a href="https://stanford.zoom.us/j/92009934116?pwd=M2cBQGeFuxfNWCd2AIjpnbTXyTMWqO.1" aria-label="Join online via Zoom">🌎 Also LIVE online</a></li>
 </ul>
-<p class="ye-fade" style="margin:0">
+<p class="ye-fade ye-ctas" style="margin:0">
 <a class="ye-cta" href="https://luma.com/xu6fhh6p">Register on Luma &rarr;</a>
 <a class="ye-cta ye-ghost" href="#event-schedule">See the program</a>
 </p>
