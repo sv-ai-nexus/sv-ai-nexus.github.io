@@ -111,9 +111,9 @@ AI Nexus has a new logo ready for launch.
 
 Chair Yun proposes that we skip the January 2027 event (holiday season wind-down, planning month).
 
-### B. February 2027 — Very Special Event with Consulate General (5 min) <span style="color: gray; font-size: 0.7em; vertical-align: middle;">□ FOR INFORMATION</span> {#b-february-2027--very-special-event-with-consulate-general-5-min}
+### B. 2027 — Very Special Event with Consulate General (5 min) <span style="color: gray; font-size: 0.7em; vertical-align: middle;">□ FOR INFORMATION</span> {#b-2027--very-special-event-with-consulate-general-5-min}
 
-The **Consulate General of the Republic of Korea in San Francisco** has expressed interest in co-hosting a very special event with AI Nexus in February 2027 — distinct from our regular monthly forums in scale and format.
+The **Consulate General of the Republic of Korea in San Francisco** has expressed interest in co-hosting a very special event with AI Nexus in 2027 — distinct from our regular monthly forums in scale and format.
 
 To be discussed between AI Nexus and the Consulate General of the Republic of Korea in San Francisco.
 
@@ -183,7 +183,7 @@ Proposed sponsorship partnerships:
 |---------|-------------|-------|
 | **KIC** (Korea Innovation Center) | 2 | Continuing partnership |
 | **KOTRA** Silicon Valley | 2 | Continuing partnership |
-| **Consulate General of Korea (SF)** | 2 | Including Feb special event |
+| **Consulate General of Korea (SF)** | 2 | Including special event |
 | **LG** | 2 | New/expanded partnership |
 | **K-ASIC** | 1 | Continuing partnership |
 | **기타 (Others)** | TBD | Additional sponsors welcome |
