@@ -1,4 +1,6 @@
 main:
+  - title: "Fundraising Dinner"
+    url: /fundraising-dinner/
   - title: "Dashboard"
     url: /dashboard/
 #  - title: "SNU Eng Ent Program"
