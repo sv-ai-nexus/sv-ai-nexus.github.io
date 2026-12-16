@@ -60,6 +60,13 @@
   .wf-who li { background: #1d2129 !important; border-color: #2c323d !important; color: #d6dbe3 !important; }
   .wf-thanks { background: #2a2416 !important; }
 
+  /* Fundraising dinner. The invitation keeps its cream background and navy text. */
+  .page__content .dinner { color: #d6dbe3; }
+  .page__content .dinner > h2 { color: #d4e5ff; }
+  .page__content .dinner .gift { background: #1a253e; color: #e6e9ef; }
+  .page__content .dinner .gift h2 { color: #fff; }
+  .page__content .dinner .gift .address { color: #ffda80; }
+
   /* Groups page cards (gp-) */
   .page__content .gp-card { background: #1d2129 !important; border-color: #2c323d !important; color: #e3e7ee !important; box-shadow: none; }
   .page__content .gp-card { border-top-color: var(--gpc) !important; }

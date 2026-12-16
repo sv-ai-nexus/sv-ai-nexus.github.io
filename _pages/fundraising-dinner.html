@@ -15,18 +15,26 @@ gallery:
 ---
 <style>
 .dinner{--ink:#0e1e58;--blue:#203c90;color:var(--ink);font-family:"Avenir Next",system-ui,sans-serif}
-.dinner .invite{display:grid;grid-template-columns:1fr 1.08fr;background:#fff6e5}
+.dinner .invite{color:#0e1e58;display:grid;grid-template-columns:1fr 1.08fr;background:#fff6e5}
 .dinner .photos{display:grid;grid-template-columns:1fr 1fr;gap:4px;min-height:375px}
-.dinner img{display:block;width:100%;height:100%;object-fit:cover}
+.dinner img{display:block;width:100%;height:auto}
+.dinner .photos img,.dinner .plates img{object-fit:cover}
 .dinner .photos img{min-width:0;height:0;min-height:100%}
 .dinner .details{padding:clamp(20px,3vw,42px);align-self:center}
 .dinner p{font-size:1rem;line-height:1.5;margin:0 0 1em}
 .dinner .when{font-weight:750;font-size:1.16rem;color:var(--blue);margin-bottom:.25em}
 .dinner .details p:last-child{margin:0;font-weight:650}
 .dinner h2{border:0;padding:0;margin:1.5em 0 .35em;color:var(--ink)}
+.dinner .gift{display:grid;grid-template-columns:minmax(0,1fr) 35%;align-items:center;gap:clamp(20px,3vw,40px);padding:clamp(20px,3vw,40px);margin:1.6em 0;background:#fff6e5;color:#0e1e58}
+.dinner .gift h2{margin:0 0 .6em;color:inherit;font-size:1.25rem;line-height:1.2}
+.dinner .gift p:last-child{margin:0}
+.dinner .gift .address{display:block;font-size:1.05rem;margin:.3em 0;font-weight:700;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
+.dinner .gift .recipient{font-size:.9rem}
+.dinner .gift .qr{display:block;box-sizing:border-box;width:100%;max-width:340px;justify-self:center;padding:0 6%;background:white}
+.dinner .gift .qr:focus-visible{outline:3px solid currentColor;outline-offset:5px}
 .dinner .plates{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .dinner .plates img{aspect-ratio:4/3;height:auto}
-@media(max-width:800px){.dinner .invite{grid-template-columns:1fr}.dinner .photos{min-height:0;height:clamp(200px,60vw,355px)}.dinner .plates{grid-template-columns:1fr 1fr}}
+@media(max-width:800px){.dinner .invite,.dinner .gift{grid-template-columns:minmax(0,1fr)}.dinner .photos{min-height:0;height:clamp(200px,60vw,355px)}.dinner .plates{grid-template-columns:1fr 1fr}}
 </style>
 <div class="dinner">
   {% assign base = '/assets/images/fundraising-dinner/' | relative_url %}
@@ -42,9 +50,23 @@ gallery:
   <h2>Our Board is leading by example</h2>
   <p>Under the current plan, each of the five participating Board members will contribute <strong>$200 to AI Nexus</strong>, for a total of <strong>$1,000</strong>.</p>
   <h2>How the drawing works</h2>
-  <p>We’ll draw five names from AI Nexus members who enter. Each person drawn will receive one seat. <strong>Entry is free. No donation is required to enter or win.</strong></p>
-  <p>A suggested gift of $20 supports AI Nexus. Giving won’t change your chances of winning.</p>
+  <p>We’ll draw five names from AI Nexus members who enter. Each person drawn will receive one seat. <strong>Entry is free. No donation is required to enter or win.</strong> A gift won’t enter you in the drawing or change your chances of winning.</p>
   <p>We’ll post the confirmed dinner date and entry instructions here. The drawing is not open yet.</p>
+  <section class="gift" id="donate" aria-labelledby="dinner-gift">
+    <div>
+      <h2 id="dinner-gift">Help us share the next talk</h2>
+      <p>Have you ever left an AI Nexus event with a new idea or a new friend?</p>
+      <p>A <strong>$20 gift</strong> helps our volunteers bring people together at the next forum and livestream it for those who can’t join us in person. Any amount helps.</p>
+      <p>Scan the QR code with your banking app or send a gift via <strong>Zelle</strong> to
+        <span class="address">ai.nexus.0625@gmail.com</span>
+        <span class="recipient">Silicon Valley AI Nexus Inc.</span>
+      </p>
+    </div>
+    {% assign zelle_qr = '/resource/donation/IMG_5463.PNG' | relative_url %}
+    <a class="qr" href="{{ zelle_qr }}" aria-label="Open the full-size Zelle QR code for Silicon Valley AI Nexus Inc.">
+      <img src="{{ zelle_qr }}" width="1170" height="1602" alt="Zelle QR code for Silicon Valley AI Nexus Inc.">
+    </a>
+  </section>
   <h2>From our hosts’ table</h2>
   <p>These photos show dishes Bome has prepared before. The February menu may differ.</p>
   <div class="plates">{% for dish in page.gallery %}<a href="{{ base }}{{ dish[0] }}.jpg"><img loading="lazy" src="{{ base }}{{ dish[0] }}.jpg" alt="{{ dish[1] | escape }}"></a>{% endfor %}</div>
