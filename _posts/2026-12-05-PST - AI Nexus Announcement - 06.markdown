@@ -1,9 +1,15 @@
 ---
 date: Sat Dec  5 22:34:51 PST 2026
-last_modified_at: Tue Dec 15 22:39:51 PST 2026
+last_modified_at: Tue Dec 15 22:59:15 PST 2026
 layout: single
 title: "[AI Nexus's 6th Chapter] AI Nexus x KOTRA SV 2026 Year End Celebration - Two Keynotes and a Toast to 2026 (16-Dec-2026)"
 permalink: /event-announcements/06
+description: "Join Silicon Valley AI Nexus and KOTRA Silicon Valley for two keynotes, dinner and networking on December 16, 2026, from 5 to 8 pm PST."
+header:
+  og_image: /assets/images/chapter-06-a-toast-to-2026.png
+  og_image_alt: "A Toast to 2026. AI Nexus and KOTRA Silicon Valley, December 16, 5–8 pm PST. A gold star tops a tree of connected lights."
+  og_image_width: 1200
+  og_image_height: 630
 categories:
  - announcement
 tags:
