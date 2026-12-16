@@ -1,6 +1,6 @@
 ---
 date: Sat Dec  5 22:34:51 PST 2026
-last_modified_at: Tue Dec 15 20:23:33 PST 2026
+last_modified_at: Tue Dec 15 22:39:51 PST 2026
 layout: single
 title: "[AI Nexus's 6th Chapter] AI Nexus x KOTRA SV 2026 Year End Celebration - Two Keynotes and a Toast to 2026 (16-Dec-2026)"
 permalink: /event-announcements/06
@@ -606,7 +606,8 @@ Wherever you are, Seoul, New York, Boston or anywhere else, <a href="https://sta
 <li class="ye-pine"><span class="ye-t">5:30pm &ndash; 5:35pm</span><span class="ye-a">Congratulatory Remarks<br>Consul General of the Republic of Korea in San Francisco &middot; Head of KOTRA Silicon Valley</span></li>
 <li class="ye-red"><span class="ye-t">5:35pm &ndash; 6:30pm</span><span class="ye-a"><a href="#keynote-1">Keynote 1 &ndash; Trends and Future of AI Semiconductors</a><br>Jongho Lee &middot; keynote + Q&amp;A</span></li>
 <li class="ye-red"><span class="ye-t">6:30pm &ndash; 7:00pm</span><span class="ye-a"><a href="#keynote-2">Keynote 2 &ndash; The Changing Global Investment Landscape and the Role of Sovereign Wealth Funds</a><br>Yumi Park &middot; keynote + Q&amp;A</span></li>
-<li><span class="ye-t">7:00pm &ndash; 8:00pm</span><span class="ye-a"><a href="#dinner-networking">Dinner &amp; Networking</a><br>generously sponsored by KOTRA Silicon Valley</span></li>
+<li class="ye-pine"><span class="ye-t">7:00pm &ndash; 7:05pm</span><span class="ye-a"><a href="https://sv-ai-nexus.github.io/fundraising-dinner/">Live Drawing for Five Seats at Dinner with the AI Nexus Board</a><br>In person only. No donation is required to enter or win.</span></li>
+<li><span class="ye-t">7:05pm &ndash; 8:00pm</span><span class="ye-a"><a href="#dinner-networking">Dinner &amp; Networking</a><br>generously sponsored by KOTRA Silicon Valley</span></li>
 </ul>
 
 **Come for the keynotes. Stay for the people. Leave with a head start on 2027.**
@@ -661,7 +662,7 @@ This talk will cover:
 
 ## Dinner & Networking {#dinner-networking}
 
-**7pm - 8pm**
+**7:05pm - 8pm**
 <span style="color: blue; font-style:italic;">Dinner generously provided by KOTRA Silicon Valley.</span>
 
 Quality networking is what sets AI Nexus apart, and dinner is where it happens.
