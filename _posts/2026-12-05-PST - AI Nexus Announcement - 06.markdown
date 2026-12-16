@@ -1,6 +1,6 @@
 ---
 date: Sat Dec  5 22:34:51 PST 2026
-last_modified_at: Tue Dec 15 22:59:15 PST 2026
+last_modified_at: Wed Dec 16 01:53:52 PST 2026
 layout: single
 title: "[AI Nexus's 6th Chapter] AI Nexus x KOTRA SV 2026 Year End Celebration - Two Keynotes and a Toast to 2026 (16-Dec-2026)"
 permalink: /event-announcements/06
@@ -612,7 +612,7 @@ Wherever you are, Seoul, New York, Boston or anywhere else, <a href="https://sta
 <li class="ye-pine"><span class="ye-t">5:30pm &ndash; 5:35pm</span><span class="ye-a">Congratulatory Remarks<br>Consul General of the Republic of Korea in San Francisco &middot; Head of KOTRA Silicon Valley</span></li>
 <li class="ye-red"><span class="ye-t">5:35pm &ndash; 6:30pm</span><span class="ye-a"><a href="#keynote-1">Keynote 1 &ndash; Trends and Future of AI Semiconductors</a><br>Jongho Lee &middot; keynote + Q&amp;A</span></li>
 <li class="ye-red"><span class="ye-t">6:30pm &ndash; 7:00pm</span><span class="ye-a"><a href="#keynote-2">Keynote 2 &ndash; The Changing Global Investment Landscape and the Role of Sovereign Wealth Funds</a><br>Yumi Park &middot; keynote + Q&amp;A</span></li>
-<li class="ye-pine"><span class="ye-t">7:00pm &ndash; 7:05pm</span><span class="ye-a"><a href="https://sv-ai-nexus.github.io/fundraising-dinner/">Live Drawing for Five Seats at Dinner with the AI Nexus Board</a><br>In person only. No donation is required to enter or win.</span></li>
+<li class="ye-pine"><span class="ye-t">7:00pm &ndash; 7:05pm</span><span class="ye-a"><a href="/fundraising-dinner/">Live Drawing for Five Seats at Dinner with the AI Nexus Board</a><br>In person only. No donation is required to enter or win. <a href="#fundraising-drawing">How the drawing works</a></span></li>
 <li><span class="ye-t">7:05pm &ndash; 8:00pm</span><span class="ye-a"><a href="#dinner-networking">Dinner &amp; Networking</a><br>generously sponsored by KOTRA Silicon Valley</span></li>
 </ul>
 
@@ -665,6 +665,14 @@ This talk will cover:
 - Sovereign wealth funds, a pool of about $15 trillion, shifting from quiet LPs to &ldquo;structural capital&rdquo; that leads AI and infrastructure deals
 - Why the AI and semiconductor correction after the November midterm elections is a &ldquo;delay,&rdquo; not a &ldquo;derailment,&rdquo; and why sovereign wealth funds matter more as patient capital in a correction
 - What founders and VCs should check before the size of the check: the fund&rsquo;s mandate, its governance and its ties to its home country &ndash; in short, whose money it is
+
+## Live Drawing for the Fundraising Dinner {#fundraising-drawing}
+
+**7:00pm &ndash; 7:05pm PST** · In person only
+
+Everyone attending in person gets a ticket. Hang on to yours! Just before dinner, we’ll draw five winning numbers. Each winner gets one seat at a [private dinner with the AI Nexus Board](/fundraising-dinner/). Bome and Joseph Kim will host us for dinner with wine pairings on one evening between February 4 and 7, 2027.
+
+**No donation is required to enter or win.** An [optional $20 gift](/fundraising-dinner/#donate) supports AI Nexus’s 2027 programs. Giving won’t change your chances of winning.
 
 ## Dinner & Networking {#dinner-networking}
 
