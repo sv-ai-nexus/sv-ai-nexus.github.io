@@ -1,6 +1,6 @@
 ---
 date: Sat Dec  5 22:34:51 PST 2026
-last_modified_at: Sat Dec 12 01:27:08 PST 2026
+last_modified_at: Tue Dec 15 20:23:33 PST 2026
 layout: single
 title: "[AI Nexus's 6th Chapter] AI Nexus x KOTRA SV 2026 Year End Celebration - Two Keynotes and a Toast to 2026 (16-Dec-2026)"
 permalink: /event-announcements/06
@@ -347,7 +347,7 @@ Wherever you are, Seoul, New York, Boston or anywhere else, <a href="https://sta
 - **Online**: 🌎 LIVE broadcast via [Zoom](https://stanford.zoom.us/j/92009934116?pwd=M2cBQGeFuxfNWCd2AIjpnbTXyTMWqO.1) (5:20pm -- 7pm PST)
 - **Keynote Speakers**
   - **Jongho Lee** - Former Minister of Science and ICT, Republic of Korea
-  - **Yumi Park** - Head of Americas, Korea Investment Corporation (KIC)
+  - **Yumi Park** - President of KIC San Francisco (Korea Investment Corporation)
 - **Congratulatory Remarks**
   - The Consul General of the Republic of Korea in San Francisco
   - The Head of KOTRA Silicon Valley
@@ -368,7 +368,7 @@ Wherever you are, Seoul, New York, Boston or anywhere else, <a href="https://sta
 <div class="ye-icon">🌉</div>
 <div class="ye-role">Keynote 2</div>
 <p class="ye-name">Yumi Park</p>
-<p class="ye-aff">Head of Americas, Korea Investment Corporation (KIC)</p>
+<p class="ye-aff">President of KIC San Francisco</p>
 <p class="ye-talk">The Changing Global Investment Landscape and the Role of Sovereign Wealth Funds</p>
 <span class="ye-when">6:30pm &middot; Keynote + Q&amp;A</span>
 </div>
@@ -646,7 +646,7 @@ This talk will cover:
 <img class="ye-photo" src="https://sungheeyun-photos-02.github.io/resource/ai%20nexus/events/2026%2012%20-%206th/Yumi%20Park.jpg" alt="Yumi Park">
 <div>
 <p class="ye-name">Yumi Park</p>
-<p class="ye-aff">Head of Americas, Korea Investment Corporation (KIC)</p>
+<p class="ye-aff">President of KIC San Francisco</p>
 </div>
 </div>
 
