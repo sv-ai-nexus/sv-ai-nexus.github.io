@@ -113,6 +113,13 @@
 
 /* sidebar profile links (Sunghee, 10-Dec-2026) */
 @media (prefers-color-scheme: dark) {
+  .page__title > a, .page__title > a:visited { color: inherit; }
+  .sidebar .author__urls-wrapper button.btn {
+    background-color: #242a34;
+    border-color: #657184;
+    color: #e6e9ef !important;
+  }
+  .sidebar .author__urls-wrapper button.btn:is(:hover, :focus-visible) { background-color: #303b4b; }
   html body .author__urls { background: #1b1e24 !important; border: 1px solid #2c323d !important; border-radius: 12px !important; padding: .4em .2em !important; box-shadow: none !important; }
   html body .author__urls li { border-radius: 8px; transition: background .15s; }
   html body .author__urls li:hover { background: #242a34; }

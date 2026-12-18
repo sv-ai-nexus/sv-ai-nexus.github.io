@@ -1,0 +1,125 @@
+/* Match the site masthead without loading the theme's global table and chart rules. */
+:root { --mast-height: 77px; --mast-bg: #f3f3f3; --mast-fg: #343434; --mast-line: #e9dcbe; }
+.nexus-nav {
+  position: sticky; top: 0; z-index: 20; box-sizing: border-box; height: var(--mast-height);
+  color: var(--mast-fg); background: var(--mast-bg); border-bottom: 1px solid var(--mast-line);
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.nexus-nav .greedy-nav {
+  display: flex; align-items: center; position: relative; margin: 0 auto;
+  max-width: 1280px; box-sizing: border-box; height: calc(var(--mast-height) - 1px); padding: 0 18px;
+}
+.nexus-nav ul { margin: 0; padding: 0; list-style: none; }
+.nexus-nav .visible-links { display: flex; flex: 1; justify-content: flex-end; }
+.nexus-nav .visible-links li { flex: none; }
+.nexus-nav a { display: block; white-space: nowrap; color: inherit; text-decoration: none; }
+.nexus-nav .site-title { font-weight: 700; margin-right: 16px; }
+.nexus-nav .visible-links a { margin: 0 clamp(12px, 1.7vw, 22px); }
+.nexus-nav a:is([aria-current], :hover, :focus-visible) { box-shadow: inset 0 -3px currentColor; }
+.nexus-nav button, .nexus-site-search button {
+  font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer;
+  width: 42px; height: 42px; flex: none;
+}
+.nexus-nav .navicon { width: 24px; height: 3px; margin: auto; background: currentColor;
+  box-shadow: 0 -7px, 0 7px; }
+.nexus-nav .hidden { display: none; }
+.nexus-nav .hidden-links {
+  position: absolute; right: 16px; top: 100%; background: var(--mast-bg);
+  box-shadow: 0 6px 18px #0002; border: 1px solid var(--mast-line); border-radius: 4px;
+  max-height: calc(100dvh - var(--mast-height) - 8px); overflow-y: auto;
+}
+.nexus-nav .hidden-links a { padding: 11px 20px; }
+.nexus-nav .visually-hidden, .nexus-site-search .sr-only, .nexus-layout .sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%);
+}
+.nexus-site-search {
+  width: min(750px, 92vw); box-sizing: border-box; border: 1px solid var(--border); border-radius: 12px;
+  background: var(--bg); color: var(--fg); padding: 24px; max-height: 80dvh;
+}
+.nexus-site-search::backdrop { background: #0008; }
+.nexus-site-search button { float: right; font-size: 26px; }
+.nexus-site-search input {
+  font: inherit; color: inherit; background: var(--card); border: 1px solid var(--border);
+  padding: 10px; border-radius: 6px; box-sizing: border-box; width: calc(100% - 48px);
+}
+.nexus-site-search img { max-width: 100%; }
+.nexus-layout header.sticky, .nexus-profile { top: var(--mast-height); }
+.nexus-layout .snapshot { color: var(--muted); font-size: 13px; margin-top: 24px; }
+@media (max-width: 79.999em) { :root { --mast-height: 72px; } }
+@media (max-width: 63.999em) {
+  :root { --mast-height: 64px; }
+  .nexus-nav .greedy-nav { padding: 0 12px; }
+  .nexus-nav .site-title { margin-right: 4px; }
+}
+@media (max-width: 360px) { .nexus-nav { font-size: 14px; } }
+@media (prefers-color-scheme: dark) {
+  :root { --mast-bg: #1b1e24; --mast-fg: #e6e9ef; --mast-line: #2a2f38; }
+}
+@media print { .nexus-nav, .nexus-site-search { display: none; } }
+
+/* The public dashboard has its own sticky header, charts and color variables. */
+.nexus-layout { max-width: 1280px; margin: auto; }
+.nexus-layout main { min-width: 0; }
+.nexus-profile { padding: 18px; color: var(--fg); font: 13px/1.5 system-ui, sans-serif; }
+.nexus-profile a { color: inherit; }
+.nexus-profile .author__avatar img {
+  box-sizing: border-box; display: block; width: 110px; height: 110px;
+  border: 1px solid var(--border); padding: 5px; border-radius: 50%;
+}
+.nexus-profile .author__name { font-size: 16px; margin: 10px 0 0; }
+.nexus-profile .author__bio p { margin: 8px 0 16px; }
+.nexus-profile .author__urls { list-style: none; padding: 0; margin: 0; }
+.nexus-profile .author__urls a { display: flex; align-items: center; gap: 6px; padding: 5px 0; }
+.nexus-profile .author__urls i { width: 1.15em; text-align: center; }
+.nexus-profile .fa-instagram { color: #c13584; }
+.nexus-profile .fa-linkedin { color: #0a66c2; }
+.nexus-profile button { display: none; }
+.nexus-layout .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.nexus-layout .card { overflow-wrap: anywhere; }
+.nexus-table { overflow-x: auto; }
+@media screen and (min-width: 64em) {
+  .nexus-layout:has(.nexus-profile:not([hidden])) {
+    display: grid; grid-template-columns: var(--profile-width, 200px) minmax(0, 1fr);
+  }
+  .nexus-layout main { margin: 0; }
+  .nexus-profile {
+    position: sticky; align-self: start;
+    box-sizing: border-box; max-height: calc(100vh - var(--mast-height)); overflow-y: auto;
+  }
+}
+@media screen and (min-width: 80em) {
+  .nexus-layout { --profile-width: 294px; }
+}
+@media screen and (max-width: 63.999em) {
+  .nexus-profile { padding: 12px 18px; border-bottom: 1px solid var(--border); }
+  .nexus-profile .h-card { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; }
+  .nexus-profile .author__avatar img { width: 54px; height: 54px; padding: 3px; }
+  .nexus-profile .author__name, .nexus-profile .author__bio p { margin: 0; }
+  .nexus-profile .author__urls-wrapper { display: contents; }
+  .nexus-profile button {
+    display: block; padding: 8px 12px; border: 1px solid var(--border);
+    border-radius: 6px; font: inherit; font-weight: 600; color: inherit; background: var(--card);
+  }
+  .nexus-profile .author__urls { grid-column: 1 / -1; }
+  .nexus-profile button[aria-expanded="false"] + .author__urls { display: none; }
+  .nexus-profile .author__urls a { padding-block: 9px; }
+}
+@media (max-width: 600px) {
+  .nexus-layout header.sticky { padding: 10px 12px 4px; }
+  .nexus-layout .kpis { gap: 5px; }
+  .nexus-layout .card { padding: 6px; }
+  .nexus-layout .card .v { font-size: 14px; }
+  .nexus-layout .card .d { font-size: 12px; line-height: 1.35; }
+  .nexus-layout .cr2 { grid-template-columns: minmax(0, 1fr); }
+}
+@media screen and (max-height: 550px) {
+  :root { --mast-height: 48px; }
+  .nexus-layout header.sticky { max-height: 34vh; overflow-y: auto; }
+}
+@media (prefers-color-scheme: dark) {
+  .nexus-profile .fa-instagram { color: #f783ac; }
+  .nexus-profile .fa-linkedin { color: #66b6ec; }
+  .nexus-profile .fa-envelope-square { color: #ffd43b; }
+  .nexus-profile .fa-map-marker-alt { color: #69db7c; }
+}
+@media print { .nexus-profile { display: none; } .nexus-table { overflow: visible; } }

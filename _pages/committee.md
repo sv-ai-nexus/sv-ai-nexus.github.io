@@ -7,7 +7,6 @@ toc: true
 toc_label: "&nbsp;Table of Contents"
 toc_icon: "fa-solid fa-list"
 toc_sticky: true
-author_profile: false
 ---
 
 <style>
@@ -293,7 +292,7 @@ author_profile: false
 <span class="cm-eng"><a target="_blank" href="https://www.linkedin.com/in/hagoon-jang-79766a54/">Hagoon Jang</a></span>
 </div>
 <div class="cm-card">
-<span class="cm-role" id="hospitality-and-catering-director">Community Engagement Chair</span>
+<span class="cm-role" id="program-community-engagement-chair">Community Engagement Chair</span>
 <span class="cm-av" aria-hidden="true">정</span>
 <span class="cm-kor">정미숙</span>
 <span class="cm-eng"><a target="_blank" href="https://www.linkedin.com/in/misook-chung/">MiSook Chung</a></span>
