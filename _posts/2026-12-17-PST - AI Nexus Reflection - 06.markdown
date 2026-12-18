@@ -1,8 +1,8 @@
 ---
 date: Thu Dec 17 18:26:50 PST 2026
-last_modified_at: Fri Dec 18 00:59:08 PST 2026
+last_modified_at: Fri Dec 18 01:27:29 PST 2026
 layout: single
-title: "[Reflection on AI Nexus’s 6th Chapter] A Toast to 2026"
+title: "[Reflection on AI Nexus's 6th Chapter] A Toast to 2026 (16-Dec-2026)"
 permalink: /event-reflections/06
 description: "AI is shaped by policy and capital as much as by code. Former South Korean Minister of Science and ICT and SNU Professor Jong-Ho Lee joined Yumi Park at AI Nexus’s 2026 year-end celebration."
 excerpt: "AI is shaped by policy and capital as much as by code. A night with SNU Professor and former Minister of Science and ICT Jong-Ho Lee and KIC San Francisco President Yumi Park, a change of dinner plans and more questions than we had time for."
