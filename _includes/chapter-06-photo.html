@@ -1,0 +1,4 @@
+<figure class="toast-photo img-container">
+  <img src="https://sungheeyun-photos-02.github.io/resource/ai%20nexus/events/2026%2012%20-%206th/{{ include.id }}.jpg" alt="{{ include.alt | escape }}" width="{{ include.w | default: 1600 }}" height="{{ include.h | default: 747 }}" decoding="async" referrerpolicy="origin" style="width:100%;height:auto;max-height:none;border-radius:12px">
+  {%- if include.caption %}<figcaption>{{ include.caption | escape }}</figcaption>{% endif %}
+</figure>
