@@ -1,8 +1,8 @@
 main:
-  - title: "Fundraising Dinner"
-    url: /fundraising-dinner/
   - title: "Dashboard"
     url: /dashboard/
+  - title: "Fundraising Dinner"
+    url: /fundraising-dinner/
 #  - title: "SNU Eng Ent Program"
 #    url: /snu-eng-ent-program
 # AI Insight Hub tab hidden (Sunghee, 10-Dec-2026); the page stays, to be reconnected later
