@@ -1,6 +1,6 @@
 ---
 date: Thu Dec 17 18:26:50 PST 2026
-last_modified_at: Fri Dec 18 01:27:29 PST 2026
+last_modified_at: Sun Dec 20 13:40:39 PST 2026
 layout: single
 title: "[Reflection on AI Nexus's 6th Chapter] A Toast to 2026 (16-Dec-2026)"
 permalink: /event-reflections/06
