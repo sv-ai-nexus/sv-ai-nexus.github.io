@@ -1,6 +1,6 @@
 ---
 date: Thu Jul  2 21:00:00 PDT 2026
-last_modified_at: Sun Dec 20 15:23:57 PST 2026
+last_modified_at: Sun Dec 20 18:18:41 PST 2026
 layout: single
 title: "[Reflection on AI Nexus's 1st Chapter] The Silicon Stethoscope - Korea's Clinical Reality Meets Silicon Valley's AI Vision (25-Jun-2026)"
 permalink: /event-reflections/01
@@ -83,6 +83,19 @@ author_profile: true
 
 .ss-js .page__content .ss-reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
 .ss-js .page__content .ss-reveal.ss-in{opacity:1;transform:none}
+@media (prefers-color-scheme:dark){
+  .page__content .ss-kpi,.page__content .ss-card,.page__content .ss-chart,.page__content .ss-pc{background:#1c2230;border-color:#2e3648;color:#e6e9f0;box-shadow:none}
+  .page__content .ss-kpi b,.page__content .ss-card .ss-num{color:#8fb0ff}
+  .page__content .ss-kpi.ss-teal b,.page__content .ss-card.ss-teal .ss-num{color:#5eead4}
+  .page__content .ss-card .ss-h,.page__content .ss-chart .ss-ct,.page__content .ss-pc .ss-n{color:#f1f3f8}
+  .page__content .ss-card p,.page__content .ss-kpi span,.page__content .ss-chart .ss-cs,.page__content .ss-pc .ss-a,.page__content .ss-photo figcaption{color:#b7bfcf}
+  .page__content .ss-pc .ss-role,.page__content .ss-who{color:#5eead4}
+  .page__content .ss-quote{background:#10302d;color:#e6e9f0}
+  .page__content .ss-chart svg text[fill="#0E1E58"]{fill:#dbe4ff}
+  .page__content .ss-chart svg text[fill="#595959"]{fill:#b7bfcf}
+  .page__content .ss-chart svg text[fill="#0F766E"]{fill:#5eead4}
+  .page__content .ss-chart svg line{stroke:#2e3648}
+}
 @media (max-width:48em){
   .page__content .ss-hero-grid{grid-template-columns:1fr}
   .page__content .ss-steth{max-width:170px}
