@@ -1,6 +1,6 @@
 ---
 date: Thu Jul  2 21:00:00 PDT 2026
-last_modified_at: Sun Dec 20 18:18:41 PST 2026
+last_modified_at: Wed Dec 23 01:16:50 PST 2026
 layout: single
 title: "[Reflection on AI Nexus's 1st Chapter] The Silicon Stethoscope - Korea's Clinical Reality Meets Silicon Valley's AI Vision (25-Jun-2026)"
 permalink: /event-reflections/01
@@ -418,12 +418,11 @@ Not a static model, but a system that keeps being recalibrated together with cli
 <div class="ss-kpi ss-teal"><b>~$3B</b><span>Isomorphic's deals with Lilly and Novartis, Feb 2026</span></div>
 </div>
 
-**Gordon Park** argued that many drugs fail because they are tested on the wrong patients.
-Brain diseases often involve mixed pathologies, and Alzheimer's disease has revealed many subtypes
-over more than 120 years of research.
-Yet for a long time, trials targeted a single pathology.
-Today's computing power, genome sequencing and single-cell methods such as scRNA-seq
-make it possible to tell those subtypes apart, which Gordon expects to raise success rates sharply.
+**Gordon G. Park** emphasized that many promising drugs may fail in clinical trials simply because they are tested in the wrong patients. Over the past 120 years of Alzheimer’s research, we have learned that patients with the same clinical diagnosis often have different and overlapping pathologies. However, most drug development efforts have focused on targeting a single pathology without fully understanding these individual differences.
+
+With advances in computing power, whole-genome sequencing and single-cell RNA sequencing (scRNA-seq), we now have an opportunity to identify disease subtypes at the molecular and cellular levels, potentially enabling far more precise diagnoses than conventional approaches relying on a single biomarker.
+
+Gordon believes that precisely stratifying patients according to the underlying disease mechanisms targeted by each drug could significantly improve the effectiveness and success rates of drug development. He expects PathoBrainSeq’s patent-pending technology to accelerate this shift toward precision diagnosis and personalized drug development for neurodegenerative diseases.
 
 **Jongmin Sung** located the bottleneck after discovery, in validation.
 AI is strong at predicting structures and exploring chemical space,
