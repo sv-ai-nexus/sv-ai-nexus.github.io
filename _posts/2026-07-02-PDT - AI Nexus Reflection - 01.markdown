@@ -1,6 +1,6 @@
 ---
 date: Thu Jul  2 21:00:00 PDT 2026
-last_modified_at: Wed Dec 23 01:16:50 PST 2026
+last_modified_at: Sun Dec 27 15:43:24 PST 2026
 layout: single
 title: "[Reflection on AI Nexus's 1st Chapter] The Silicon Stethoscope - Korea's Clinical Reality Meets Silicon Valley's AI Vision (25-Jun-2026)"
 permalink: /event-reflections/01
@@ -378,7 +378,7 @@ Building them will take founders who can move between science, engineering and b
 <img src="https://sungheeyun-photos-02.github.io/resource/nexus-pai.github.io/events/18/natalie-01.png" alt="Natalie Huh">
 <div class="ss-role">Panelist</div>
 <div class="ss-n"><a href="https://www.linkedin.com/in/natalie-huh-03b2221b7/">Natalie Huh</a></div>
-<div class="ss-a">COO @ Ridgepoint Global Partners</div>
+<div class="ss-a">Partner @ Perspectives Law Group</div>
 </div>
 </div>
 
@@ -439,7 +439,7 @@ Markets price in future success and the value of a platform that can produce man
 but because biotech success rates are low, expectations can run ahead of results.
 **IP sits at the center of that value.**
 Strong patents protect future cash flow, while litigation can shake the very right to use a core technology.
-Natalie noted that lawsuits often arrive just before an IPO or acquisition, when a technology's value peaks,
+Natalie noted that IP disputes can arise at critical inflection points, such as an IPO or acquisition, potentially disrupting transactions and undermining enterprise value,
 and urged companies to review their patent portfolio, inventorship and licenses from the earliest stage.
 
 <figure class="ss-photo ss-reveal">
@@ -461,7 +461,7 @@ in which patients claim an insurer's algorithm cut short the care their doctors 
 </div>
 
 The same question is arising in finance and in self-driving cars.
-There is no clear answer yet, but the rulings to come will shape the risk and the value of AI companies.
+The legal framework for allocating liability among these parties continues to evolve, and future judicial decisions and regulatory developments will shape the risk and value of AI companies.
 
 **Gordon Park** answered the data question as a founder and a scientist.
 In Gordon's view, trying to own patient data exclusively would stop it from being used for generations.
