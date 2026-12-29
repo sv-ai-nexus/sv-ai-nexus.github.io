@@ -1,6 +1,6 @@
 ---
 date: Wed Dec  2 18:09:43 PST 2026
-last_modified_at: Wed Dec  2 19:10:00 PST 2026
+last_modified_at: Mon Dec 28 16:40:36 PST 2026
 layout: single
 title: "[Reflection on AI Nexus's 5th Chapter] Who Signs Off? - The Builder, the Deal Room, and the Bench on One Stage (18-Nov-2026)"
 permalink: /event-reflections/05
@@ -602,7 +602,7 @@ with keynotes by Jongho Lee, former Minister of Science and ICT of the Republic 
 and Yumi Park, Head of Americas at Korea Investment Corporation.
 
 In 2027, AI Nexus moves to a themed program of eleven Chapters,
-starting with **[The Agentic Enterprise](/#future-of-work-2027)** on 17-Feb-2027 (tentative),
+starting with **[Through the Investor's Lens](/#future-of-work-2027)** on 17-Feb-2027 (tentative),
 and (virtually) every one of them will be broadcast live,
 so that wherever you are, you can learn and connect with us.
 The strong interest in law and regulation that this Chapter revealed will shape that program,

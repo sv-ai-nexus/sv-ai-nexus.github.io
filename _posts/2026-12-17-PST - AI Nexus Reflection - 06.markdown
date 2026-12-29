@@ -1,6 +1,6 @@
 ---
 date: Thu Dec 17 18:26:50 PST 2026
-last_modified_at: Sun Dec 20 13:40:39 PST 2026
+last_modified_at: Mon Dec 28 16:40:36 PST 2026
 layout: single
 title: "[Reflection on AI Nexus's 6th Chapter] A Toast to 2026 (16-Dec-2026)"
 permalink: /event-reflections/06
@@ -195,7 +195,7 @@ Happy holidays, everyone. Let’s meet more often, learn from one another, and h
 
 <div class="toast-end">
 <p class="toast-kicker">Coming up &nbsp;·&nbsp; Chapter 7</p>
-<p><strong>The Agentic Enterprise</strong><br>When AI agents join the team, what happens to managers, jobs, and the org chart?</p>
+<p><strong>Through the Investor’s Lens</strong><br>What top VCs see in AI agents, AI startups, and the next big bets.</p>
 <p>We’re planning for Wednesday, February 17, 2027. The date is tentative.</p>
 <a href="/#upcoming-events">Explore the 2027 calendar &rarr;</a>
 <a href="/membership">Membership</a>
