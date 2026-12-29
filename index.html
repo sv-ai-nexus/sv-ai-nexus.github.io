@@ -1,8 +1,14 @@
 ---
-last_modified_at: Mon Dec 28 14:27:04 PST 2026
+last_modified_at: Mon Dec 28 16:06:14 PST 2026
 layout: single
 author_profile: true
 title: "Silicon Valley AI Nexus"
+description: "Coming up next: After CES 2027, the Silicon Valley Physical AI Summit (Sat, January 9), and the ABDD Summit at Stanford 2027 (Sun, January 10)."
+header:
+  og_image: /assets/images/home-next-events-2027-01.png
+  og_image_alt: "Silicon Valley AI Nexus, coming up next: After CES 2027 on Saturday, January 9, 2027 and the ABDD Summit at Stanford 2027 on Sunday, January 10, 2027."
+  og_image_width: 1200
+  og_image_height: 630
 toc: true
 toc_label: "ToC"
 toc_icon: "cog"
@@ -99,7 +105,126 @@ a.hp-card:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(14,30,88,.
 .page__content .hp-ct-mail span{font-size:1.2em}
 .page__content .hp-contact .hp-b{background:transparent;border-color:rgba(255,255,255,.7);color:#fff !important}
 .page__content .hp-contact .hp-b:hover{background:#fff;color:#1F2933 !important}
+/* Next events: two countdown cards at the top (hp-duo) */
+.page__content .hp-duo{container-type:inline-size;margin:.4em 0 1.6em}
+.page__content .hp-duo[hidden],.page__content .hp-duo .hp-ev[hidden]{display:none !important}
+.page__content .hp-duo .hp-duo-lead{margin:0 0 .6em;font-size:.78em;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#1D3799}
+.page__content .hp-duo .hp-duo-grid{display:grid;grid-template-columns:1fr;gap:1em}
+@container (min-width:600px){.page__content .hp-duo .hp-duo-grid{grid-template-columns:1fr 1fr}}
+.page__content .hp-duo .hp-ev{position:relative;overflow:hidden;display:flex;flex-direction:column;border-radius:18px;padding:1.3em 1.3em 1.2em;color:#DCE8FF;
+  box-shadow:0 10px 28px rgba(8,16,48,.28)}
+.page__content .hp-duo .hp-ev-spaa{background:radial-gradient(120% 90% at 100% 0,#2A6BFF 0,rgba(42,107,255,0) 55%),linear-gradient(140deg,#070B24 0,#10205E 60%,#0B3B6E 100%)}
+.page__content .hp-duo .hp-ev-abdd{background:radial-gradient(120% 90% at 100% 0,#18B892 0,rgba(24,184,146,0) 55%),linear-gradient(140deg,#04201D 0,#0B4A44 60%,#12406B 100%)}
+.page__content .hp-duo .hp-ev-top{display:flex;align-items:flex-start;justify-content:space-between;gap:.8em;margin:0 0 .5em}
+.page__content .hp-duo .hp-ev-art{flex:0 0 112px;width:112px;margin:-.2em -.2em 0 0}
+.page__content .hp-duo .hp-ev-art svg{display:block;width:100%;height:auto}
+.page__content .hp-duo .hp-cd:not([hidden]){flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.2em;width:6.4em;height:6.4em;
+  border-radius:50%;border:2px solid rgba(255,255,255,.55);background:rgba(0,0,0,.28);text-align:center}
+.page__content .hp-duo .hp-cd strong{font-size:2.5em;line-height:.95;font-weight:800;color:#FFD15C;font-variant-numeric:tabular-nums}
+.page__content .hp-duo .hp-ev-abdd .hp-cd strong{color:#7CF5C8}
+.page__content .hp-duo .hp-cd span{font-size:.6em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff}
+.page__content .hp-duo .hp-cd.is-today strong{font-size:1.45em}
+.page__content .hp-duo .hp-cd span:empty{display:none}
+.page__content .hp-duo .hp-kicker{margin:0 0 .45em;font-size:.68em;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#FFD15C}
+.page__content .hp-duo .hp-ev-abdd .hp-kicker{color:#7CF5C8}
+.page__content .hp-duo .hp-title{margin:0 0 .2em;font-size:1.35em;line-height:1.12;font-weight:800;color:#fff}
+.page__content .hp-duo .hp-sub{margin:0 0 .8em;font-size:.92em;color:#DCE8FF}
+.page__content .hp-duo .hp-chips{display:flex;flex-wrap:wrap;gap:.35em;margin:0 0 .8em;padding:0;list-style:none}
+.page__content .hp-duo .hp-chips li{margin:0;font-size:.76em;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(0,0,0,.26)}
+.page__content .hp-duo .hp-chips li>span,.page__content .hp-duo .hp-chips li>a{display:block;padding:.28em .7em;color:#DCE8FF !important;text-decoration:none !important}
+.page__content .hp-duo .hp-chips li.hp-link:hover{border-color:#fff;background:rgba(255,255,255,.16)}
+.page__content .hp-duo .hp-keys{margin:0 0 1em;font-size:.82em;color:#DCE8FF}
+.page__content .hp-duo .hp-keys strong{color:#fff}
+.page__content .hp-duo .hp-ev-btns{display:flex;flex-wrap:wrap;gap:.5em;margin-top:auto}
+.page__content .hp-duo .hp-cta{display:inline-block;padding:.55em 1.1em;border-radius:999px;font-size:.86em;font-weight:700;text-decoration:none !important;
+  background:#FFD15C;color:#101A3F !important;border:2px solid #FFD15C;transition:transform .15s}
+.page__content .hp-duo .hp-ev-abdd .hp-cta{background:#7CF5C8;border-color:#7CF5C8;color:#06302B !important}
+.page__content .hp-duo .hp-cta:hover{transform:translateY(-2px)}
+.page__content .hp-duo .hp-cta.hp-ghost{background:transparent !important;color:#fff !important;border-color:rgba(255,255,255,.7)}
+.page__content .hp-duo .hp-spin{transform-box:fill-box;transform-origin:center;animation:hp-duo-spin 9s linear infinite}
+.page__content .hp-duo .hp-blink{transform-box:fill-box;transform-origin:center;animation:hp-duo-blink 4s ease-in-out infinite}
+.page__content .hp-duo .hp-wave{transform-box:fill-box;transform-origin:20% 90%;animation:hp-duo-wave 2.6s ease-in-out infinite}
+.page__content .hp-duo .hp-pulse{transform-box:fill-box;transform-origin:center;animation:hp-duo-pulse 2.4s ease-in-out infinite}
+.page__content .hp-duo .hp-pulse.hp-d2{animation-delay:.8s}
+.page__content .hp-duo .hp-pulse.hp-d3{animation-delay:1.6s}
+@keyframes hp-duo-spin{to{transform:rotate(360deg)}}
+@keyframes hp-duo-blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+@keyframes hp-duo-wave{0%,100%{transform:rotate(0)}50%{transform:rotate(-16deg)}}
+@keyframes hp-duo-pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.35);opacity:.7}}
+@media (prefers-reduced-motion:reduce){.page__content .hp-duo *{animation:none !important}}
+@container (max-width:420px){.page__content .hp-duo .hp-ev-art{display:none}}
+@media (prefers-color-scheme:dark){.page__content .hp-duo .hp-duo-lead{color:#9DB8FF}}
 </style>
+
+<div class="hp-duo" data-event-group>
+<p class="hp-duo-lead">Coming up next</p>
+<div class="hp-duo-grid">
+
+<div class="hp-ev hp-ev-spaa" data-event-until="2027-01-09">
+<div class="hp-ev-top">
+<div class="hp-cd" data-event-countdown="2027-01-09" hidden role="status" aria-atomic="true"><strong></strong><span></span></div>
+<div class="hp-ev-art" aria-hidden="true">
+<svg viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg">
+<g class="hp-spin"><path d="M96 14l3 1 2-3 4 2-1 4 2 2 4-1 2 4-3 2v3l3 2-2 4-4-1-2 2 1 4-4 2-2-3h-3l-2 3-4-2 1-4-2-2-4 1-2-4 3-2v-3l-3-2 2-4 4 1 2-2-1-4 4-2 2 3z" fill="#FFD15C" opacity=".9"/><circle cx="97.5" cy="27" r="5" fill="#10205E"/></g>
+<line x1="52" y1="14" x2="52" y2="24" stroke="#9EC1FF" stroke-width="3" stroke-linecap="round"/><circle class="hp-pulse" cx="52" cy="11" r="4" fill="#FF7A59"/>
+<rect x="28" y="24" width="48" height="36" rx="10" fill="#EAF1FF"/>
+<rect x="34" y="31" width="36" height="16" rx="8" fill="#10205E"/>
+<g class="hp-blink"><circle cx="44" cy="39" r="4" fill="#5CE1FF"/><circle cx="60" cy="39" r="4" fill="#5CE1FF"/></g>
+<path d="M44 52h16" stroke="#10205E" stroke-width="3" stroke-linecap="round"/>
+<rect x="20" y="34" width="8" height="14" rx="3" fill="#9EC1FF"/><rect x="76" y="34" width="8" height="14" rx="3" fill="#9EC1FF"/>
+<rect x="34" y="64" width="36" height="28" rx="8" fill="#EAF1FF"/><circle cx="52" cy="78" r="6" fill="#2A6BFF"/>
+<path d="M34 72c-10 0-14 6-14 14" stroke="#EAF1FF" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g class="hp-wave"><path d="M70 72c12 0 16-8 18-20" stroke="#EAF1FF" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="88" cy="50" r="6" fill="#FFD15C"/></g>
+</svg>
+</div>
+</div>
+<p class="hp-kicker">Strategic Partner &middot; Silicon Valley Physical AI Alliance</p>
+<p class="hp-title">After CES 2027</p>
+<p class="hp-sub">Physical AI. Human Connections. &mdash; Silicon Valley Physical AI Summit</p>
+<ul class="hp-chips">
+<li><span>🗓️ <time datetime="2027-01-09">Sat 09-Jan-2027</time> &middot; 12pm&ndash;5pm</span></li>
+<li class="hp-link"><a href="https://maps.app.goo.gl/jmvDoTJcfvjc5t7x6">📍 Computer History Museum, Mountain View</a></li>
+<li><span>🎟️ $20, lunch included</span></li>
+</ul>
+<p class="hp-keys">Keynotes: <strong>Inhi Cho Suh</strong> (CEO, Niantic Spatial) and <strong>Terence Bennett</strong> (Bay Area Robotics Association)</p>
+<div class="hp-ev-btns">
+<a class="hp-cta" href="https://luma.com/73gpgonk">RSVP on Luma</a>
+<a class="hp-cta hp-ghost" href="#physical-ai-alliance-2027">See the details</a>
+</div>
+</div>
+
+<div class="hp-ev hp-ev-abdd" data-event-until="2027-01-10">
+<div class="hp-ev-top">
+<div class="hp-cd" data-event-countdown="2027-01-10" hidden role="status" aria-atomic="true"><strong></strong><span></span></div>
+<div class="hp-ev-art" aria-hidden="true">
+<svg viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg">
+<path d="M30 6c0 22 34 22 34 44S30 72 30 94" stroke="#7CF5C8" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M64 6c0 22-34 22-34 44s34 22 34 44" stroke="#5CC8FF" stroke-width="5" fill="none" stroke-linecap="round"/>
+<g stroke="#EAFBF5" stroke-width="3" stroke-linecap="round"><path d="M33 14h28"/><path d="M40 24h14"/><path d="M40 76h14"/><path d="M33 86h28"/><path d="M36 42h22"/><path d="M36 58h22"/></g>
+<g stroke="#EAFBF5" stroke-width="2.5"><path d="M84 30l16 10"/><path d="M100 40l-6 20"/><path d="M94 60l-18-4"/><path d="M76 56l8-26"/></g>
+<circle class="hp-pulse" cx="84" cy="30" r="7" fill="#FFD15C"/><circle class="hp-pulse hp-d2" cx="100" cy="40" r="6" fill="#FF7A9C"/>
+<circle class="hp-pulse hp-d3" cx="94" cy="60" r="7" fill="#7CF5C8"/><circle class="hp-pulse hp-d2" cx="76" cy="56" r="5" fill="#5CC8FF"/>
+</svg>
+</div>
+</div>
+<p class="hp-kicker">Ecosystem Partner &middot; JPM Healthcare Conference Week</p>
+<p class="hp-title">ABDD Summit at Stanford 2027</p>
+<p class="hp-sub">AI Biohealthcare &amp; Drug Discovery</p>
+<ul class="hp-chips">
+<li><span>🗓️ <time datetime="2027-01-10">Sun 10-Jan-2027</time> &middot; 9am&ndash;8pm</span></li>
+<li><span>📍 ChEM-H &amp; Neurosciences Building, Stanford University</span></li>
+<li><span>🎟️ Free &middot; hybrid (on site and online)</span></li>
+</ul>
+<p class="hp-keys"><strong>5-minute research and startup spotlights</strong>, plus networking over lunch and dinner</p>
+<div class="hp-ev-btns">
+<a class="hp-cta" href="https://abdd-stanford.netlify.app">Summit Page &amp; Registration</a>
+<a class="hp-cta hp-ghost" href="#abdd-stanford-summit-2027">See the details</a>
+</div>
+</div>
+
+</div>
+</div>
+<script defer src="{{ '/assets/js/event-countdown.js' | relative_url }}"></script>
 
 <h1 id="donate">
 🎉 AI Nexus Now Accepts Donations!
