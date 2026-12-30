@@ -1,5 +1,5 @@
 ---
-last_modified_at: Wed Dec 30 00:39:00 PST 2026
+last_modified_at: Wed Dec 30 01:02:09 PST 2026
 layout: single
 author_profile: true
 title: "Silicon Valley AI Nexus"
@@ -298,18 +298,33 @@ Thank you for being part of it!
   const film = document.getElementById('logo-film');
   const button = document.getElementById('logo-sound');
   if (!button) return;
-  // Keep the film inline and leave discovery to the visitor on shared play links.
+  // Shared play links also show playback errors.
   const background = new URLSearchParams(location.search).get('play') === '1';
   let finished = false;
   function update(){
     button.textContent = finished || film.ended ? '▶ Replay logo with sound' :
       film.paused ? '▶ Play logo with sound' : 'Ⅱ Pause logo';
   }
-  function play(){
+  function cancelRetry(){
+    document.removeEventListener('click', firstClick, true);
+  }
+  function firstClick(event){
+    if (!event.isTrusted) return;
+    cancelRetry();
+    // Let the dedicated controls handle their own clicks.
+    const path = event.composedPath();
+    if (path.includes(button) || path.includes(film)) return;
+    if (film.paused && !finished) play();
+  }
+  function play(autoplay = false){
     film.muted = false;
     film.play().catch(function(error){
       update();
-      if (!background || !film.paused) return;
+      if (!film.paused) return;
+      if (autoplay && error.name === 'NotAllowedError') {
+        document.addEventListener('click', firstClick, true);
+      }
+      if (!background) return;
       if (error.name === 'NotAllowedError') {
         button.textContent = '▶ Play sound · Autoplay blocked';
       } else if (error.name !== 'AbortError') {
@@ -317,7 +332,7 @@ Thank you for being part of it!
       }
     });
   }
-  film.addEventListener('play',function(){ finished = false; update(); });
+  film.addEventListener('play',function(){ cancelRetry(); finished = false; update(); });
   film.addEventListener('pause',update);
   film.addEventListener('ended',function(){
     // The last frame is blank. Restore the logo poster and native replay controls.
@@ -327,11 +342,10 @@ Thank you for being part of it!
   });
   button.addEventListener('click',function(){
     if (!film.paused) { film.pause(); return; }
-    if (!background) film.scrollIntoView({block:'center',behavior:'instant'});
     play();
   });
   button.hidden = false;
-  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) play();
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) play(true);
 })();
 </script>
 
