@@ -1,5 +1,5 @@
 ---
-last_modified_at: Tue Dec 29 23:58:58 PST 2026
+last_modified_at: Wed Dec 30 00:39:00 PST 2026
 layout: single
 author_profile: true
 title: "Silicon Valley AI Nexus"
@@ -298,18 +298,36 @@ Thank you for being part of it!
   const film = document.getElementById('logo-film');
   const button = document.getElementById('logo-sound');
   if (!button) return;
+  // Keep the film inline and leave discovery to the visitor on shared play links.
+  const background = new URLSearchParams(location.search).get('play') === '1';
+  let finished = false;
   function update(){
-    button.textContent = film.ended ? '▶ Replay logo with sound' :
+    button.textContent = finished || film.ended ? '▶ Replay logo with sound' :
       film.paused ? '▶ Play logo with sound' : 'Ⅱ Pause logo';
   }
   function play(){
     film.muted = false;
-    film.play().catch(update);
+    film.play().catch(function(error){
+      update();
+      if (!background || !film.paused) return;
+      if (error.name === 'NotAllowedError') {
+        button.textContent = '▶ Play sound · Autoplay blocked';
+      } else if (error.name !== 'AbortError') {
+        button.textContent = '▶ Retry sound · Playback failed';
+      }
+    });
   }
-  ['play','pause','ended'].forEach(event => film.addEventListener(event,update));
+  film.addEventListener('play',function(){ finished = false; update(); });
+  film.addEventListener('pause',update);
+  film.addEventListener('ended',function(){
+    // The last frame is blank. Restore the logo poster and native replay controls.
+    finished = true;
+    film.load();
+    update();
+  });
   button.addEventListener('click',function(){
     if (!film.paused) { film.pause(); return; }
-    film.scrollIntoView({block:'center',behavior:'instant'});
+    if (!background) film.scrollIntoView({block:'center',behavior:'instant'});
     play();
   });
   button.hidden = false;
