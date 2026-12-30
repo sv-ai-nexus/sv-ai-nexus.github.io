@@ -1,6 +1,6 @@
 ---
 date: Sat Dec  5 22:34:51 PST 2026
-last_modified_at: Tue Dec 29 18:32:35 PST 2026
+last_modified_at: Tue Dec 29 23:25:17 PST 2026
 layout: single
 title: "[AI Nexus's 6th Chapter] AI Nexus x KOTRA SV 2026 Year End Celebration - Two Keynotes and a Toast to 2026 (16-Dec-2026)"
 permalink: /event-announcements/06
@@ -264,14 +264,14 @@ to share this celebration!
 <div class="ye-give-grid">
 <div class="ye-give-panel">
 <p class="ye-k">Raised vs. paid out</p>
-<svg viewBox="0 0 220 132" role="img" aria-label="Bar chart: $1,600 raised from donations so far ($1,300 from members, $300 from partners); $0.00 paid to volunteers and board members">
+<svg viewBox="0 0 220 132" role="img" aria-label="Bar chart: $2,100 raised from donations so far ($1,800 from members, $300 from partners); $0.00 paid to volunteers and board members">
   <line x1="20" y1="96" x2="200" y2="96" stroke="#d9cfb8" stroke-width="2"/>
   <rect x="35" y="26" width="50" height="20" rx="6" fill="#F5C451"/>
-  <rect x="35" y="39.1" width="50" height="56.9" rx="6" fill="#2FA36B"/>
-  <rect x="35" y="39.1" width="50" height="8" fill="#2FA36B"/>
-  <text x="60" y="36.5" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="8.5" fill="#3a2a10">$300</text>
-  <text x="60" y="71" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="10" fill="#ffffff">$1,300</text>
-  <text x="60" y="20" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" fill="#0E1E58">$1,600</text>
+  <rect x="35" y="36" width="50" height="60" rx="6" fill="#2FA36B"/>
+  <rect x="35" y="36" width="50" height="8" fill="#2FA36B"/>
+  <text x="60" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="8.5" fill="#3a2a10">$300</text>
+  <text x="60" y="71" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="10" fill="#ffffff">$1,800</text>
+  <text x="60" y="20" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" fill="#0E1E58">$2,100</text>
   <rect x="135" y="94" width="50" height="2" rx="1" fill="#E0464E"/>
   <text x="160" y="86" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" fill="#E0464E">$0.00</text>
   <text x="60" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#595959">donations so far</text>
@@ -280,15 +280,15 @@ to share this celebration!
 </svg>
 </div>
 <div class="ye-give-panel">
-<p class="ye-k">Our first three donors</p>
-<svg viewBox="0 0 220 120" role="img" aria-label="Donut chart: three gifts, $1,600 in all: $1,300 from members and $300 from partners">
+<p class="ye-k">Gifts by donor type</p>
+<svg viewBox="0 0 220 120" role="img" aria-label="Donut chart: four gifts, $2,100 in all: $1,800 from members and $300 from partners">
   <g transform="translate(60,60)">
-    <circle r="38" fill="none" stroke="#2FA36B" stroke-width="18" stroke-dasharray="194.0 238.8" transform="rotate(-90)"/>
-    <circle r="38" fill="none" stroke="#F5C451" stroke-width="18" stroke-dasharray="44.8 238.8" stroke-dashoffset="-194.0" transform="rotate(-90)"/>
-    <text y="5" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" fill="#0E1E58">3</text>
+    <circle r="38" fill="none" stroke="#2FA36B" stroke-width="18" stroke-dasharray="204.66 238.8" transform="rotate(-90)"/>
+    <circle r="38" fill="none" stroke="#F5C451" stroke-width="18" stroke-dasharray="34.11 238.8" stroke-dashoffset="-204.66" transform="rotate(-90)"/>
+    <text y="5" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="14" fill="#0E1E58">4</text>
   </g>
   <rect x="118" y="42" width="10" height="10" rx="2" fill="#2FA36B"/>
-  <text x="133" y="51" font-family="Arial, sans-serif" font-size="10.5" fill="#3a2a10">$1,300 &middot; members</text>
+  <text x="133" y="51" font-family="Arial, sans-serif" font-size="10.5" fill="#3a2a10">$1,800 &middot; members</text>
   <rect x="118" y="67" width="10" height="10" rx="2" fill="#F5C451"/>
   <text x="133" y="76" font-family="Arial, sans-serif" font-size="10.5" fill="#3a2a10">$300 &middot; partners</text>
 </svg>

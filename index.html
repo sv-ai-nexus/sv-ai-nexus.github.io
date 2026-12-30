@@ -1,5 +1,5 @@
 ---
-last_modified_at: Tue Dec 29 18:25:05 PST 2026
+last_modified_at: Tue Dec 29 23:25:17 PST 2026
 layout: single
 author_profile: true
 title: "Silicon Valley AI Nexus"
@@ -160,10 +160,27 @@ a.hp-card:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(14,30,88,.
 .page__content .nexus-pair small{display:block;color:#3257a3;font-size:.76em;margin-bottom:5px}
 .page__content .nexus-pair img,.page__content .nexus-pair b{width:72px;height:72px;flex:none;margin:0;border-radius:9px}
 .page__content .nexus-pair b{display:grid;place-items:center;background:#0b205b;color:#dbe9ff;white-space:nowrap;font:700 14px Arial,sans-serif}
+/* Logo variations in News and the standalone introduction film. */
+.nx-identity{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,1.4vw,14px);margin:1.15em auto;max-width:720px}
+.nx-identity>span{display:grid;place-items:center;aspect-ratio:1.55;border-radius:10px;box-shadow:inset 0 0 0 1px #80808040}
+.nx-identity>span:first-child{background:linear-gradient(130deg,#13255e,#061547 52%,#0926a6)}
+.nx-identity>span:nth-child(2){background:#08090b}
+.nx-identity>span:nth-child(3){background:#fff}
+.nx-identity>span img{display:block;width:72%;height:auto;margin:0;border-radius:0;box-shadow:none}
+.nx-identity>span:first-child img{width:34%}
+.nx-intro-bar{display:flex;align-items:center;justify-content:space-between;gap:.5em;flex-wrap:wrap;margin-bottom:.65em}
+.page__content .hp-duo .nx-intro-bar .hp-duo-lead{margin:0}
+#logo-sound{line-height:1.4;font-family:inherit;font-size:.78em;font-weight:600;background:transparent;color:#1d3799;border:1px solid currentColor;border-radius:2em;padding:.42em .95em;cursor:pointer}
+#logo-sound:hover{background:#779aff22}
+@media(prefers-color-scheme:dark){#logo-sound{color:#c4d6ff}}
+#logo-film{display:block;max-width:720px;margin:1.25em auto;width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;background:#081545}
 </style>
 
 <div class="hp-duo" data-event-group>
+<div class="nx-intro-bar">
 <p class="hp-duo-lead">Coming up next</p>
+<button id="logo-sound" type="button" aria-controls="logo-film" hidden>▶ Play logo with sound</button>
+</div>
 <div class="hp-duo-grid">
 
 <div class="hp-ev hp-ev-spaa" data-event-until="2027-01-09">
@@ -271,6 +288,35 @@ Every dollar goes to what we do together: forums, live broadcasts, student progr
 Thank you for being part of it!
 </p>
 
+<video id="logo-film" controls playsinline preload="metadata" width="1920" height="1080" poster="/assets/images/ai-nexus-identity/poster.jpg" aria-label="Watch the A and N come together in the AI Nexus logo with music (5.5 seconds)">
+    <source src="/assets/images/ai-nexus-identity/logo-landscape.mp4" type="video/mp4">
+    <a href="/assets/images/ai-nexus-identity/logo-landscape.mp4">Watch the AI Nexus logo animation</a>
+  </video>
+
+<script>
+(function(){
+  const film = document.getElementById('logo-film');
+  const button = document.getElementById('logo-sound');
+  if (!button) return;
+  function update(){
+    button.textContent = film.ended ? '▶ Replay logo with sound' :
+      film.paused ? '▶ Play logo with sound' : 'Ⅱ Pause logo';
+  }
+  function play(){
+    film.muted = false;
+    film.play().catch(update);
+  }
+  ['play','pause','ended'].forEach(event => film.addEventListener(event,update));
+  button.addEventListener('click',function(){
+    if (!film.paused) { film.pause(); return; }
+    film.scrollIntoView({block:'center',behavior:'instant'});
+    play();
+  });
+  button.hidden = false;
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) play();
+})();
+</script>
+
 <h1 id="hello-world!">We are Silicon Valley AI Nexus!</h1>
 
 <p>
@@ -325,7 +371,11 @@ Asan Medical Center, and beyond.
 <h1 id="ai-nexus-news">AI Nexus News</h1>
 
 <h2 id="new-logo-2026">AI Nexus Unveils Its New Logo (16-Oct-2026)</h2>
-<p><img src="/assets/images/ai-nexus-new-logo.png" alt="The new AI Nexus logo, a light blue monogram on deep blue" width="144" height="144" style="display:block;margin:1em auto;border-radius:16px"></p>
+<div class="nx-identity">
+  <span><img src="/assets/images/ai-nexus-identity/monogram.svg" alt="Ice-blue A and N monogram on deep blue"></span>
+  <span><img src="/assets/images/ai-nexus-identity/stacked.svg" alt="White monogram above AI Nexus on black"></span>
+  <span><img src="/assets/images/ai-nexus-identity/wordmark.svg" alt="Black AI Nexus wordmark on white"></span>
+</div>
 <p>Can you spot both the A and the N? On October 16, we shared our new logo with AI Nexus members.
 The two letters share a diagonal stroke, a nod to the connections we make between people and technology, and between Korea and Silicon Valley.</p>
 <p>Members even came up with a hand sign for group photos. Look for it at our next Chapter!</p>
