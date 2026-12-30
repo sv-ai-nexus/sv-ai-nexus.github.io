@@ -1,6 +1,6 @@
 ---
 date: Sat Dec  5 22:34:51 PST 2026
-last_modified_at: Wed Dec 16 01:53:52 PST 2026
+last_modified_at: Tue Dec 29 18:32:35 PST 2026
 layout: single
 title: "[AI Nexus's 6th Chapter] AI Nexus x KOTRA SV 2026 Year End Celebration - Two Keynotes and a Toast to 2026 (16-Dec-2026)"
 permalink: /event-announcements/06
@@ -429,7 +429,7 @@ Wherever you are, Seoul, New York, Boston or anywhere else, <a href="https://sta
 </style>
 <div class="yr ye-reveal" id="year-in-review">
 <p class="yr-h">✨ Our 2026, month by month</p>
-<p class="yr-sub">6 Chapters, 4 co-hosted programs, 3 MOUs, a 501(c)(3), and a seat at the SF AI Summit. Click any card for the full story.</p>
+<p class="yr-sub">6 Chapters, 4 co-hosted programs, 3 MOUs, a new logo, 501(c)(3) recognition, and a seat at the SF AI Summit. Click any card for the full story.</p>
 <div class="yr-m">June</div>
 <div class="yr-grid">
 <div class="yr-c">
@@ -472,12 +472,12 @@ Wherever you are, Seoul, New York, Boston or anywhere else, <a href="https://sta
 </div>
 </div>
 <div class="yr-c">
-<a class="yr-a" href="/#nonprofit-registration-2026" aria-label="A registered 501(c)(3) nonprofit"></a>
+<a class="yr-a" href="/#nonprofit-registration-2026" aria-label="Our nonprofit announcement"></a>
 <div class="yr-ph" aria-hidden="true">🏛️</div>
 <div class="yr-b">
 <span class="yr-d">15-Jul<span class="yr-k news">Milestone</span></span>
-<span class="yr-t">A registered 501(c)(3) nonprofit</span>
-<span class="yr-l">From a community forum to an enduring institution</span>
+<span class="yr-t">Our nonprofit announcement</span>
+<span class="yr-l">501(c)(3) recognition followed, effective July 10</span>
 </div>
 </div>
 <div class="yr-c">
@@ -560,6 +560,15 @@ Wherever you are, Seoul, New York, Boston or anywhere else, <a href="https://sta
 <span class="yr-d">7-Oct<span class="yr-k chapter">Chapter</span></span>
 <span class="yr-t">4th Chapter: AI, Power, and Security</span>
 <span class="yr-l">AI security and geopolitics — 121 registrants packed the room</span>
+</div>
+</div>
+<div class="yr-c">
+<a class="yr-a" href="/#new-logo-2026" aria-label="Our new AI Nexus logo"></a>
+<img class="yr-contain" src="/assets/images/ai-nexus-new-logo.png" alt="Blue AI Nexus logo" loading="lazy">
+<div class="yr-b">
+<span class="yr-d">16-Oct<span class="yr-k news">Milestone</span></span>
+<span class="yr-t">Our new AI Nexus logo</span>
+<span class="yr-l">The A and N share a stroke, just as our communities share ideas</span>
 </div>
 </div>
 </div>
