@@ -1,5 +1,5 @@
 ---
-last_modified_at: Wed Dec 30 01:02:09 PST 2026
+last_modified_at: Wed Dec 30 01:33:37 PST 2026
 layout: single
 author_profile: true
 title: "Silicon Valley AI Nexus"
@@ -305,8 +305,39 @@ Thank you for being part of it!
     button.textContent = finished || film.ended ? '▶ Replay logo with sound' :
       film.paused ? '▶ Play logo with sound' : 'Ⅱ Pause logo';
   }
+  let lastY = 0;
+  let touching = false;
+  const scrollInputs = ['scroll', 'keydown', 'touchstart', 'touchend', 'touchcancel'];
+  function stopScrollRetry(){
+    for (const type of scrollInputs) window.removeEventListener(type, firstDown, true);
+  }
   function cancelRetry(){
+    stopScrollRetry();
     document.removeEventListener('click', firstClick, true);
+  }
+  function firstDown(event){
+    if (!event.isTrusted) return;
+    if (event.type === 'keydown') {
+      if (!['ArrowDown', 'PageDown', 'End', ' '].includes(event.key) ||
+          event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey ||
+          !(event.target instanceof Element) || event.target.isContentEditable ||
+          event.target.closest('input, textarea, select, button, video, [role="button"]')) return;
+    } else {
+      // A swipe may only qualify for sound when the finger lifts.
+      if (event.type === 'touchstart') {
+        touching = true;
+        lastY = window.scrollY;
+        return;
+      }
+      if (event.type === 'touchcancel' || event.type === 'touchend') touching = false;
+      if (touching) return;
+      const down = window.scrollY > lastY;
+      lastY = window.scrollY;
+      if (!down || event.type === 'touchcancel') return;
+    }
+    // A rejected scroll attempt leaves the first click available.
+    stopScrollRetry();
+    if (film.paused && !finished) play();
   }
   function firstClick(event){
     if (!event.isTrusted) return;
@@ -322,6 +353,10 @@ Thank you for being part of it!
       update();
       if (!film.paused) return;
       if (autoplay && error.name === 'NotAllowedError') {
+        lastY = window.scrollY;
+        for (const type of scrollInputs) {
+          window.addEventListener(type, firstDown, {capture:true, passive:true});
+        }
         document.addEventListener('click', firstClick, true);
       }
       if (!background) return;
