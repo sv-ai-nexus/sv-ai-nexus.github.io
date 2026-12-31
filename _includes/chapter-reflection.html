@@ -1,0 +1,11 @@
+{%- assign reflection_path = '/event-reflections/' | append: include.chapter -%}
+{%- assign reflection_post = site.posts | where: 'permalink', reflection_path | first -%}
+{%- if reflection_post -%}
+  {%- if include.placement == 'announcement' -%}
+<p class="notice--info"><strong><a href="{{ reflection_post.url | relative_url }}">Read the Reflection &rarr;</a></strong> {{ reflection_post.title | split: '] ' | last | escape }}</p>
+  {%- elsif include.placement == 'details' -%}
+<strong><a href="{{ reflection_post.url | relative_url }}" aria-label="Read the Reflection for Chapter {{ include.chapter | plus: 0 }}">Read the Reflection &rarr;</a></strong> &middot;
+  {%- else -%}
+&nbsp;&middot; <a href="{{ reflection_post.url | relative_url }}" aria-label="Reflection on Chapter {{ include.chapter | plus: 0 }}">Reflection</a>
+  {%- endif -%}
+{%- endif -%}

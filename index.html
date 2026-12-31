@@ -1,5 +1,5 @@
 ---
-last_modified_at: Wed Dec 30 01:33:37 PST 2026
+last_modified_at: Wed Dec 30 23:16:19 PST 2026
 layout: single
 author_profile: true
 title: "Silicon Valley AI Nexus"
@@ -587,6 +587,10 @@ and
 	<li>
 		<!--a href="{{ post.url }}">{{ post.title }}</a> &commat; {{ post.date | date: "%d-%b-%Y"}}-->
 		<a href="{{ post.url }}">{{ post.title }}</a> (posted on {{ post.date | date: "%d-%b-%Y"}})
+		{%- if post.url contains '/event-announcements/' or post.url contains '/event-feedback/' %}
+			{% assign recent_chapter = post.permalink | split: '/' | last %}
+			{% include chapter-reflection.html chapter=recent_chapter %}
+		{% endif %}
 	</li>
 {% endfor %}
 </ul>
@@ -807,13 +811,13 @@ Closing out 2027 with the whole community.
 
 <div class="notice--info">
 <strong>2026 at a glance</strong><br>
-<strong>December</strong>: <a href="/event-reflections/06">A Toast to 2026</a>, our 6th Chapter with KOTRA Silicon Valley (16-Dec PST) &mdash; 127 registrants<br>
-<strong>November</strong>: our 5th Chapter, Legal Frontiers, at Stanford (18-Nov PST) &mdash; 123 registrants and our first live broadcast!<br>
-<strong>October</strong>: our 4th Chapter, AI, Power, and Security (7-Oct PDT) &mdash; 121 registrants!<br>
+<strong>December</strong>: <a href="#year-end-celebration-2026">A Toast to 2026</a>, our 6th Chapter with KOTRA Silicon Valley (16-Dec PST) &mdash; 127 registrants{% include chapter-reflection.html chapter="06" %}<br>
+<strong>November</strong>: our 5th Chapter, <a href="#legal-issues-ai-featured">Legal Frontiers</a>, at Stanford (18-Nov PST) &mdash; 123 registrants and our first live broadcast!{% include chapter-reflection.html chapter="05" %}<br>
+<strong>October</strong>: our 4th Chapter, <a href="#ai-power-security">AI, Power, and Security</a> (7-Oct PDT) &mdash; 121 registrants!{% include chapter-reflection.html chapter="04" %}<br>
 <strong>September</strong>: K-AI Trend Talk (12-Sep PDT)<br>
-<strong>August</strong>: our 3rd Chapter, Builders Only (11-Aug PDT), and the K-Scaleup Forum in Daegu, Korea (24-Aug KST)<br>
-<strong>July</strong>: BIO &amp; Physical AI Networking Night (9-Jul PDT), the SNU Engineering Entrepreneurship with Silicon Valley Program (10&ndash;20-Jul PDT), and our 2nd Chapter with KASC at Stanford (29-Jul PDT)<br>
-<strong>June</strong>: <a href="#silicon-stethoscope">The Silicon Stethoscope</a>, our first Chapter (25-Jun PDT)
+<strong>August</strong>: our 3rd Chapter, <a href="#builders-only">Builders Only</a> (11-Aug PDT){% include chapter-reflection.html chapter="03" %}, and the K-Scaleup Forum in Daegu, Korea (24-Aug KST)<br>
+<strong>July</strong>: BIO &amp; Physical AI Networking Night (9-Jul PDT), the SNU Engineering Entrepreneurship with Silicon Valley Program (10&ndash;20-Jul PDT), and our 2nd Chapter with <a href="#ai-kasc-joint-colloquium">KASC at Stanford</a> (29-Jul PDT){% include chapter-reflection.html chapter="02" %}<br>
+<strong>June</strong>: <a href="#silicon-stethoscope">The Silicon Stethoscope</a>, our first Chapter (25-Jun PDT){% include chapter-reflection.html chapter="01" %}
 </div>
 
 <!-- ================= Dec-2026 ================= -->
@@ -841,13 +845,12 @@ The questions kept both speakers talking with guests long after the last slide.
 
 <ul>
 <li>
+	{% include chapter-reflection.html chapter="06" placement="details" %}
 	<a href="/event-announcements/06">Announcement Page</a>
 	&middot;
 	<a href="https://luma.com/xu6fhh6p">Luma Page</a>
 	&middot;
 	<a href="https://sungheeyun-seminars-02.github.io/resource/talks/2026/12/2026_1216%20PST%20-%20AI%20Nexus%206th%20Chapter%20-%202026%20Year%20in%20Review%20%26%202027%20Outlook/AI%20Nexus%206th%20Chapter%20-%202026%20Year%20in%20Review%20%26%202027%20Outlook%20-%20Sunghee%20Yun.pdf">AI Nexus 2026 Year in Review &amp; 2027 Outlook</a>
-	&middot;
-	<a href="/event-reflections/06">Reflection</a>
 	&middot;
 	<a href="https://lnkd.in/p/gh8ufZBJ">LinkedIn</a>
 </li>
@@ -910,11 +913,10 @@ ask who answers when AI does work that once required a lawyer&rsquo;s or a judge
 
 <ul>
 <li>
+	{% include chapter-reflection.html chapter="05" placement="details" %}
 	<a href="/event-announcements/05">Announcement Page</a>
 	&middot;
 	<a href="https://luma.com/2oncgwx7">Luma Page</a>
-	&middot;
-	<a href="/event-reflections/05">Reflection</a>
 </li>
 <li>
 	topics: what legal AI can actually do today, what investors and acquirers check in AI companies, how courts approach AI, and who answers for AI’s mistakes
@@ -959,9 +961,8 @@ two angles <span class="emph">rarely</span> discussed in the same room.
 
 <ul>
 <li>
+	{% include chapter-reflection.html chapter="04" placement="details" %}
 	<a href="/event-announcements/04">Announcement Page</a>
-	&middot;
-	<a href="/event-reflections/04">Reflection</a>
 </li>
 <li>
 	date &amp; time: 7-Oct-2026 (wed) 5pm&ndash;8pm
@@ -1136,6 +1137,7 @@ professionals in Silicon Valley.
 
 <ul>
 <li>
+	{% include chapter-reflection.html chapter="03" placement="details" %}
 	<a href="/event-announcements/03">Announcement Page</a>
 	&middot;
 	<a href="https://luma.com/ur70ysps">Luma Page</a>
@@ -1186,6 +1188,7 @@ Students spoke first, practitioners responded &mdash; reverse mentoring in actio
 
 <ul>
 <li>
+	{% include chapter-reflection.html chapter="02" placement="details" %}
 	<a href="/event-announcements/02">Announcement Page</a>
 	&middot;
 	<a href="https://luma.com/dkt8j8kv">Luma Page</a>
@@ -1328,11 +1331,10 @@ KIC Silicon Valley and KITECH, together with K-BIOX and KOLIS.
 
 <ul>
 <li>
+	{% include chapter-reflection.html chapter="01" placement="details" %}
 	<a href="/event-announcements/01">Announcement Page</a>
 	&middot;
 	<a href="https://luma.com/adg9pt2u">Luma Page</a>
-	&middot;
-	<a href="/event-reflections/01">Reflection</a>
 </li>
 <li>
 	date &amp; time: 25-Jun-2026 (thu) 5pm&ndash;8pm

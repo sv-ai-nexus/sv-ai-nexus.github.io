@@ -48,6 +48,10 @@ layout: default
             </nav>
           </aside>
         {% endif %}
+        {% if page.permalink contains '/event-announcements/' or page.permalink contains '/event-feedback/' %}
+          {% assign chapter_number = page.permalink | split: '/' | last %}
+          {% include chapter-reflection.html chapter=chapter_number placement="announcement" %}
+        {% endif %}
         {{ content }}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn btn--primary">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>
