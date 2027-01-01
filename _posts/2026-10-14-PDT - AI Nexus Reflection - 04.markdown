@@ -1,9 +1,15 @@
 ---
 date: Wed Oct 14 21:30:00 PDT 2026
-last_modified_at: Sun Dec 06 22:18:52 PST 2026
+last_modified_at: Thu Dec 31 17:32:21 PST 2026
 layout: single
 title: "[Reflection on AI Nexus's 4th Chapter] AI, Power, and Security - Who Attacks, Who Defends, and Where Korea Stands (07-Oct-2026)"
 permalink: /event-reflections/04
+description: "A hacker with 25 years on offense and a Korean diplomat working on AI policy asked the same question. Who stays in control?"
+header:
+  og_image: "https://sungheeyun-photos-02.github.io/resource/ai%20nexus/chapter-04-ai-power-security.png"
+  og_image_alt: "AI, Power & Security. Silicon Valley AI Nexus, 4th Chapter reflection, Oct 7, 2026. A shield with a keyhole marked AI."
+  og_image_width: 1200
+  og_image_height: 630
 categories:
  - reflection
 tags:

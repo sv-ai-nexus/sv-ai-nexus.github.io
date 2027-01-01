@@ -1,9 +1,15 @@
 ---
 date: Thu Jul  2 21:00:00 PDT 2026
-last_modified_at: Sun Dec 27 15:43:24 PST 2026
+last_modified_at: Thu Dec 31 17:27:12 PST 2026
 layout: single
 title: "[Reflection on AI Nexus's 1st Chapter] The Silicon Stethoscope - Korea's Clinical Reality Meets Silicon Valley's AI Vision (25-Jun-2026)"
 permalink: /event-reflections/01
+description: "Korea's clinical reality met Silicon Valley's AI vision at our very first Chapter. Two talks, a five-voice panel and 90 people in the room."
+header:
+  og_image: "https://sungheeyun-photos-02.github.io/resource/ai%20nexus/chapter-01-silicon-stethoscope.png"
+  og_image_alt: "The Silicon Stethoscope. Silicon Valley AI Nexus, 1st Chapter reflection, Jun 25, 2026. A stethoscope whose tubing turns into a circuit, above a heartbeat line."
+  og_image_width: 1200
+  og_image_height: 630
 categories:
  - reflection
 tags:

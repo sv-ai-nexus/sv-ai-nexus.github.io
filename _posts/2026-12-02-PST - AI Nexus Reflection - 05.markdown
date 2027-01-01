@@ -1,9 +1,15 @@
 ---
 date: Wed Dec  2 18:09:43 PST 2026
-last_modified_at: Mon Dec 28 16:40:36 PST 2026
+last_modified_at: Thu Dec 31 17:32:21 PST 2026
 layout: single
 title: "[Reflection on AI Nexus's 5th Chapter] Who Signs Off? - The Builder, the Deal Room, and the Bench on One Stage (18-Nov-2026)"
 permalink: /event-reflections/05
+description: "When AI does work that once needed a lawyer's or a judge's judgment, who signs off? A builder, a deal lawyer and a judge answered from three seats."
+header:
+  og_image: "https://sungheeyun-photos-02.github.io/resource/ai%20nexus/chapter-05-legal-frontiers.png"
+  og_image_alt: "Legal Frontiers. Silicon Valley AI Nexus, 5th Chapter reflection, Nov 18, 2026. Scales weighing AI against law."
+  og_image_width: 1200
+  og_image_height: 630
 categories:
  - reflection
 tags:
