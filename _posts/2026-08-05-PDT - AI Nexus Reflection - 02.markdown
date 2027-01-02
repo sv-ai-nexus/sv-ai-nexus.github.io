@@ -1,6 +1,6 @@
 ---
 date: Wed Aug  5 21:00:00 PDT 2026
-last_modified_at: Fri Jan  1 17:18:31 PST 2027
+last_modified_at: Fri Jan  1 23:28:49 PST 2027
 layout: single
 title: "[Reflection on AI Nexus's 2nd Chapter] Bridge Builders - Korea-America's Next Generation on Tech Sovereignty and Human Future (29-Jul-2026)"
 permalink: /event-reflections/02
@@ -235,7 +235,7 @@ The rest of the evening took that request seriously.
 
 # Keynote &ndash; Tech Sovereignty and the Korea-US Alliance
 
-<div class="bb-person" style="grid-template-columns:minmax(9.5em,12em)">
+<div class="bb-person" style="grid-template-columns:minmax(9.5em,12em);justify-content:center">
 <div class="bb-pc">
 <img src="https://sungheeyun.github.io/assets/images/profile-photo-670x671.png" alt="Sunghee Yun">
 <div class="bb-role">Keynote</div>

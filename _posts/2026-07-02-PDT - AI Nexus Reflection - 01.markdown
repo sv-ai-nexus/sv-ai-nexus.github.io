@@ -1,6 +1,6 @@
 ---
 date: Thu Jul  2 21:00:00 PDT 2026
-last_modified_at: Thu Dec 31 17:27:12 PST 2026
+last_modified_at: Fri Jan  1 23:31:34 PST 2027
 layout: single
 title: "[Reflection on AI Nexus's 1st Chapter] The Silicon Stethoscope - Korea's Clinical Reality Meets Silicon Valley's AI Vision (25-Jun-2026)"
 permalink: /event-reflections/01
@@ -201,7 +201,7 @@ A week later, we are still thinking about it.
 
 # Talk 1 &ndash; Korea Medical AI, a Global Powerhouse in the Making
 
-<div class="ss-person" style="grid-template-columns:minmax(9.5em,12em)">
+<div class="ss-person" style="grid-template-columns:minmax(9.5em,12em);justify-content:center">
 <div class="ss-pc">
 <img src="https://sungheeyun-photos-02.github.io/resource/nexus-pai.github.io/events/18/jonghyuk-04.jpeg" alt="Jong Hyeok Kim, MD, PhD">
 <div class="ss-role">Speaker</div>
@@ -293,7 +293,7 @@ Dr. Kim's 2030 vision: <b>Korea as one of the top three medical AI powers in the
 
 # Talk 2 &ndash; Silicon Valley's AI Vision for Diagnostics, Drug Discovery, and Biomedical Intelligence
 
-<div class="ss-person" style="grid-template-columns:minmax(9.5em,12em)">
+<div class="ss-person" style="grid-template-columns:minmax(9.5em,12em);justify-content:center">
 <div class="ss-pc">
 <img src="https://sungheeyun.github.io/assets/images/profile-photo-670x671.png" alt="Sunghee Yun">
 <div class="ss-role">Speaker</div>
